@@ -1,0 +1,37 @@
+Crie um site institucional para a advogada Bianca WeBeer, especialista em Direito de Família e Inventário, com foco em clientes de ticket médio entre R$6.000 e R$12.000. O site deve ser acolhedor, elegante, moderno e transmitir confiança, evitando aparência fria ou excesso de formalidade.
+
+Inspirações de layout:
+	•	Estrutura inspirada no site marinclementeadvocacia.com.br (layout limpo, intuitivo, elegante).
+	•	Background artístico e contemporâneo como o 21st.dev/components: use degradês suaves, formas orgânicas, curvas e texturas leves em tons terrosos (bege, marrom claro, verde suave e dourado claro), criando um visual sofisticado, acolhedor e leve.
+
+Identidade visual:
+	•	Paleta de cores quentes, naturais e suaves (bege, marrom claro, verde suave, dourado claro).
+	•	Tipografia sofisticada, moderna e fácil de ler.
+	•	Ícones lineares minimalistas para representar cada serviço.
+	•	Fotos reais e humanizadas da Bianca (se possível), sempre com aspecto leve, empático e profissional.
+
+Estrutura do site:
+	1.	Home: Hero com foto da Bianca, frase acolhedora (“Direito humano e acolhimento em cada caso”), background moderno e artístico, botão de WhatsApp (“Fale comigo”).
+	2.	Sobre: Apresentação pessoal da Bianca, missão, valores, diferencial de atendimento (jovem, próxima, flexível e humanizada), foto em ambiente acolhedor, bloco com cor/textura suave.
+	3.	Serviços: Divida entre “Direito de Família” e “Inventário”, com explicação simples e acolhedora para cada serviço, usando linguagem acessível.
+	•	Direito de Família: guarda, visitas, pensão alimentícia, divórcio, dissolução de união estável, curatela e tutela, partilha de bens, reconhecimento/negatória de paternidade, execução de alimentos, autorização para viagens, etc.
+	•	Inventário: inventário extrajudicial e judicial, com explicação descomplicada e acolhedora.
+	4.	Meu Jeito de Atender / Diferenciais:
+	•	Destaque o atendimento humanizado, moderno e próximo.
+	•	Explique que a Bianca é mais jovem que a maioria dos clientes, trazendo energia, flexibilidade, comunicação simples e disponibilidade (reuniões presenciais, videochamadas, mensagens).
+	•	Inclua ícones para ilustrar formas de atendimento.
+	•	Frases como: “Aqui você escolhe como prefere ser atendido”, “Explico cada etapa de forma clara e tranquila”.
+	5.	Depoimentos: Sessão com 3–4 depoimentos reais ou fictícios (se não houver ainda), usando fotos ou ícones humanizados para aumentar a empatia e confiança.
+	6.	Blog ou Dicas: Seção para posts curtos, dicas jurídicas, dúvidas frequentes, sempre com tom acessível e acolhedor.
+	7.	Contato: Formulário simples (“Conte seu caso”), botão de WhatsApp fixo/flutuante, chamada amigável (“Vamos conversar?”).
+
+Extras obrigatórios:
+	•	Menu fixo (barra superior), botão de contato sempre visível.
+	•	Separadores visuais delicados entre sessões.
+	•	Footer com contatos, redes sociais e selo OAB.
+
+Evitar:
+	•	Aparência fria ou corporativa.
+	•	Jargões jurídicos excessivos.
+	•	Imagens de banco de imagens genéricas.
+	•	Excesso de animações ou movimento no background
