@@ -1,4 +1,4 @@
-import { MessageCircle, User } from "lucide-react";
+import { MessageCircle, User, Calendar } from "lucide-react";
 import biancaPhoto from "@assets/image_1753310861101.png";
 
 import Captura_de_tela_2025_07_23_201402 from "@assets/Captura de tela 2025-07-23 201402.png";
@@ -20,23 +20,38 @@ export default function Hero() {
             <p className="text-lg md:text-xl text-[hsl(var(--dark-brown))]/80 mb-8 leading-relaxed">
               Especialista em Direito de Família e Inventário, oferecendo um atendimento próximo, moderno e humanizado para resolver suas questões jurídicas com tranquilidade.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+            <div className="flex flex-col gap-4 justify-center lg:justify-start">
+              {/* Primary CTA - Consulta */}
               <a 
-                href="https://wa.me/5511952442436" 
-                className="bg-[hsl(var(--soft-green))] px-8 py-4 rounded-full font-semibold hover:bg-[hsl(var(--soft-green))]/90 hover:scale-105 hover:shadow-lg transition-all duration-300 flex items-center justify-center text-[#5c4a3d] group"
+                href="https://wa.me/5511952442436?text=Olá! Gostaria de agendar uma consulta para conversar sobre meu caso." 
+                className="bg-gradient-to-r from-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))] text-white px-10 py-5 rounded-full font-bold text-lg hover:scale-105 hover:shadow-2xl transition-all duration-300 flex items-center justify-center group relative overflow-hidden"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <MessageCircle className="mr-2 h-5 w-5 group-hover:rotate-12 transition-transform duration-300" />
-                Fale comigo
+                <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <Calendar className="mr-3 h-6 w-6 group-hover:scale-110 transition-transform duration-300 relative z-10" />
+                <span className="relative z-10">Agendar Consulta</span>
               </a>
-              <a 
-                href="#sobre" 
-                className="border-2 border-[hsl(var(--warm-brown))] text-[hsl(var(--warm-brown))] px-8 py-4 rounded-full font-semibold hover:bg-[hsl(var(--warm-brown))] hover:text-white hover:scale-105 hover:shadow-lg transition-all duration-300 flex items-center justify-center group"
-              >
-                <User className="mr-2 h-5 w-5 group-hover:scale-110 transition-transform duration-300" />
-                Conhecer Bianca
-              </a>
+              
+              {/* Secondary CTAs */}
+              <div className="flex flex-col sm:flex-row gap-4">
+                <a 
+                  href="https://wa.me/5511952442436" 
+                  className="bg-[hsl(var(--soft-green))] px-8 py-4 rounded-full font-semibold hover:bg-[hsl(var(--soft-green))]/90 hover:scale-105 hover:shadow-lg transition-all duration-300 flex items-center justify-center text-[#5c4a3d] group"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <MessageCircle className="mr-2 h-5 w-5 group-hover:rotate-12 transition-transform duration-300" />
+                  Fale comigo
+                </a>
+                <a 
+                  href="#sobre" 
+                  className="border-2 border-[hsl(var(--warm-brown))] text-[hsl(var(--warm-brown))] px-8 py-4 rounded-full font-semibold hover:bg-[hsl(var(--warm-brown))] hover:text-white hover:scale-105 hover:shadow-lg transition-all duration-300 flex items-center justify-center group"
+                >
+                  <User className="mr-2 h-5 w-5 group-hover:scale-110 transition-transform duration-300" />
+                  Conhecer Bianca
+                </a>
+              </div>
             </div>
           </div>
 
