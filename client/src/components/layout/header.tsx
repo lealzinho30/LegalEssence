@@ -19,25 +19,14 @@ export default function Header() {
     <nav className="fixed w-full top-0 z-50 nav-sticky border-b border-[hsl(var(--soft-beige))]/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
-          {/* Logo and Photo Integration */}
-          <div className="flex items-center space-x-4">
-            <div className="flex items-center space-x-4">
-              {/* Professional Photo */}
-              <div className="w-14 h-14 rounded-full overflow-hidden border-2 border-[hsl(var(--warm-brown))]/20 shadow-sm">
-                <img 
-                  src={biancaPhoto} 
-                  alt="Bianca Weber" 
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              {/* Logo */}
-              <div className="h-12">
-                <img 
-                  src={biancaLogo} 
-                  alt="Bianca Weber - Advocacia & Consultoria Jurídica" 
-                  className="h-full w-auto object-contain"
-                />
-              </div>
+          {/* Logo Only */}
+          <div className="flex items-center">
+            <div className="h-12">
+              <img 
+                src={biancaLogo} 
+                alt="Bianca Weber - Advocacia & Consultoria Jurídica" 
+                className="h-full w-auto object-contain"
+              />
             </div>
           </div>
 

@@ -192,7 +192,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-[hsl(var(--dark-brown))]">WhatsApp</h4>
-                  <p className="text-[hsl(var(--dark-brown))]/60">(11) 99999-9999</p>
+                  <p className="text-[hsl(var(--dark-brown))]/60">(11) 95244-2436</p>
                 </div>
               </div>
               <p className="text-[hsl(var(--dark-brown))]/80 text-sm">

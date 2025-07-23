@@ -53,7 +53,7 @@ export default function Footer() {
                 <Linkedin className="text-[hsl(var(--warm-brown))] h-5 w-5" />
               </a>
               <a 
-                href="https://wa.me/5511999999999" 
+                href="https://wa.me/5511952442436" 
                 className="w-10 h-10 bg-[hsl(var(--warm-brown))]/20 rounded-full flex items-center justify-center hover:bg-[hsl(var(--warm-brown))]/30 transition-colors"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -84,7 +84,7 @@ export default function Footer() {
             <div className="space-y-3 text-white/70">
               <div className="flex items-center">
                 <MessageCircle className="mr-3 text-[hsl(var(--warm-brown))] h-4 w-4 flex-shrink-0" />
-                <span>(11) 99999-9999</span>
+                <span>(11) 95244-2436</span>
               </div>
               <div className="flex items-center">
                 <Mail className="mr-3 text-[hsl(var(--warm-brown))] h-4 w-4 flex-shrink-0" />

@@ -21,7 +21,7 @@ export default function Hero() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
               <a 
-                href="https://wa.me/5511999999999" 
+                href="https://wa.me/5511952442436" 
                 className="bg-[hsl(var(--soft-green))] text-white px-8 py-4 rounded-full font-semibold hover:bg-[hsl(var(--soft-green))]/90 transition-colors flex items-center justify-center"
                 target="_blank"
                 rel="noopener noreferrer"
