@@ -3,17 +3,17 @@ import biancaPhoto from "@assets/image_1753310861101.png";
 
 export default function About() {
   return (
-    <section id="sobre" className="py-20 bg-white">
+    <section id="sobre" className="py-20 warm-gradient">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Photo */}
-          <div className="relative group">
+          <div className="relative group floating-element">
             <img 
               src={biancaPhoto} 
               alt="Bianca Weber" 
               className="w-full rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 hover:scale-105"
             />
-            <div className="absolute inset-0 bg-[hsl(var(--soft-beige))]/10 rounded-2xl group-hover:bg-[hsl(var(--soft-beige))]/20 transition-all duration-500"></div>
+            <div className="absolute inset-0 bg-[hsl(var(--soft-beige))]/10 rounded-2xl group-hover:bg-[hsl(var(--soft-beige))]/20 transition-all duration-500 soft-glow"></div>
           </div>
 
           {/* Content */}

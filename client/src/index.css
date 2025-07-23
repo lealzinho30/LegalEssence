@@ -27,13 +27,16 @@
   --ring: hsl(25, 30%, 65%);
   --radius: 0.75rem;
   
-  /* Custom colors for Bianca Weber brand */
-  --warm-brown: hsl(25, 30%, 65%);
-  --soft-beige: hsl(44, 25%, 88%);
-  --soft-green: hsl(120, 15%, 55%);
-  --light-gold: hsl(45, 70%, 55%);
-  --cream: hsl(44, 43%, 97%);
-  --dark-brown: hsl(25, 20%, 40%);
+  /* Custom colors for Bianca Weber brand - Enhanced palette */
+  --warm-brown: hsl(25, 45%, 60%);
+  --soft-beige: hsl(44, 40%, 92%);
+  --soft-green: hsl(140, 35%, 68%);
+  --light-gold: hsl(45, 80%, 75%);
+  --cream: hsl(44, 50%, 98%);
+  --dark-brown: hsl(25, 35%, 25%);
+  --deep-gold: hsl(35, 65%, 70%);
+  --sage-green: hsl(120, 25%, 65%);
+  --rose-gold: hsl(20, 35%, 75%);
 }
 
 .dark {
@@ -75,16 +78,36 @@
 
 @layer utilities {
   .gradient-bg {
-    background: linear-gradient(135deg, var(--cream) 0%, var(--soft-beige) 50%, var(--cream) 100%);
+    background: linear-gradient(135deg, 
+      hsl(var(--cream)) 0%, 
+      hsl(var(--soft-beige))/90 25%, 
+      hsl(var(--light-gold))/20 50%,
+      hsl(var(--rose-gold))/15 75%,
+      hsl(var(--cream)) 100%);
+  }
+
+  .warm-gradient {
+    background: linear-gradient(45deg, 
+      hsl(var(--light-gold))/15 0%, 
+      hsl(var(--deep-gold))/20 50%, 
+      hsl(var(--warm-brown))/10 100%);
+  }
+
+  .soft-glow {
+    background: radial-gradient(circle at center, 
+      hsl(var(--light-gold))/25 0%, 
+      transparent 70%);
   }
 
   .organic-shape {
     border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    animation: gentle-float 6s ease-in-out infinite;
   }
 
   .nav-sticky {
-    backdrop-filter: blur(10px);
-    background: rgba(249, 247, 244, 0.95);
+    backdrop-filter: blur(15px);
+    background: rgba(253, 251, 248, 0.95);
+    border-bottom: 1px solid hsl(var(--soft-beige))/50;
   }
 
   .service-card:hover {
@@ -93,15 +116,115 @@
   }
 
   .floating-animation {
-    animation: pulse 2s infinite;
+    animation: float-gentle 3s ease-in-out infinite;
   }
 
-  @keyframes pulse {
+  .card-elegant {
+    background: linear-gradient(145deg, 
+      hsl(var(--cream)) 0%, 
+      white 50%, 
+      hsl(var(--soft-beige))/30 100%);
+    border: 1px solid hsl(var(--soft-beige))/40;
+  }
+
+  .glass-effect {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  @keyframes gentle-float {
     0%, 100% { 
-      transform: scale(1); 
+      transform: translateY(0px) rotate(0deg); 
+    }
+    33% { 
+      transform: translateY(-10px) rotate(1deg); 
+    }
+    66% { 
+      transform: translateY(5px) rotate(-1deg); 
+    }
+  }
+
+  @keyframes float-gentle {
+    0%, 100% { 
+      transform: translateY(0px) scale(1); 
     }
     50% { 
-      transform: scale(1.05); 
+      transform: translateY(-8px) scale(1.02); 
     }
+  }
+
+  @keyframes shimmer {
+    0% { 
+      background-position: -200px 0; 
+    }
+    100% { 
+      background-position: calc(200px + 100%) 0; 
+    }
+  }
+
+  .shimmer {
+    background: linear-gradient(90deg, 
+      transparent, 
+      hsl(var(--light-gold))/20, 
+      transparent);
+    background-size: 200px 100%;
+    animation: shimmer 3s infinite;
+  }
+
+  /* Floating animation for enhanced visual appeal */
+  .floating-element {
+    animation: floating 6s ease-in-out infinite;
+  }
+
+  @keyframes floating {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-15px);
+    }
+  }
+
+  /* Pulse effect for attention */
+  .pulse-soft {
+    animation: pulse-soft 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse-soft {
+    0%, 100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.8;
+      transform: scale(1.03);
+    }
+  }
+
+  /* Enhanced hover gradients */
+  .gradient-hover {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .gradient-hover::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 251, 235, 0.4), transparent);
+    transition: left 0.6s ease;
+  }
+
+  .gradient-hover:hover::before {
+    left: 100%;
+  }
+
+  /* Soft glow effect */
+  .soft-glow {
+    background: radial-gradient(circle at center, rgba(255, 251, 235, 0.3) 0%, rgba(255, 248, 220, 0.1) 70%, transparent 100%);
   }
 }

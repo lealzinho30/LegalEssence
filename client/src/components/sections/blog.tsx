@@ -26,7 +26,7 @@ const blogPosts = [
 
 export default function Blog() {
   return (
-    <section id="blog" className="py-20 bg-white">
+    <section id="blog" className="py-20 warm-gradient">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
@@ -41,22 +41,21 @@ export default function Blog() {
           {blogPosts.map((post, index) => {
             const IconComponent = post.icon;
             return (
-              <article key={index} className="group cursor-pointer">
-                <div className="bg-[hsl(var(--soft-beige))]/30 rounded-2xl p-1 mb-4 group-hover:bg-[hsl(var(--soft-beige))]/50 transition-all duration-500 hover:scale-105 hover:-translate-y-2 hover:shadow-lg">
-                  <div className="bg-white rounded-xl p-6 transition-all duration-300">
-                    <div className={`w-12 h-12 bg-[hsl(var(--${post.color}))]/10 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 group-hover:bg-[hsl(var(--${post.color}))]/20 transition-all duration-300`}>
-                      <IconComponent className={`text-[hsl(var(--${post.color}))] h-6 w-6 group-hover:scale-110 transition-transform duration-300`} />
-                    </div>
-                    <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-3 group-hover:text-[hsl(var(--warm-brown))] transition-colors">
-                      {post.title}
-                    </h3>
-                    <p className="text-[hsl(var(--dark-brown))]/70 text-sm mb-4">
-                      {post.excerpt}
-                    </p>
-                    <div className="flex items-center text-xs text-[hsl(var(--dark-brown))]/60">
-                      <Calendar className="mr-2 h-3 w-3" />
-                      <span>{post.date}</span>
-                    </div>
+              <article key={index} className="card-elegant rounded-2xl p-6 shadow-lg hover:shadow-2xl hover:scale-105 hover:-translate-y-2 transition-all duration-500 group cursor-pointer relative overflow-hidden">
+                <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <div className="relative z-10">
+                  <div className={`w-12 h-12 bg-[hsl(var(--${post.color}))]/10 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 group-hover:bg-[hsl(var(--${post.color}))]/20 transition-all duration-300`}>
+                    <IconComponent className={`text-[hsl(var(--${post.color}))] h-6 w-6 group-hover:scale-110 transition-transform duration-300`} />
+                  </div>
+                  <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-3 group-hover:text-[hsl(var(--warm-brown))] transition-colors">
+                    {post.title}
+                  </h3>
+                  <p className="text-[hsl(var(--dark-brown))]/70 text-sm mb-4">
+                    {post.excerpt}
+                  </p>
+                  <div className="flex items-center text-xs text-[hsl(var(--dark-brown))]/60">
+                    <Calendar className="mr-2 h-3 w-3" />
+                    <span>{post.date}</span>
                   </div>
                 </div>
               </article>

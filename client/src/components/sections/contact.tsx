@@ -72,7 +72,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contato" className="py-20 gradient-bg">
+    <section id="contato" className="py-20 bg-[hsl(var(--cream))]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
@@ -85,11 +85,13 @@ export default function Contact() {
 
         <div className="grid lg:grid-cols-2 gap-16">
           {/* Contact Form */}
-          <div className="bg-white rounded-3xl p-8 shadow-lg">
-            <h3 className="text-2xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
-              Conte seu caso
-            </h3>
-            <form onSubmit={handleSubmit} className="space-y-6">
+          <div className="card-elegant rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 relative overflow-hidden group">
+            <div className="absolute inset-0 soft-glow opacity-50"></div>
+            <div className="relative z-10">
+              <h3 className="text-2xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
+                Conte seu caso
+              </h3>
+              <form onSubmit={handleSubmit} className="space-y-6">
               <div>
                 <Label htmlFor="name" className="text-[hsl(var(--dark-brown))] font-medium">
                   Nome completo *
@@ -180,54 +182,64 @@ export default function Contact() {
                   </>
                 )}
               </Button>
-            </form>
+              </form>
+            </div>
           </div>
 
           {/* Contact Info */}
           <div className="space-y-8">
-            <div className="bg-white rounded-2xl p-6 shadow-lg">
-              <div className="flex items-center mb-4">
-                <div className="w-12 h-12 bg-[hsl(var(--soft-green))]/10 rounded-xl flex items-center justify-center mr-4">
-                  <MessageCircle className="text-[hsl(var(--soft-green))] h-6 w-6" />
-                </div>
+            <div className="card-elegant rounded-2xl p-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-500 group relative overflow-hidden">
+              <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <div className="relative z-10">
+                <div className="flex items-center mb-4">
+                  <div className="w-12 h-12 bg-[hsl(var(--soft-green))]/10 rounded-xl flex items-center justify-center mr-4 group-hover:bg-[hsl(var(--soft-green))]/20 group-hover:scale-110 transition-all duration-300">
+                    <MessageCircle className="text-[hsl(var(--soft-green))] h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
+                  </div>
                 <div>
                   <h4 className="font-semibold text-[hsl(var(--dark-brown))]">WhatsApp</h4>
                   <p className="text-[hsl(var(--dark-brown))]/60">(11) 95244-2436</p>
                 </div>
               </div>
-              <p className="text-[hsl(var(--dark-brown))]/80 text-sm">
-                Atendimento rápido e direto pelo WhatsApp. Respondo pessoalmente suas mensagens.
-              </p>
+                <p className="text-[hsl(var(--dark-brown))]/80 text-sm">
+                  Atendimento rápido e direto pelo WhatsApp. Respondo pessoalmente suas mensagens.
+                </p>
+              </div>
             </div>
 
-            <div className="bg-white rounded-2xl p-6 shadow-lg">
-              <div className="flex items-center mb-4">
-                <div className="w-12 h-12 bg-[hsl(var(--warm-brown))]/10 rounded-xl flex items-center justify-center mr-4">
-                  <Mail className="text-[hsl(var(--warm-brown))] h-6 w-6" />
-                </div>
+            <div className="card-elegant rounded-2xl p-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-500 group relative overflow-hidden">
+              <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <div className="relative z-10">
+                <div className="flex items-center mb-4">
+                  <div className="w-12 h-12 bg-[hsl(var(--warm-brown))]/10 rounded-xl flex items-center justify-center mr-4 group-hover:bg-[hsl(var(--warm-brown))]/20 group-hover:scale-110 transition-all duration-300">
+                    <Mail className="text-[hsl(var(--warm-brown))] h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
+                  </div>
                 <div>
                   <h4 className="font-semibold text-[hsl(var(--dark-brown))]">E-mail</h4>
                   <p className="text-[hsl(var(--dark-brown))]/60">contato@biancaweber.adv.br</p>
                 </div>
               </div>
-              <p className="text-[hsl(var(--dark-brown))]/80 text-sm">
-                Para casos mais complexos ou documentos, prefere o e-mail.
-              </p>
+                <p className="text-[hsl(var(--dark-brown))]/80 text-sm">
+                  Para casos mais complexos ou documentos, prefere o e-mail.
+                </p>
+              </div>
             </div>
 
-            <div className="bg-white rounded-2xl p-6 shadow-lg">
-              <div className="flex items-center mb-4">
-                <div className="w-12 h-12 bg-[hsl(var(--light-gold))]/10 rounded-xl flex items-center justify-center mr-4">
-                  <MapPin className="text-[hsl(var(--light-gold))] h-6 w-6" />
-                </div>
+            <div className="card-elegant rounded-2xl p-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-500 group relative overflow-hidden">
+              <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <div className="relative z-10">
+                <div className="flex items-center mb-4">
+                  <div className="w-12 h-12 bg-[hsl(var(--light-gold))]/10 rounded-xl flex items-center justify-center mr-4 group-hover:bg-[hsl(var(--light-gold))]/20 group-hover:scale-110 transition-all duration-300">
+                    <MapPin className="text-[hsl(var(--light-gold))] h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
+                  </div>
                 <div>
                   <h4 className="font-semibold text-[hsl(var(--dark-brown))]">Escritório</h4>
                   <p className="text-[hsl(var(--dark-brown))]/60">São Paulo - SP</p>
                 </div>
               </div>
-              <p className="text-[hsl(var(--dark-brown))]/80 text-sm">
-                Atendimento presencial em ambiente acolhedor e moderno.
-              </p>
+                <p className="text-[hsl(var(--dark-brown))]/80 text-sm">
+                  Atendimento presencial em ambiente acolhedor e moderno.
+                </p>
+              </div>
             </div>
           </div>
         </div>

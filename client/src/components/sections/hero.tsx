@@ -41,7 +41,7 @@ export default function Hero() {
           </div>
 
           {/* Hero Image */}
-          <div className="relative group">
+          <div className="relative group floating-element">
             <div className="relative z-10 transition-transform duration-500 hover:scale-105">
               <img 
                 src={Captura_de_tela_2025_07_23_201402} 
@@ -50,8 +50,8 @@ export default function Hero() {
               />
             </div>
             {/* Decorative elements */}
-            <div className="absolute -top-4 -left-4 w-24 h-24 bg-[hsl(var(--light-gold))]/20 rounded-full group-hover:scale-125 transition-transform duration-500 group-hover:bg-[hsl(var(--light-gold))]/30"></div>
-            <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-[hsl(var(--soft-green))]/20 rounded-full group-hover:scale-125 transition-transform duration-500 group-hover:bg-[hsl(var(--soft-green))]/30"></div>
+            <div className="absolute -top-4 -left-4 w-24 h-24 bg-[hsl(var(--light-gold))]/20 rounded-full group-hover:scale-125 transition-transform duration-500 group-hover:bg-[hsl(var(--light-gold))]/30 pulse-soft"></div>
+            <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-[hsl(var(--soft-green))]/20 rounded-full group-hover:scale-125 transition-transform duration-500 group-hover:bg-[hsl(var(--soft-green))]/30 pulse-soft"></div>
           </div>
         </div>
       </div>
