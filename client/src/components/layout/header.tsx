@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import biancaPhoto from "@assets/image_1753310861101.png";
+import biancaLogo from "@assets/image_1753310896027.png";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -20,21 +21,22 @@ export default function Header() {
         <div className="flex justify-between items-center h-20">
           {/* Logo and Photo Integration */}
           <div className="flex items-center space-x-4">
-            <div className="flex items-center space-x-3">
-              <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-[hsl(var(--warm-brown))]/20">
+            <div className="flex items-center space-x-4">
+              {/* Professional Photo */}
+              <div className="w-14 h-14 rounded-full overflow-hidden border-2 border-[hsl(var(--warm-brown))]/20 shadow-sm">
                 <img 
                   src={biancaPhoto} 
                   alt="Bianca Weber" 
                   className="w-full h-full object-cover"
                 />
               </div>
-              <div>
-                <div className="font-bold text-xl text-[hsl(var(--warm-brown))]" style={{ fontFamily: 'Playfair Display, serif' }}>
-                  BIANCA WEBER
-                </div>
-                <div className="text-sm text-[hsl(var(--warm-brown))]/70">
-                  Advocacia & Consultoria Jurídica
-                </div>
+              {/* Logo */}
+              <div className="h-12">
+                <img 
+                  src={biancaLogo} 
+                  alt="Bianca Weber - Advocacia & Consultoria Jurídica" 
+                  className="h-full w-auto object-contain"
+                />
               </div>
             </div>
           </div>

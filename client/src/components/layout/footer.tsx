@@ -1,5 +1,6 @@
 import { Instagram, Linkedin, MessageCircle, Calendar, Mail, MapPin } from "lucide-react";
 import biancaPhoto from "@assets/image_1753310861101.png";
+import biancaLogo from "@assets/image_1753310896027.png";
 
 export default function Footer() {
   const navLinks = [
@@ -17,19 +18,20 @@ export default function Footer() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Logo and Info */}
           <div className="lg:col-span-2">
-            <div className="flex items-center space-x-3 mb-4">
-              <div className="w-10 h-10 rounded-full overflow-hidden border border-[hsl(var(--warm-brown))]/30">
+            <div className="flex items-center space-x-4 mb-4">
+              <div className="w-12 h-12 rounded-full overflow-hidden border border-[hsl(var(--warm-brown))]/30">
                 <img 
                   src={biancaPhoto} 
                   alt="Bianca Weber" 
                   className="w-full h-full object-cover"
                 />
               </div>
-              <div>
-                <div className="font-bold text-xl text-[hsl(var(--warm-brown))]" style={{ fontFamily: 'Playfair Display, serif' }}>
-                  BIANCA WEBER
-                </div>
-                <div className="text-sm text-white/70">Advocacia & Consultoria Jurídica</div>
+              <div className="h-10">
+                <img 
+                  src={biancaLogo} 
+                  alt="Bianca Weber - Advocacia & Consultoria Jurídica" 
+                  className="h-full w-auto object-contain brightness-0 invert opacity-90"
+                />
               </div>
             </div>
             <p className="text-white/80 mb-6 max-w-md">
