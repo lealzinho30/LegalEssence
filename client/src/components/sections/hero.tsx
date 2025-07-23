@@ -1,19 +1,26 @@
 import { MessageCircle, User, Calendar } from "lucide-react";
+import { motion } from "framer-motion";
+import { AuroraBackground } from "@/components/ui/aurora-background";
 import biancaPhoto from "@assets/image_1753310861101.png";
-
 import Captura_de_tela_2025_07_23_201402 from "@assets/Captura de tela 2025-07-23 201402.png";
 
 export default function Hero() {
   return (
-    <section id="inicio" className="pt-20 min-h-screen gradient-bg relative overflow-hidden">
-      {/* Organic background shapes */}
-      <div className="absolute top-20 left-10 w-64 h-64 bg-[hsl(var(--soft-beige))]/30 organic-shape opacity-60"></div>
-      <div className="absolute bottom-20 right-10 w-80 h-80 bg-[hsl(var(--soft-green))]/20 organic-shape opacity-40"></div>
-      <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[hsl(var(--light-gold))]/10 organic-shape opacity-30"></div>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-12 items-center min-h-screen py-20">
-          {/* Content */}
-          <div className="text-center lg:text-left">
+    <section id="inicio" className="min-h-screen pt-20 pb-16 relative overflow-hidden">
+      <AuroraBackground className="min-h-screen" showRadialGradient={true}>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="grid lg:grid-cols-2 gap-12 items-center min-h-screen py-20">
+            {/* Content */}
+            <motion.div 
+              initial={{ opacity: 0.0, y: 40 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{
+                delay: 0.3,
+                duration: 0.8,
+                ease: "easeInOut",
+              }}
+              className="text-center lg:text-left"
+            >
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[hsl(var(--dark-brown))] leading-tight mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
               Direito humano e acolhimento em cada caso
             </h1>
@@ -28,9 +35,9 @@ export default function Hero() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500 text-[#645347]"></div>
+                <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                 <Calendar className="mr-3 h-6 w-6 group-hover:scale-110 transition-transform duration-300 relative z-10" />
-                <span className="relative z-10 text-[#312221]">Agendar Consulta</span>
+                <span className="relative z-10">Agendar Consulta</span>
               </a>
               
               {/* Secondary CTAs */}
@@ -53,23 +60,41 @@ export default function Hero() {
                 </a>
               </div>
             </div>
-          </div>
+            </motion.div>
 
-          {/* Hero Image */}
-          <div className="relative group floating-element">
-            <div className="relative z-10 transition-transform duration-500 hover:scale-105">
-              <img 
-                src={Captura_de_tela_2025_07_23_201402} 
-                alt="Bianca Weber em ambiente acolhedor" 
-                className="w-full rounded-3xl shadow-2xl hover:shadow-3xl transition-shadow duration-500"
-              />
-            </div>
-            {/* Decorative elements */}
-            <div className="absolute -top-4 -left-4 w-24 h-24 bg-[hsl(var(--light-gold))]/20 rounded-full group-hover:scale-125 transition-transform duration-500 group-hover:bg-[hsl(var(--light-gold))]/30 pulse-soft"></div>
-            <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-[hsl(var(--soft-green))]/20 rounded-full group-hover:scale-125 transition-transform duration-500 group-hover:bg-[hsl(var(--soft-green))]/30 pulse-soft"></div>
+            {/* Photo */}
+            <motion.div 
+              initial={{ opacity: 0.0, x: 40 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{
+                delay: 0.5,
+                duration: 0.8,
+                ease: "easeInOut",
+              }}
+              className="relative lg:order-2"
+            >
+              <div className="relative mx-auto max-w-md lg:max-w-lg">
+                {/* Background decoration */}
+                <div className="absolute -inset-4 bg-gradient-to-r from-[hsl(var(--light-gold))]/30 via-[hsl(var(--warm-brown))]/20 to-[hsl(var(--soft-green))]/30 rounded-3xl blur-lg animate-pulse"></div>
+                
+                {/* Photo container */}
+                <div className="relative bg-white rounded-3xl p-4 shadow-2xl floating-element">
+                  <img 
+                    src={biancaPhoto} 
+                    alt="Bianca Weber - Advogada especialista em Direito de Família e Inventário"
+                    className="w-full h-auto rounded-2xl shadow-lg"
+                  />
+                  
+                  {/* Floating elements */}
+                  <div className="absolute -top-4 -left-4 w-8 h-8 bg-[hsl(var(--light-gold))] rounded-full shadow-lg floating-element"></div>
+                  <div className="absolute -bottom-2 -right-2 w-6 h-6 bg-[hsl(var(--soft-green))] rounded-full shadow-lg floating-element" style={{ animationDelay: '0.5s' }}></div>
+                  <div className="absolute top-1/2 -right-6 w-4 h-4 bg-[hsl(var(--warm-brown))] rounded-full shadow-lg floating-element" style={{ animationDelay: '1s' }}></div>
+                </div>
+              </div>
+            </motion.div>
           </div>
         </div>
-      </div>
+      </AuroraBackground>
     </section>
   );
 }
