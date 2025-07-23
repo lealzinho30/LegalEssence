@@ -7,13 +7,13 @@ export default function About() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Photo */}
-          <div className="relative">
+          <div className="relative group">
             <img 
               src={biancaPhoto} 
               alt="Bianca Weber" 
-              className="w-full rounded-2xl shadow-lg"
+              className="w-full rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 hover:scale-105"
             />
-            <div className="absolute inset-0 bg-[hsl(var(--soft-beige))]/10 rounded-2xl"></div>
+            <div className="absolute inset-0 bg-[hsl(var(--soft-beige))]/10 rounded-2xl group-hover:bg-[hsl(var(--soft-beige))]/20 transition-all duration-500"></div>
           </div>
 
           {/* Content */}
@@ -35,23 +35,23 @@ export default function About() {
 
             {/* Values */}
             <div className="mt-10 grid sm:grid-cols-3 gap-6">
-              <div className="text-center">
-                <div className="w-16 h-16 bg-[hsl(var(--soft-beige))] rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Heart className="text-[hsl(var(--warm-brown))] h-6 w-6" />
+              <div className="text-center group cursor-pointer">
+                <div className="w-16 h-16 bg-[hsl(var(--soft-beige))] rounded-full flex items-center justify-center mx-auto mb-4 hover:bg-[hsl(var(--warm-brown))]/10 hover:scale-110 transition-all duration-300 group-hover:shadow-lg">
+                  <Heart className="text-[hsl(var(--warm-brown))] h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
                 </div>
                 <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Humanização</h3>
                 <p className="text-sm text-[hsl(var(--dark-brown))]/70">Atendimento próximo e empático</p>
               </div>
-              <div className="text-center">
-                <div className="w-16 h-16 bg-[hsl(var(--soft-beige))] rounded-full flex items-center justify-center mx-auto mb-4">
-                  <MessageSquare className="text-[hsl(var(--warm-brown))] h-6 w-6" />
+              <div className="text-center group cursor-pointer">
+                <div className="w-16 h-16 bg-[hsl(var(--soft-beige))] rounded-full flex items-center justify-center mx-auto mb-4 hover:bg-[hsl(var(--warm-brown))]/10 hover:scale-110 transition-all duration-300 group-hover:shadow-lg">
+                  <MessageSquare className="text-[hsl(var(--warm-brown))] h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
                 </div>
                 <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Clareza</h3>
                 <p className="text-sm text-[hsl(var(--dark-brown))]/70">Linguagem simples e direta</p>
               </div>
-              <div className="text-center">
-                <div className="w-16 h-16 bg-[hsl(var(--soft-beige))] rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Zap className="text-[hsl(var(--warm-brown))] h-6 w-6" />
+              <div className="text-center group cursor-pointer">
+                <div className="w-16 h-16 bg-[hsl(var(--soft-beige))] rounded-full flex items-center justify-center mx-auto mb-4 hover:bg-[hsl(var(--warm-brown))]/10 hover:scale-110 transition-all duration-300 group-hover:shadow-lg">
+                  <Zap className="text-[hsl(var(--warm-brown))] h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
                 </div>
                 <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Modernidade</h3>
                 <p className="text-sm text-[hsl(var(--dark-brown))]/70">Abordagem jovem e inovadora</p>

@@ -33,10 +33,10 @@ export default function Testimonials() {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {testimonials.map((testimonial, index) => (
-            <div key={index} className="bg-white rounded-2xl p-8 shadow-lg">
+            <div key={index} className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl hover:scale-105 hover:-translate-y-2 transition-all duration-500 group cursor-pointer">
               <div className="flex items-center mb-6">
-                <div className="w-12 h-12 bg-[hsl(var(--soft-beige))] rounded-full flex items-center justify-center mr-4">
-                  <User className="text-[hsl(var(--warm-brown))] h-6 w-6" />
+                <div className="w-12 h-12 bg-[hsl(var(--soft-beige))] rounded-full flex items-center justify-center mr-4 group-hover:bg-[hsl(var(--warm-brown))]/10 group-hover:scale-110 transition-all duration-300">
+                  <User className="text-[hsl(var(--warm-brown))] h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
                 </div>
                 <div>
                   <div className="font-semibold text-[hsl(var(--dark-brown))]">{testimonial.name}</div>

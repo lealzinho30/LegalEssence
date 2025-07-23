@@ -23,35 +23,35 @@ export default function Hero() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
               <a 
                 href="https://wa.me/5511952442436" 
-                className="bg-[hsl(var(--soft-green))] px-8 py-4 rounded-full font-semibold hover:bg-[hsl(var(--soft-green))]/90 transition-colors flex items-center justify-center text-[#5c4a3d]"
+                className="bg-[hsl(var(--soft-green))] px-8 py-4 rounded-full font-semibold hover:bg-[hsl(var(--soft-green))]/90 hover:scale-105 hover:shadow-lg transition-all duration-300 flex items-center justify-center text-[#5c4a3d] group"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <MessageCircle className="mr-2 h-5 w-5" />
+                <MessageCircle className="mr-2 h-5 w-5 group-hover:rotate-12 transition-transform duration-300" />
                 Fale comigo
               </a>
               <a 
                 href="#sobre" 
-                className="border-2 border-[hsl(var(--warm-brown))] text-[hsl(var(--warm-brown))] px-8 py-4 rounded-full font-semibold hover:bg-[hsl(var(--warm-brown))] hover:text-white transition-all flex items-center justify-center"
+                className="border-2 border-[hsl(var(--warm-brown))] text-[hsl(var(--warm-brown))] px-8 py-4 rounded-full font-semibold hover:bg-[hsl(var(--warm-brown))] hover:text-white hover:scale-105 hover:shadow-lg transition-all duration-300 flex items-center justify-center group"
               >
-                <User className="mr-2 h-5 w-5" />
+                <User className="mr-2 h-5 w-5 group-hover:scale-110 transition-transform duration-300" />
                 Conhecer Bianca
               </a>
             </div>
           </div>
 
           {/* Hero Image */}
-          <div className="relative">
-            <div className="relative z-10">
+          <div className="relative group">
+            <div className="relative z-10 transition-transform duration-500 hover:scale-105">
               <img 
                 src={Captura_de_tela_2025_07_23_201402} 
                 alt="Bianca Weber em ambiente acolhedor" 
-                className="w-full rounded-3xl shadow-2xl"
+                className="w-full rounded-3xl shadow-2xl hover:shadow-3xl transition-shadow duration-500"
               />
             </div>
             {/* Decorative elements */}
-            <div className="absolute -top-4 -left-4 w-24 h-24 bg-[hsl(var(--light-gold))]/20 rounded-full"></div>
-            <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-[hsl(var(--soft-green))]/20 rounded-full"></div>
+            <div className="absolute -top-4 -left-4 w-24 h-24 bg-[hsl(var(--light-gold))]/20 rounded-full group-hover:scale-125 transition-transform duration-500 group-hover:bg-[hsl(var(--light-gold))]/30"></div>
+            <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-[hsl(var(--soft-green))]/20 rounded-full group-hover:scale-125 transition-transform duration-500 group-hover:bg-[hsl(var(--soft-green))]/30"></div>
           </div>
         </div>
       </div>

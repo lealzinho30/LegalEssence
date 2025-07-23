@@ -15,10 +15,10 @@ export default function Services() {
 
         <div className="grid lg:grid-cols-2 gap-8">
           {/* Family Law */}
-          <div className="bg-white rounded-3xl p-8 shadow-lg service-card">
+          <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 hover:scale-105 hover:-translate-y-2 group cursor-pointer">
             <div className="flex items-center mb-6">
-              <div className="w-16 h-16 bg-[hsl(var(--soft-green))]/10 rounded-xl flex items-center justify-center mr-4">
-                <Home className="text-[hsl(var(--soft-green))] h-8 w-8" />
+              <div className="w-16 h-16 bg-[hsl(var(--soft-green))]/10 rounded-xl flex items-center justify-center mr-4 group-hover:bg-[hsl(var(--soft-green))]/20 group-hover:scale-110 transition-all duration-300">
+                <Home className="text-[hsl(var(--soft-green))] h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
               </div>
               <h3 className="text-2xl font-bold text-[hsl(var(--dark-brown))]" style={{ fontFamily: 'Playfair Display, serif' }}>
                 Direito de Família
@@ -53,10 +53,10 @@ export default function Services() {
           </div>
 
           {/* Probate */}
-          <div className="bg-white rounded-3xl p-8 shadow-lg service-card">
+          <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 hover:scale-105 hover:-translate-y-2 group cursor-pointer">
             <div className="flex items-center mb-6">
-              <div className="w-16 h-16 bg-[hsl(var(--light-gold))]/10 rounded-xl flex items-center justify-center mr-4">
-                <ScrollText className="text-[hsl(var(--light-gold))] h-8 w-8" />
+              <div className="w-16 h-16 bg-[hsl(var(--light-gold))]/10 rounded-xl flex items-center justify-center mr-4 group-hover:bg-[hsl(var(--light-gold))]/20 group-hover:scale-110 transition-all duration-300">
+                <ScrollText className="text-[hsl(var(--light-gold))] h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
               </div>
               <h3 className="text-2xl font-bold text-[hsl(var(--dark-brown))]" style={{ fontFamily: 'Playfair Display, serif' }}>
                 Inventário

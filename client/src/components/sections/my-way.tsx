@@ -14,30 +14,30 @@ export default function MyWay() {
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-          <div className="text-center">
-            <div className="w-20 h-20 bg-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-4">
-              <Users className="text-[hsl(var(--warm-brown))] h-8 w-8" />
+          <div className="text-center group cursor-pointer">
+            <div className="w-20 h-20 bg-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-4 hover:bg-[hsl(var(--warm-brown))]/10 hover:scale-110 transition-all duration-300 group-hover:shadow-lg">
+              <Users className="text-[hsl(var(--warm-brown))] h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
             </div>
             <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Reuniões Presenciais</h3>
             <p className="text-sm text-[hsl(var(--dark-brown))]/70">Encontros no escritório em ambiente acolhedor</p>
           </div>
-          <div className="text-center">
-            <div className="w-20 h-20 bg-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-4">
-              <Video className="text-[hsl(var(--warm-brown))] h-8 w-8" />
+          <div className="text-center group cursor-pointer">
+            <div className="w-20 h-20 bg-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-4 hover:bg-[hsl(var(--warm-brown))]/10 hover:scale-110 transition-all duration-300 group-hover:shadow-lg">
+              <Video className="text-[hsl(var(--warm-brown))] h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
             </div>
             <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Videochamadas</h3>
             <p className="text-sm text-[hsl(var(--dark-brown))]/70">Atendimento online com toda comodidade</p>
           </div>
-          <div className="text-center">
-            <div className="w-20 h-20 bg-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-4">
-              <MessageCircle className="text-[hsl(var(--warm-brown))] h-8 w-8" />
+          <div className="text-center group cursor-pointer">
+            <div className="w-20 h-20 bg-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-4 hover:bg-[hsl(var(--warm-brown))]/10 hover:scale-110 transition-all duration-300 group-hover:shadow-lg">
+              <MessageCircle className="text-[hsl(var(--warm-brown))] h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
             </div>
             <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">WhatsApp</h3>
             <p className="text-sm text-[hsl(var(--dark-brown))]/70">Comunicação rápida e direta sempre que precisar</p>
           </div>
-          <div className="text-center">
-            <div className="w-20 h-20 bg-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-4">
-              <Clock className="text-[hsl(var(--warm-brown))] h-8 w-8" />
+          <div className="text-center group cursor-pointer">
+            <div className="w-20 h-20 bg-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-4 hover:bg-[hsl(var(--warm-brown))]/10 hover:scale-110 transition-all duration-300 group-hover:shadow-lg">
+              <Clock className="text-[hsl(var(--warm-brown))] h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
             </div>
             <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Flexibilidade</h3>
             <p className="text-sm text-[hsl(var(--dark-brown))]/70">Horários que se adaptam à sua rotina</p>

@@ -42,10 +42,10 @@ export default function Blog() {
             const IconComponent = post.icon;
             return (
               <article key={index} className="group cursor-pointer">
-                <div className="bg-[hsl(var(--soft-beige))]/30 rounded-2xl p-1 mb-4 group-hover:bg-[hsl(var(--soft-beige))]/50 transition-colors">
-                  <div className="bg-white rounded-xl p-6">
-                    <div className={`w-12 h-12 bg-[hsl(var(--${post.color}))]/10 rounded-xl flex items-center justify-center mb-4`}>
-                      <IconComponent className={`text-[hsl(var(--${post.color}))] h-6 w-6`} />
+                <div className="bg-[hsl(var(--soft-beige))]/30 rounded-2xl p-1 mb-4 group-hover:bg-[hsl(var(--soft-beige))]/50 transition-all duration-500 hover:scale-105 hover:-translate-y-2 hover:shadow-lg">
+                  <div className="bg-white rounded-xl p-6 transition-all duration-300">
+                    <div className={`w-12 h-12 bg-[hsl(var(--${post.color}))]/10 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 group-hover:bg-[hsl(var(--${post.color}))]/20 transition-all duration-300`}>
+                      <IconComponent className={`text-[hsl(var(--${post.color}))] h-6 w-6 group-hover:scale-110 transition-transform duration-300`} />
                     </div>
                     <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-3 group-hover:text-[hsl(var(--warm-brown))] transition-colors">
                       {post.title}
@@ -67,10 +67,10 @@ export default function Blog() {
         <div className="text-center mt-12">
           <a 
             href="#" 
-            className="inline-flex items-center text-[hsl(var(--warm-brown))] font-semibold hover:text-[hsl(var(--dark-brown))] transition-colors"
+            className="inline-flex items-center text-[hsl(var(--warm-brown))] font-semibold hover:text-[hsl(var(--dark-brown))] hover:scale-105 transition-all duration-300 group"
           >
             Ver todas as dicas
-            <ArrowRight className="ml-2 h-4 w-4" />
+            <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform duration-300" />
           </a>
         </div>
       </div>

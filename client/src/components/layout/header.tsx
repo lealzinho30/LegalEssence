@@ -21,7 +21,7 @@ export default function Header() {
         <div className="flex justify-between items-center h-20">
           {/* Logo Only */}
           <div className="flex items-center">
-            <div className="h-12">
+            <div className="h-12 transition-transform duration-300 hover:scale-105 cursor-pointer">
               <img 
                 src={biancaLogo} 
                 alt="Bianca Weber - Advocacia & Consultoria Jurídica" 
@@ -36,14 +36,15 @@ export default function Header() {
               <a
                 key={item.href}
                 href={item.href}
-                className="text-[hsl(var(--dark-brown))] hover:text-[hsl(var(--warm-brown))] transition-colors"
+                className="text-[hsl(var(--dark-brown))] hover:text-[hsl(var(--warm-brown))] transition-all duration-300 hover:scale-105 relative group"
               >
                 {item.label}
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[hsl(var(--warm-brown))] transition-all duration-300 group-hover:w-full"></span>
               </a>
             ))}
             <a
               href="#contato"
-              className="bg-[hsl(var(--warm-brown))] text-white px-6 py-2 rounded-full hover:bg-[hsl(var(--dark-brown))] transition-colors"
+              className="bg-[hsl(var(--warm-brown))] text-white px-6 py-2 rounded-full hover:bg-[hsl(var(--dark-brown))] transition-all duration-300 hover:scale-105 hover:shadow-lg"
             >
               Contato
             </a>
@@ -51,13 +52,13 @@ export default function Header() {
 
           {/* Mobile menu button */}
           <button
-            className="md:hidden"
+            className="md:hidden p-2 rounded-full hover:bg-[hsl(var(--soft-beige))]/30 transition-all duration-300 hover:scale-110"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
             {isMenuOpen ? (
-              <X className="h-6 w-6 text-[hsl(var(--warm-brown))]" />
+              <X className="h-6 w-6 text-[hsl(var(--warm-brown))] transition-transform duration-300 rotate-180" />
             ) : (
-              <Menu className="h-6 w-6 text-[hsl(var(--warm-brown))]" />
+              <Menu className="h-6 w-6 text-[hsl(var(--warm-brown))] transition-transform duration-300" />
             )}
           </button>
         </div>

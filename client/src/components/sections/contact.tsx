@@ -168,14 +168,14 @@ export default function Contact() {
               
               <Button 
                 type="submit" 
-                className="w-full bg-[hsl(var(--warm-brown))] hover:bg-[hsl(var(--dark-brown))] text-white py-4 h-auto"
+                className="w-full bg-[hsl(var(--warm-brown))] hover:bg-[hsl(var(--dark-brown))] hover:scale-105 hover:shadow-lg text-white py-4 h-auto transition-all duration-300 group"
                 disabled={submitContactForm.isPending}
               >
                 {submitContactForm.isPending ? (
                   "Enviando..."
                 ) : (
                   <>
-                    <Send className="mr-2 h-4 w-4" />
+                    <Send className="mr-2 h-4 w-4 group-hover:translate-x-1 transition-transform duration-300" />
                     Enviar mensagem
                   </>
                 )}
