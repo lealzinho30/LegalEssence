@@ -22,8 +22,9 @@ Preferred communication style: Simple, everyday language.
 ### Backend Architecture
 - **Runtime**: Node.js with Express.js framework
 - **Language**: TypeScript with ES modules
-- **Database ORM**: Drizzle ORM configured for PostgreSQL
-- **Database Provider**: Neon Database (serverless PostgreSQL)
+- **Database ORM**: Drizzle ORM configured for PostgreSQL with type-safe operations
+- **Database Provider**: Neon Database (serverless PostgreSQL) - now actively connected
+- **Data Storage**: DatabaseStorage class implementing IStorage interface for contact form submissions
 - **Validation**: Zod schemas for type-safe data validation
 - **Development**: Hot reload with Vite integration in development mode
 
@@ -102,9 +103,10 @@ Preferred communication style: Simple, everyday language.
 - `npm run db:push`: Apply database schema changes
 
 ### Database Schema
-- **Users Table**: Basic user management (currently using in-memory storage)
-- **Contacts Table**: Contact form submissions with case type categorization
-- **Migration System**: Drizzle migrations in `./migrations` directory
+- **Users Table**: Basic user management with PostgreSQL backend
+- **Contacts Table**: Contact form submissions with case type categorization and timestamps
+- **Database System**: Neon PostgreSQL with Drizzle ORM for type-safe database operations
+- **Migration System**: Drizzle Kit for schema synchronization (`npm run db:push`)
 
 ### Hosting Considerations
 - Designed for deployment on platforms supporting Node.js and PostgreSQL
