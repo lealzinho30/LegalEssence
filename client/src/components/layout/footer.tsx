@@ -18,7 +18,7 @@ export default function Footer() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Logo and Info */}
           <div className="lg:col-span-2">
-            <div className="flex items-center space-x-4 mb-4">
+            <div className="flex items-center space-x-4 mb-4 text-[#5c4a3d]">
               <div className="w-12 h-12 rounded-full overflow-hidden border border-[hsl(var(--warm-brown))]/30">
                 <img 
                   src={biancaPhoto} 
