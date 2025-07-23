@@ -1,0 +1,65 @@
+import { Heart, MessageSquare, Zap } from "lucide-react";
+import biancaPhoto from "@assets/image_1753310861101.png";
+
+export default function About() {
+  return (
+    <section id="sobre" className="py-20 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
+          {/* Photo */}
+          <div className="relative">
+            <img 
+              src={biancaPhoto} 
+              alt="Bianca Weber" 
+              className="w-full rounded-2xl shadow-lg"
+            />
+            <div className="absolute inset-0 bg-[hsl(var(--soft-beige))]/10 rounded-2xl"></div>
+          </div>
+
+          {/* Content */}
+          <div>
+            <h2 className="text-3xl md:text-4xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
+              Sobre Bianca Weber
+            </h2>
+            <div className="space-y-6 text-lg text-[hsl(var(--dark-brown))]/80">
+              <p>
+                Sou uma advogada jovem e apaixonada pelo Direito de Família e Inventário, com uma abordagem que vai além do tradicional. Acredito que questões jurídicas familiares precisam ser tratadas com sensibilidade, proximidade e clareza.
+              </p>
+              <p>
+                Minha missão é oferecer um atendimento humanizado, onde você se sinta acolhido e compreendido em cada etapa do processo. Uso uma linguagem simples e direta, sem complicações desnecessárias.
+              </p>
+              <p>
+                Com formação sólida e experiência em casos diversos, trago energia, flexibilidade e modernidade para resolver suas questões jurídicas de forma eficiente e tranquila.
+              </p>
+            </div>
+
+            {/* Values */}
+            <div className="mt-10 grid sm:grid-cols-3 gap-6">
+              <div className="text-center">
+                <div className="w-16 h-16 bg-[hsl(var(--soft-beige))] rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Heart className="text-[hsl(var(--warm-brown))] h-6 w-6" />
+                </div>
+                <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Humanização</h3>
+                <p className="text-sm text-[hsl(var(--dark-brown))]/70">Atendimento próximo e empático</p>
+              </div>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-[hsl(var(--soft-beige))] rounded-full flex items-center justify-center mx-auto mb-4">
+                  <MessageSquare className="text-[hsl(var(--warm-brown))] h-6 w-6" />
+                </div>
+                <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Clareza</h3>
+                <p className="text-sm text-[hsl(var(--dark-brown))]/70">Linguagem simples e direta</p>
+              </div>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-[hsl(var(--soft-beige))] rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Zap className="text-[hsl(var(--warm-brown))] h-6 w-6" />
+                </div>
+                <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Modernidade</h3>
+                <p className="text-sm text-[hsl(var(--dark-brown))]/70">Abordagem jovem e inovadora</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

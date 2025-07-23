@@ -1,0 +1,113 @@
+# Bianca Weber Law Website
+
+## Overview
+
+This is a professional institutional website for lawyer Bianca Weber, specializing in Family Law and Inventory Law. The application is built using a modern full-stack architecture with React (Vite) on the frontend and Express.js on the backend, featuring a warm, welcoming design that emphasizes humanized legal services for middle-income clients (R$6,000-R$12,000 ticket range).
+
+## User Preferences
+
+Preferred communication style: Simple, everyday language.
+
+## System Architecture
+
+### Frontend Architecture
+- **Framework**: React 18 with TypeScript
+- **Build Tool**: Vite for fast development and optimized builds
+- **Routing**: Wouter for lightweight client-side routing
+- **Styling**: Tailwind CSS with custom warm color palette (beiges, browns, soft greens, light gold)
+- **UI Components**: Shadcn/ui component library with Radix UI primitives
+- **State Management**: TanStack Query (React Query) for server state management
+- **Forms**: React Hook Form with Zod validation
+
+### Backend Architecture
+- **Runtime**: Node.js with Express.js framework
+- **Language**: TypeScript with ES modules
+- **Database ORM**: Drizzle ORM configured for PostgreSQL
+- **Database Provider**: Neon Database (serverless PostgreSQL)
+- **Validation**: Zod schemas for type-safe data validation
+- **Development**: Hot reload with Vite integration in development mode
+
+### Key Components
+
+#### Layout Components
+- **Header**: Fixed navigation with lawyer photo integration and smooth scrolling
+- **Footer**: Contact information, social links, and professional credentials
+
+#### Content Sections
+- **Hero**: Landing section with welcoming message and call-to-action
+- **About**: Personal introduction emphasizing young, modern, humanized approach
+- **Services**: Two main specializations (Family Law and Inventory Law)
+- **My Way**: Differentiated service approach with multiple contact methods
+- **Testimonials**: Client feedback and reviews
+- **Blog**: Legal tips and guidance in accessible language
+- **Contact**: Contact form with case type selection
+
+#### UI Features
+- **Floating WhatsApp**: Persistent contact button
+- **Smooth Scrolling**: Enhanced navigation experience
+- **Mobile Responsive**: Full mobile optimization
+- **Warm Design**: Organic shapes, soft gradients, earthy color palette
+
+## Data Flow
+
+### Contact Form Flow
+1. User fills contact form with name, email, phone, case type, and message
+2. Form validation using Zod schemas
+3. Data sent to `/api/contact` endpoint
+4. Server validates and stores contact in database
+5. Success/error feedback displayed to user
+6. Future integration planned for email notifications
+
+### Content Management
+- Static content managed through React components
+- Blog posts and testimonials structured as data arrays
+- Asset management through Vite's asset handling
+
+## External Dependencies
+
+### Frontend Dependencies
+- **UI Framework**: React, Radix UI components, Lucide React icons
+- **Styling**: Tailwind CSS, class-variance-authority for component variants
+- **Data Fetching**: TanStack Query for API state management
+- **Form Handling**: React Hook Form with Hookform resolvers
+- **Date Handling**: date-fns for date manipulation
+- **Routing**: Wouter for client-side routing
+
+### Backend Dependencies
+- **Database**: Drizzle ORM with Neon Database serverless PostgreSQL
+- **Validation**: Zod for schema validation and type safety
+- **Development**: tsx for TypeScript execution, esbuild for production builds
+
+### Development Tools
+- **Build**: Vite with React plugin and runtime error overlay
+- **Database Management**: Drizzle Kit for migrations and schema management
+- **Replit Integration**: Cartographer plugin for Replit-specific features
+
+## Deployment Strategy
+
+### Build Process
+1. **Frontend Build**: Vite builds React app to `dist/public`
+2. **Backend Build**: esbuild bundles server code to `dist/index.js`
+3. **Static Assets**: Images and assets processed through Vite
+
+### Environment Configuration
+- **Development**: Uses tsx for hot reloading with Vite middleware
+- **Production**: Serves built React app as static files with Express
+- **Database**: Environment-based PostgreSQL connection via DATABASE_URL
+
+### Scripts
+- `npm run dev`: Development server with hot reload
+- `npm run build`: Production build for both frontend and backend
+- `npm run start`: Production server
+- `npm run db:push`: Apply database schema changes
+
+### Database Schema
+- **Users Table**: Basic user management (currently using in-memory storage)
+- **Contacts Table**: Contact form submissions with case type categorization
+- **Migration System**: Drizzle migrations in `./migrations` directory
+
+### Hosting Considerations
+- Designed for deployment on platforms supporting Node.js and PostgreSQL
+- Static assets served efficiently through Express in production
+- Environment variables required: DATABASE_URL for database connection
+- HTTPS recommended for contact form security

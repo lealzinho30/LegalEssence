@@ -1,0 +1,237 @@
+import { useState } from "react";
+import { MessageCircle, Mail, MapPin, Send } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Label } from "@/components/ui/label";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { useToast } from "@/hooks/use-toast";
+import { useMutation } from "@tanstack/react-query";
+import { apiRequest } from "@/lib/queryClient";
+
+interface ContactForm {
+  name: string;
+  email: string;
+  phone: string;
+  caseType: string;
+  message: string;
+}
+
+export default function Contact() {
+  const [formData, setFormData] = useState<ContactForm>({
+    name: "",
+    email: "",
+    phone: "",
+    caseType: "",
+    message: ""
+  });
+
+  const { toast } = useToast();
+
+  const submitContactForm = useMutation({
+    mutationFn: async (data: ContactForm) => {
+      return await apiRequest("POST", "/api/contact", data);
+    },
+    onSuccess: () => {
+      toast({
+        title: "Mensagem enviada!",
+        description: "Entraremos em contato em breve. Obrigada!"
+      });
+      setFormData({
+        name: "",
+        email: "",
+        phone: "",
+        caseType: "",
+        message: ""
+      });
+    },
+    onError: () => {
+      toast({
+        title: "Erro ao enviar mensagem",
+        description: "Tente novamente ou entre em contato pelo WhatsApp.",
+        variant: "destructive"
+      });
+    }
+  });
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!formData.name || !formData.email || !formData.message) {
+      toast({
+        title: "Campos obrigatórios",
+        description: "Por favor, preencha nome, email e mensagem.",
+        variant: "destructive"
+      });
+      return;
+    }
+    submitContactForm.mutate(formData);
+  };
+
+  const handleInputChange = (field: keyof ContactForm, value: string) => {
+    setFormData(prev => ({ ...prev, [field]: value }));
+  };
+
+  return (
+    <section id="contato" className="py-20 gradient-bg">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-3xl md:text-4xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
+            Vamos conversar?
+          </h2>
+          <p className="text-lg text-[hsl(var(--dark-brown))]/80">
+            Conte seu caso e descubra como posso ajudar você
+          </p>
+        </div>
+
+        <div className="grid lg:grid-cols-2 gap-16">
+          {/* Contact Form */}
+          <div className="bg-white rounded-3xl p-8 shadow-lg">
+            <h3 className="text-2xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
+              Conte seu caso
+            </h3>
+            <form onSubmit={handleSubmit} className="space-y-6">
+              <div>
+                <Label htmlFor="name" className="text-[hsl(var(--dark-brown))] font-medium">
+                  Nome completo *
+                </Label>
+                <Input
+                  id="name"
+                  type="text"
+                  value={formData.name}
+                  onChange={(e) => handleInputChange("name", e.target.value)}
+                  placeholder="Seu nome completo"
+                  className="mt-2"
+                  required
+                />
+              </div>
+              
+              <div className="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <Label htmlFor="email" className="text-[hsl(var(--dark-brown))] font-medium">
+                    E-mail *
+                  </Label>
+                  <Input
+                    id="email"
+                    type="email"
+                    value={formData.email}
+                    onChange={(e) => handleInputChange("email", e.target.value)}
+                    placeholder="seu@email.com"
+                    className="mt-2"
+                    required
+                  />
+                </div>
+                <div>
+                  <Label htmlFor="phone" className="text-[hsl(var(--dark-brown))] font-medium">
+                    WhatsApp
+                  </Label>
+                  <Input
+                    id="phone"
+                    type="tel"
+                    value={formData.phone}
+                    onChange={(e) => handleInputChange("phone", e.target.value)}
+                    placeholder="(11) 99999-9999"
+                    className="mt-2"
+                  />
+                </div>
+              </div>
+              
+              <div>
+                <Label htmlFor="caseType" className="text-[hsl(var(--dark-brown))] font-medium">
+                  Tipo de caso
+                </Label>
+                <Select value={formData.caseType} onValueChange={(value) => handleInputChange("caseType", value)}>
+                  <SelectTrigger className="mt-2">
+                    <SelectValue placeholder="Selecione o tipo de caso" />
+                  </SelectTrigger>
+                  <SelectContent>
+                    <SelectItem value="direito-familia">Direito de Família</SelectItem>
+                    <SelectItem value="inventario">Inventário</SelectItem>
+                    <SelectItem value="outro">Outro</SelectItem>
+                  </SelectContent>
+                </Select>
+              </div>
+              
+              <div>
+                <Label htmlFor="message" className="text-[hsl(var(--dark-brown))] font-medium">
+                  Conte seu caso *
+                </Label>
+                <Textarea
+                  id="message"
+                  value={formData.message}
+                  onChange={(e) => handleInputChange("message", e.target.value)}
+                  placeholder="Descreva brevemente sua situação..."
+                  className="mt-2 resize-none"
+                  rows={4}
+                  required
+                />
+              </div>
+              
+              <Button 
+                type="submit" 
+                className="w-full bg-[hsl(var(--warm-brown))] hover:bg-[hsl(var(--dark-brown))] text-white py-4 h-auto"
+                disabled={submitContactForm.isPending}
+              >
+                {submitContactForm.isPending ? (
+                  "Enviando..."
+                ) : (
+                  <>
+                    <Send className="mr-2 h-4 w-4" />
+                    Enviar mensagem
+                  </>
+                )}
+              </Button>
+            </form>
+          </div>
+
+          {/* Contact Info */}
+          <div className="space-y-8">
+            <div className="bg-white rounded-2xl p-6 shadow-lg">
+              <div className="flex items-center mb-4">
+                <div className="w-12 h-12 bg-[hsl(var(--soft-green))]/10 rounded-xl flex items-center justify-center mr-4">
+                  <MessageCircle className="text-[hsl(var(--soft-green))] h-6 w-6" />
+                </div>
+                <div>
+                  <h4 className="font-semibold text-[hsl(var(--dark-brown))]">WhatsApp</h4>
+                  <p className="text-[hsl(var(--dark-brown))]/60">(11) 99999-9999</p>
+                </div>
+              </div>
+              <p className="text-[hsl(var(--dark-brown))]/80 text-sm">
+                Atendimento rápido e direto pelo WhatsApp. Respondo pessoalmente suas mensagens.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 shadow-lg">
+              <div className="flex items-center mb-4">
+                <div className="w-12 h-12 bg-[hsl(var(--warm-brown))]/10 rounded-xl flex items-center justify-center mr-4">
+                  <Mail className="text-[hsl(var(--warm-brown))] h-6 w-6" />
+                </div>
+                <div>
+                  <h4 className="font-semibold text-[hsl(var(--dark-brown))]">E-mail</h4>
+                  <p className="text-[hsl(var(--dark-brown))]/60">contato@biancaweber.adv.br</p>
+                </div>
+              </div>
+              <p className="text-[hsl(var(--dark-brown))]/80 text-sm">
+                Para casos mais complexos ou documentos, prefere o e-mail.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 shadow-lg">
+              <div className="flex items-center mb-4">
+                <div className="w-12 h-12 bg-[hsl(var(--light-gold))]/10 rounded-xl flex items-center justify-center mr-4">
+                  <MapPin className="text-[hsl(var(--light-gold))] h-6 w-6" />
+                </div>
+                <div>
+                  <h4 className="font-semibold text-[hsl(var(--dark-brown))]">Escritório</h4>
+                  <p className="text-[hsl(var(--dark-brown))]/60">São Paulo - SP</p>
+                </div>
+              </div>
+              <p className="text-[hsl(var(--dark-brown))]/80 text-sm">
+                Atendimento presencial em ambiente acolhedor e moderno.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

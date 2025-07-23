@@ -1,0 +1,59 @@
+import { MessageCircle, User } from "lucide-react";
+import biancaPhoto from "@assets/image_1753310861101.png";
+
+export default function Hero() {
+  return (
+    <section id="inicio" className="pt-20 min-h-screen gradient-bg relative overflow-hidden">
+      {/* Organic background shapes */}
+      <div className="absolute top-20 left-10 w-64 h-64 bg-[hsl(var(--soft-beige))]/30 organic-shape opacity-60"></div>
+      <div className="absolute bottom-20 right-10 w-80 h-80 bg-[hsl(var(--soft-green))]/20 organic-shape opacity-40"></div>
+      <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[hsl(var(--light-gold))]/10 organic-shape opacity-30"></div>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="grid lg:grid-cols-2 gap-12 items-center min-h-screen py-20">
+          {/* Content */}
+          <div className="text-center lg:text-left">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[hsl(var(--dark-brown))] leading-tight mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
+              Direito humano e acolhimento em cada caso
+            </h1>
+            <p className="text-lg md:text-xl text-[hsl(var(--dark-brown))]/80 mb-8 leading-relaxed">
+              Especialista em Direito de Família e Inventário, oferecendo um atendimento próximo, moderno e humanizado para resolver suas questões jurídicas com tranquilidade.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+              <a 
+                href="https://wa.me/5511999999999" 
+                className="bg-[hsl(var(--soft-green))] text-white px-8 py-4 rounded-full font-semibold hover:bg-[hsl(var(--soft-green))]/90 transition-colors flex items-center justify-center"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <MessageCircle className="mr-2 h-5 w-5" />
+                Fale comigo
+              </a>
+              <a 
+                href="#sobre" 
+                className="border-2 border-[hsl(var(--warm-brown))] text-[hsl(var(--warm-brown))] px-8 py-4 rounded-full font-semibold hover:bg-[hsl(var(--warm-brown))] hover:text-white transition-all flex items-center justify-center"
+              >
+                <User className="mr-2 h-5 w-5" />
+                Conhecer Bianca
+              </a>
+            </div>
+          </div>
+
+          {/* Hero Image */}
+          <div className="relative">
+            <div className="relative z-10">
+              <img 
+                src={biancaPhoto} 
+                alt="Bianca Weber em ambiente acolhedor" 
+                className="w-full rounded-3xl shadow-2xl"
+              />
+            </div>
+            {/* Decorative elements */}
+            <div className="absolute -top-4 -left-4 w-24 h-24 bg-[hsl(var(--light-gold))]/20 rounded-full"></div>
+            <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-[hsl(var(--soft-green))]/20 rounded-full"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
