@@ -24,7 +24,7 @@ export default function Hero() {
               {/* Primary CTA - Consulta */}
               <a 
                 href="https://wa.me/5511952442436?text=Olá! Gostaria de agendar uma consulta para conversar sobre meu caso." 
-                className="bg-gradient-to-r from-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))] text-white px-10 py-5 rounded-full font-bold text-lg hover:scale-105 hover:shadow-2xl transition-all duration-300 flex items-center justify-center group relative overflow-hidden"
+                className="bg-gradient-to-r from-amber-600 to-amber-800 text-white px-10 py-5 rounded-full font-bold text-lg hover:scale-105 hover:shadow-2xl transition-all duration-300 flex items-center justify-center group relative overflow-hidden shadow-lg"
                 target="_blank"
                 rel="noopener noreferrer"
               >
