@@ -1,4 +1,4 @@
-import { Users, Video, MessageCircle, Clock, Zap, Smartphone, Handshake } from "lucide-react";
+import { Home, Monitor, MessageSquare, Clock, Zap, Smartphone, Handshake, Video, MessageCircle } from "lucide-react";
 
 export default function MyWay() {
   return (
@@ -13,34 +13,49 @@ export default function MyWay() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-          <div className="text-center group cursor-pointer">
-            <div className="w-20 h-20 bg-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-4 hover:bg-[hsl(var(--warm-brown))]/10 hover:scale-110 transition-all duration-300 group-hover:shadow-lg">
-              <Users className="text-[hsl(var(--warm-brown))] h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+          <div className="card-elegant rounded-2xl p-6 text-center group cursor-pointer hover:shadow-xl hover:scale-105 transition-all duration-500 relative overflow-hidden">
+            <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <div className="relative z-10">
+              <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--warm-brown))]/15 to-[hsl(var(--warm-brown))]/25 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all duration-300 group-hover:shadow-lg floating-element">
+                <Home className="text-[hsl(var(--warm-brown))] h-7 w-7 group-hover:scale-110 transition-transform duration-300" />
+              </div>
+              <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Reuniões Presenciais</h3>
+              <p className="text-sm text-[hsl(var(--dark-brown))]/70">Encontros no escritório em ambiente acolhedor</p>
             </div>
-            <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Reuniões Presenciais</h3>
-            <p className="text-sm text-[hsl(var(--dark-brown))]/70">Encontros no escritório em ambiente acolhedor</p>
           </div>
-          <div className="text-center group cursor-pointer">
-            <div className="w-20 h-20 bg-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-4 hover:bg-[hsl(var(--warm-brown))]/10 hover:scale-110 transition-all duration-300 group-hover:shadow-lg">
-              <Video className="text-[hsl(var(--warm-brown))] h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
+          
+          <div className="card-elegant rounded-2xl p-6 text-center group cursor-pointer hover:shadow-xl hover:scale-105 transition-all duration-500 relative overflow-hidden">
+            <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <div className="relative z-10">
+              <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--soft-green))]/15 to-[hsl(var(--soft-green))]/25 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all duration-300 group-hover:shadow-lg floating-element">
+                <Monitor className="text-[hsl(var(--soft-green))] h-7 w-7 group-hover:scale-110 transition-transform duration-300" />
+              </div>
+              <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Videochamadas</h3>
+              <p className="text-sm text-[hsl(var(--dark-brown))]/70">Atendimento online com toda comodidade</p>
             </div>
-            <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Videochamadas</h3>
-            <p className="text-sm text-[hsl(var(--dark-brown))]/70">Atendimento online com toda comodidade</p>
           </div>
-          <div className="text-center group cursor-pointer">
-            <div className="w-20 h-20 bg-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-4 hover:bg-[hsl(var(--warm-brown))]/10 hover:scale-110 transition-all duration-300 group-hover:shadow-lg">
-              <MessageCircle className="text-[hsl(var(--warm-brown))] h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
+          
+          <div className="card-elegant rounded-2xl p-6 text-center group cursor-pointer hover:shadow-xl hover:scale-105 transition-all duration-500 relative overflow-hidden">
+            <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <div className="relative z-10">
+              <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--light-gold))]/15 to-[hsl(var(--light-gold))]/25 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all duration-300 group-hover:shadow-lg floating-element">
+                <MessageSquare className="text-[hsl(var(--light-gold))] h-7 w-7 group-hover:scale-110 transition-transform duration-300" />
+              </div>
+              <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">WhatsApp</h3>
+              <p className="text-sm text-[hsl(var(--dark-brown))]/70">Comunicação rápida e direta sempre que precisar</p>
             </div>
-            <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">WhatsApp</h3>
-            <p className="text-sm text-[hsl(var(--dark-brown))]/70">Comunicação rápida e direta sempre que precisar</p>
           </div>
-          <div className="text-center group cursor-pointer">
-            <div className="w-20 h-20 bg-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-4 hover:bg-[hsl(var(--warm-brown))]/10 hover:scale-110 transition-all duration-300 group-hover:shadow-lg">
-              <Clock className="text-[hsl(var(--warm-brown))] h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
+          
+          <div className="card-elegant rounded-2xl p-6 text-center group cursor-pointer hover:shadow-xl hover:scale-105 transition-all duration-500 relative overflow-hidden">
+            <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <div className="relative z-10">
+              <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--dark-brown))]/15 to-[hsl(var(--dark-brown))]/25 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all duration-300 group-hover:shadow-lg floating-element">
+                <Clock className="text-[hsl(var(--dark-brown))] h-7 w-7 group-hover:scale-110 transition-transform duration-300" />
+              </div>
+              <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Flexibilidade</h3>
+              <p className="text-sm text-[hsl(var(--dark-brown))]/70">Horários que se adaptam à sua rotina</p>
             </div>
-            <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Flexibilidade</h3>
-            <p className="text-sm text-[hsl(var(--dark-brown))]/70">Horários que se adaptam à sua rotina</p>
           </div>
         </div>
 
