@@ -1,6 +1,8 @@
 import { MessageCircle, User } from "lucide-react";
 import biancaPhoto from "@assets/image_1753310861101.png";
 
+import Captura_de_tela_2025_07_23_201402 from "@assets/Captura de tela 2025-07-23 201402.png";
+
 export default function Hero() {
   return (
     <section id="inicio" className="pt-20 min-h-screen gradient-bg relative overflow-hidden">
@@ -8,7 +10,6 @@ export default function Hero() {
       <div className="absolute top-20 left-10 w-64 h-64 bg-[hsl(var(--soft-beige))]/30 organic-shape opacity-60"></div>
       <div className="absolute bottom-20 right-10 w-80 h-80 bg-[hsl(var(--soft-green))]/20 organic-shape opacity-40"></div>
       <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[hsl(var(--light-gold))]/10 organic-shape opacity-30"></div>
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center min-h-screen py-20">
           {/* Content */}
@@ -43,7 +44,7 @@ export default function Hero() {
           <div className="relative">
             <div className="relative z-10">
               <img 
-                src={biancaPhoto} 
+                src={Captura_de_tela_2025_07_23_201402} 
                 alt="Bianca Weber em ambiente acolhedor" 
                 className="w-full rounded-3xl shadow-2xl"
               />
