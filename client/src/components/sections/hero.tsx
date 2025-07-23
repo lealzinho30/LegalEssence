@@ -30,7 +30,7 @@ export default function Hero() {
               >
                 <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500 text-[#645347]"></div>
                 <Calendar className="mr-3 h-6 w-6 group-hover:scale-110 transition-transform duration-300 relative z-10" />
-                <span className="relative z-10">Agendar Consulta</span>
+                <span className="relative z-10 text-[#312221]">Agendar Consulta</span>
               </a>
               
               {/* Secondary CTAs */}
