@@ -12,25 +12,10 @@ export default function MyWay() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Enhanced Header with Bianca's Photo */}
         <div className="text-center mb-16 relative">
-          <div className="flex items-center justify-center gap-8 mb-6">
-            <div>
-              <h2 className="text-3xl md:text-4xl font-bold text-[hsl(var(--dark-brown))]" style={{ fontFamily: 'Playfair Display, serif' }}>
-                Meu Jeito de Atender
-              </h2>
-            </div>
-            {/* Small Bianca Photo */}
-            <div className="hidden md:block">
-              <div className="relative">
-                <img 
-                  src={biancaPhoto} 
-                  alt="Bianca Weber sorrindo" 
-                  className="w-16 h-16 rounded-full object-cover shadow-lg border-3 border-white hover:scale-110 transition-all duration-300"
-                />
-                <div className="absolute -bottom-1 -right-1 w-6 h-6 bg-[hsl(var(--warm-brown))] rounded-full flex items-center justify-center">
-                  <Heart className="w-3 h-3 text-white fill-current" />
-                </div>
-              </div>
-            </div>
+          <div className="mb-6">
+            <h2 className="text-3xl md:text-4xl font-bold text-[hsl(var(--dark-brown))]" style={{ fontFamily: 'Playfair Display, serif' }}>
+              Meu Jeito de Atender
+            </h2>
           </div>
           <p className="text-lg text-[hsl(var(--dark-brown))]/80 max-w-3xl mx-auto">
             Aqui você escolhe como prefere ser atendido. Explico cada etapa de forma clara e tranquila, sempre disponível para esclarecer suas dúvidas.

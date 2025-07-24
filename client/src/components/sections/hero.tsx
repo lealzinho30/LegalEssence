@@ -5,6 +5,65 @@ import Captura_de_tela_2025_07_23_201402 from "@assets/Captura de tela 2025-07-2
 export default function Hero() {
   return (
     <section id="inicio" className="min-h-screen pt-20 pb-16 relative overflow-hidden bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))]/50 to-[hsl(var(--warm-brown))]/10">
+      {/* Animated Background Waves */}
+      <div className="absolute inset-0 overflow-hidden">
+        <svg
+          className="absolute bottom-0 left-0 w-full h-96 opacity-30"
+          viewBox="0 0 1440 320"
+          preserveAspectRatio="none"
+        >
+          <defs>
+            <linearGradient id="wave-gradient-1" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stopColor="hsl(var(--soft-beige))" stopOpacity="0.4" />
+              <stop offset="50%" stopColor="hsl(var(--cream))" stopOpacity="0.6" />
+              <stop offset="100%" stopColor="hsl(var(--warm-brown))" stopOpacity="0.2" />
+            </linearGradient>
+          </defs>
+          <path
+            fill="url(#wave-gradient-1)"
+            d="M0,96L48,112C96,128,192,160,288,186.7C384,213,480,235,576,213.3C672,192,768,128,864,128C960,128,1056,192,1152,208C1248,224,1344,192,1392,176L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+            className="animate-wave-slow"
+          />
+        </svg>
+        
+        <svg
+          className="absolute bottom-0 left-0 w-full h-80 opacity-25"
+          viewBox="0 0 1440 320"
+          preserveAspectRatio="none"
+        >
+          <defs>
+            <linearGradient id="wave-gradient-2" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stopColor="hsl(var(--cream))" stopOpacity="0.5" />
+              <stop offset="50%" stopColor="hsl(var(--soft-beige))" stopOpacity="0.3" />
+              <stop offset="100%" stopColor="hsl(var(--light-gold))" stopOpacity="0.4" />
+            </linearGradient>
+          </defs>
+          <path
+            fill="url(#wave-gradient-2)"
+            d="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,224C672,245,768,267,864,250.7C960,235,1056,181,1152,181.3C1248,181,1344,235,1392,261.3L1440,288L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+            className="animate-wave-medium"
+          />
+        </svg>
+        
+        <svg
+          className="absolute bottom-0 left-0 w-full h-64 opacity-20"
+          viewBox="0 0 1440 320"
+          preserveAspectRatio="none"
+        >
+          <defs>
+            <linearGradient id="wave-gradient-3" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stopColor="hsl(var(--light-gold))" stopOpacity="0.3" />
+              <stop offset="50%" stopColor="hsl(var(--soft-beige))" stopOpacity="0.5" />
+              <stop offset="100%" stopColor="hsl(var(--cream))" stopOpacity="0.2" />
+            </linearGradient>
+          </defs>
+          <path
+            fill="url(#wave-gradient-3)"
+            d="M0,160L48,170.7C96,181,192,203,288,197.3C384,192,480,160,576,154.7C672,149,768,171,864,192C960,213,1056,235,1152,229.3C1248,224,1344,192,1392,176L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+            className="animate-wave-fast"
+          />
+        </svg>
+      </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center min-h-screen py-20">
