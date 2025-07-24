@@ -1,4 +1,4 @@
-import { MessageCircle, User, Calendar } from "lucide-react";
+import { MessageCircle, User } from "lucide-react";
 import biancaPhoto from "@assets/image_1753310861101.png";
 import Captura_de_tela_2025_07_23_201402 from "@assets/Captura de tela 2025-07-23 201402.png";
 
@@ -29,17 +29,6 @@ export default function Hero() {
               >
                 <MessageCircle className="mr-3 h-7 w-7 group-hover:scale-110 group-hover:rotate-12 transition-all duration-300 relative z-10" />
                 <span className="relative z-10">Fale comigo</span>
-              </a>
-              
-              {/* Secondary CTA */}
-              <a 
-                href="https://wa.me/5511952442436?text=Olá! Gostaria de agendar uma consulta para conversar sobre meu caso." 
-                className="border-2 border-[hsl(var(--warm-brown))] text-[hsl(var(--dark-brown))] bg-white/80 backdrop-blur-sm px-10 py-5 rounded-full font-semibold text-lg hover:bg-[hsl(var(--warm-brown))] hover:text-white hover:scale-105 hover:shadow-xl transition-all duration-300 flex items-center justify-center group"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <Calendar className="mr-3 h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
-                Agende sua Consulta
               </a>
             </div>
           </div>
