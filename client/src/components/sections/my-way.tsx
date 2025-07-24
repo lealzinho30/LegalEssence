@@ -63,9 +63,7 @@ export default function MyWay() {
         <div className="bg-gradient-to-r from-[hsl(var(--soft-beige))]/30 to-[hsl(var(--cream))]/30 rounded-3xl p-8 md:p-12">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h3 className="text-2xl md:text-3xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
-                Por que escolher uma advogada jovem?
-              </h3>
+              <h3 className="text-2xl md:text-3xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>Por que me escolher?</h3>
               <div className="space-y-4 text-[hsl(var(--dark-brown))]">
                 <div className="flex items-start">
                   <Zap className="text-[hsl(var(--warm-brown))] mr-3 mt-1 h-5 w-5 flex-shrink-0" />
