@@ -66,7 +66,7 @@ export default function MyWay() {
               <h3 className="text-2xl md:text-3xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
                 Por que escolher uma advogada jovem?
               </h3>
-              <div className="space-y-4 text-[#604f42]">
+              <div className="space-y-4 text-[hsl(var(--dark-brown))]">
                 <div className="flex items-start">
                   <Zap className="text-[hsl(var(--warm-brown))] mr-3 mt-1 h-5 w-5 flex-shrink-0" />
                   <span><strong>Energia e dinamismo:</strong> Trago uma abordagem moderna e ágil para resolver seus casos</span>

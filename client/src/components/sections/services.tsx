@@ -47,11 +47,10 @@ export default function Services() {
               </ul>
               <a 
                 href="#contato" 
-                className="inline-flex items-center text-[#a8b67c] font-semibold hover:text-[#95a366] transition-colors"
-                style={{ color: '#a8b67c' }}
+                className="inline-flex items-center text-[hsl(var(--warm-brown))] font-semibold hover:text-[hsl(var(--dark-brown))] transition-colors"
               >
-                <span style={{ color: '#a8b67c' }}>Saiba mais</span>
-                <ArrowRight className="ml-2 h-4 w-4" style={{ color: '#a8b67c' }} />
+                Saiba mais
+                <ArrowRight className="ml-2 h-4 w-4" />
               </a>
             </div>
           </div>
@@ -88,11 +87,10 @@ export default function Services() {
               </ul>
               <a 
                 href="#contato" 
-                className="inline-flex items-center text-[#d4af37] font-semibold hover:text-[#b8941f] transition-colors"
-                style={{ color: '#d4af37' }}
+                className="inline-flex items-center text-[hsl(var(--warm-brown))] font-semibold hover:text-[hsl(var(--dark-brown))] transition-colors"
               >
-                <span style={{ color: '#d4af37' }}>Saiba mais</span>
-                <ArrowRight className="ml-2 h-4 w-4" style={{ color: '#d4af37' }} />
+                Saiba mais
+                <ArrowRight className="ml-2 h-4 w-4" />
               </a>
             </div>
           </div>

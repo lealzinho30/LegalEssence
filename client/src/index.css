@@ -27,16 +27,16 @@
   --ring: hsl(25, 30%, 65%);
   --radius: 0.75rem;
   
-  /* Custom colors for Bianca Weber brand - Enhanced palette */
-  --warm-brown: hsl(25, 45%, 55%);
-  --soft-beige: hsl(44, 40%, 92%);
-  --soft-green: hsl(140, 35%, 68%);
-  --light-gold: hsl(25, 45%, 65%);
-  --cream: hsl(44, 50%, 98%);
-  --dark-brown: hsl(25, 45%, 30%);
-  --deep-gold: hsl(25, 50%, 60%);
-  --sage-green: hsl(120, 25%, 65%);
-  --rose-gold: hsl(20, 40%, 65%);
+  /* Custom colors for Bianca Weber brand - Improved contrast */
+  --warm-brown: hsl(25, 35%, 45%);
+  --soft-beige: hsl(44, 25%, 95%);
+  --soft-green: hsl(140, 40%, 50%);
+  --light-gold: hsl(40, 50%, 55%);
+  --cream: hsl(44, 40%, 97%);
+  --dark-brown: hsl(25, 35%, 20%);
+  --deep-gold: hsl(35, 45%, 50%);
+  --sage-green: hsl(120, 30%, 55%);
+  --rose-gold: hsl(20, 35%, 60%);
 }
 
 .dark {
@@ -192,39 +192,20 @@
     display: none; /* Temporarily disable shimmer effect */
   }
 
-  /* Comprehensive visibility fix for all interactive elements */
-  button, .btn, a[role="button"], [class*="bg-gradient"], [class*="bg-[#"] {
+  /* Clean up button and interactive element styles */
+  button, .btn, a[role="button"] {
     position: relative;
     z-index: 10;
   }
 
-  /* Dark button backgrounds - force white text */
-  [class*="bg-[#5c4a3d]"], [class*="bg-[#7d6047]"], [class*="bg-gradient"], 
-  .bg-green-500, .bg-green-600 {
-    color: white !important;
+  /* Ensure proper text contrast on all backgrounds */
+  .bg-gradient-to-r {
+    color: white;
   }
 
-  [class*="bg-[#5c4a3d]"] *, [class*="bg-[#7d6047]"] *, [class*="bg-gradient"] *, 
-  .bg-green-500 *, .bg-green-600 * {
-    color: white !important;
-  }
-
-  /* Text elements with inline styles should take precedence */
-  [style*="color: white"] {
-    color: white !important;
-  }
-
-  [style*="color: #7d6047"] {
-    color: #7d6047 !important;
-  }
-
-  [style*="color: #a8b67c"] {
-    color: #a8b67c !important;
-  }
-
-  /* Ensure all span and svg elements respect their parent's styling */
+  /* Remove all forced color overrides - let components manage their own colors */
   button span, button svg, a span, a svg {
-    color: inherit !important;
+    color: inherit;
   }
 
   /* Floating animation for enhanced visual appeal */
