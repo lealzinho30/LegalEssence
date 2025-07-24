@@ -44,13 +44,13 @@ export default function Header() {
             ))}
             <a
               href="/portal"
-              className="bg-[hsl(var(--soft-green))] text-white px-4 py-2 rounded-full hover:bg-[hsl(var(--soft-green))]/90 transition-all duration-300 hover:scale-105 hover:shadow-lg text-sm"
+              className="bg-[hsl(var(--soft-green))] text-[hsl(var(--cream))] px-4 py-2 rounded-full hover:bg-[hsl(var(--soft-green))]/90 transition-all duration-300 hover:scale-105 hover:shadow-lg text-sm"
             >
               Portal do Cliente
             </a>
             <a
               href="#contato"
-              className="bg-[hsl(var(--warm-brown))] text-white px-6 py-2 rounded-full hover:bg-[hsl(var(--dark-brown))] transition-all duration-300 hover:scale-105 hover:shadow-lg"
+              className="bg-[hsl(var(--warm-brown))] text-[hsl(var(--cream))] px-6 py-2 rounded-full hover:bg-[hsl(var(--dark-brown))] transition-all duration-300 hover:scale-105 hover:shadow-lg"
             >
               Contato
             </a>
@@ -85,14 +85,14 @@ export default function Header() {
               ))}
               <a
                 href="/portal"
-                className="bg-[hsl(var(--soft-green))] text-white px-4 py-2 rounded-full hover:bg-[hsl(var(--soft-green))]/80 transition-colors text-center text-sm"
+                className="bg-[hsl(var(--soft-green))] text-[hsl(var(--cream))] px-4 py-2 rounded-full hover:bg-[hsl(var(--soft-green))]/80 transition-colors text-center text-sm"
                 onClick={() => setIsMenuOpen(false)}
               >
                 Portal do Cliente
               </a>
               <a
                 href="#contato"
-                className="bg-[hsl(var(--warm-brown))] text-white px-6 py-2 rounded-full hover:bg-[hsl(var(--dark-brown))] transition-colors text-center"
+                className="bg-[hsl(var(--warm-brown))] text-[hsl(var(--cream))] px-6 py-2 rounded-full hover:bg-[hsl(var(--dark-brown))] transition-colors text-center"
                 onClick={() => setIsMenuOpen(false)}
               >
                 Contato

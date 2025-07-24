@@ -29,7 +29,7 @@ export default function Hero() {
               {/* Primary CTA - Consulta */}
               <a 
                 href="https://wa.me/5511952442436?text=Olá! Gostaria de agendar uma consulta para conversar sobre meu caso." 
-                className="bg-gradient-to-r from-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))] text-white px-10 py-5 rounded-full font-bold text-lg hover:scale-105 hover:shadow-2xl transition-all duration-300 flex items-center justify-center group relative overflow-hidden shadow-lg"
+                className="bg-gradient-to-r from-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))] text-[hsl(var(--cream))] px-10 py-5 rounded-full font-bold text-lg hover:scale-105 hover:shadow-2xl transition-all duration-300 flex items-center justify-center group relative overflow-hidden shadow-lg"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -41,7 +41,7 @@ export default function Hero() {
               <div className="flex flex-col sm:flex-row gap-4">
                 <a 
                   href="https://wa.me/5511952442436" 
-                  className="bg-[hsl(var(--soft-green))] text-white px-8 py-4 rounded-full font-semibold hover:bg-[hsl(var(--soft-green))]/90 hover:scale-105 hover:shadow-lg transition-all duration-300 flex items-center justify-center group"
+                  className="bg-[hsl(var(--soft-green))] text-[hsl(var(--cream))] px-8 py-4 rounded-full font-semibold hover:bg-[hsl(var(--soft-green))]/90 hover:scale-105 hover:shadow-lg transition-all duration-300 flex items-center justify-center group"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -50,7 +50,7 @@ export default function Hero() {
                 </a>
                 <a 
                   href="#sobre" 
-                  className="border-2 border-[hsl(var(--warm-brown))] text-[hsl(var(--dark-brown))] px-8 py-4 rounded-full font-semibold hover:bg-[hsl(var(--warm-brown))] hover:text-white hover:scale-105 hover:shadow-lg transition-all duration-300 flex items-center justify-center group"
+                  className="border-2 border-[hsl(var(--warm-brown))] text-[hsl(var(--dark-brown))] px-8 py-4 rounded-full font-semibold hover:bg-[hsl(var(--warm-brown))] hover:text-[hsl(var(--cream))] hover:scale-105 hover:shadow-lg transition-all duration-300 flex items-center justify-center group"
                 >
                   <User className="mr-2 h-5 w-5 group-hover:scale-110 transition-transform duration-300" />
                   Conhecer Bianca

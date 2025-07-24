@@ -198,10 +198,7 @@
     z-index: 10;
   }
 
-  /* Ensure proper text contrast on all backgrounds */
-  .bg-gradient-to-r {
-    color: white;
-  }
+  /* Remove forced white text color - let components use theme colors */
 
   /* Remove all forced color overrides - let components manage their own colors */
   button span, button svg, a span, a svg {
