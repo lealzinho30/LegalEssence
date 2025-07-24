@@ -31,7 +31,7 @@ export default function ClientPortal() {
   const getStatusColor = (status: string) => {
     switch (status) {
       case "Em análise":
-        return "bg-yellow-100 text-yellow-800 border-yellow-200";
+        return "bg-[hsl(var(--light-gold))]/20 text-[hsl(var(--dark-brown))] border-[hsl(var(--light-gold))]/30";
       case "Em andamento":
         return "bg-blue-100 text-blue-800 border-blue-200";
       case "Concluído":
@@ -57,7 +57,7 @@ export default function ClientPortal() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-50">
+    <div className="min-h-screen bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))] to-[hsl(var(--warm-brown))]/10">
       <div className="container mx-auto px-4 py-8">
         {/* Header */}
         <div className="text-center mb-12">

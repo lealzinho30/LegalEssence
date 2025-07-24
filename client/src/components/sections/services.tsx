@@ -101,8 +101,8 @@ export default function Services() {
           <div className="max-w-4xl mx-auto">
             <div className="grid md:grid-cols-3 gap-8 items-center">
               <div className="relative rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-500 group">
-                <div className="aspect-square bg-gradient-to-br from-amber-100 to-yellow-100 flex items-center justify-center">
-                  <svg className="w-20 h-20 text-amber-600/50" fill="currentColor" viewBox="0 0 24 24">
+                <div className="aspect-square bg-gradient-to-br from-[hsl(var(--warm-brown))]/20 to-[hsl(var(--light-gold))]/20 flex items-center justify-center">
+                  <svg className="w-20 h-20 text-[hsl(var(--warm-brown))]/50" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M16 4c0-1.11.89-2 2-2s2 .89 2 2-.89 2-2 2-2-.89-2-2zM4 18v-6h2.5l6 6H4zm16.5-9.5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5-.67-1.5-1.5-1.5z"/>
                   </svg>
                 </div>

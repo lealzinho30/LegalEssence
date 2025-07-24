@@ -14,7 +14,7 @@ Preferred communication style: Simple, everyday language.
 - **Framework**: React 18 with TypeScript
 - **Build Tool**: Vite for fast development and optimized builds
 - **Routing**: Wouter for lightweight client-side routing
-- **Styling**: Tailwind CSS with custom warm color palette (beiges, browns, soft greens, light gold)
+- **Styling**: Tailwind CSS with custom warm color palette (beiges, browns, soft greens, darker brown tones)
 - **UI Components**: Shadcn/ui component library with Radix UI primitives
 - **State Management**: TanStack Query (React Query) for server state management
 - **Forms**: React Hook Form with Zod validation
@@ -105,8 +105,16 @@ Preferred communication style: Simple, everyday language.
 ### Database Schema
 - **Users Table**: Basic user management with PostgreSQL backend
 - **Contacts Table**: Contact form submissions with case type categorization and timestamps
+- **Cases Table**: Legal case management with client information, status tracking, and timeline updates
+- **Case Updates Table**: Timeline of case events and communications visible to clients
 - **Database System**: Neon PostgreSQL with Drizzle ORM for type-safe database operations
 - **Migration System**: Drizzle Kit for schema synchronization (`npm run db:push`)
+
+### Recent Changes (July 2025)
+- **Color Scheme Updated**: Changed from golden/amber tones to darker brown throughout the entire site
+- **Client Portal**: Full implementation with case tracking, email-based login, and timeline updates
+- **Portal Integration**: Added "Portal do Cliente" link to main navigation menu
+- **Sample Data**: Created test cases with client emails: maria.silva@email.com, joao.santos@email.com, ana.costa@email.com
 
 ### Hosting Considerations
 - Designed for deployment on platforms supporting Node.js and PostgreSQL

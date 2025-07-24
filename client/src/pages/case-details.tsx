@@ -38,7 +38,7 @@ export default function CaseDetails() {
   const getStatusColor = (status: string) => {
     switch (status) {
       case "Em análise":
-        return "bg-yellow-100 text-yellow-800 border-yellow-200";
+        return "bg-[hsl(var(--light-gold))]/20 text-[hsl(var(--dark-brown))] border-[hsl(var(--light-gold))]/30";
       case "Em andamento":
         return "bg-blue-100 text-blue-800 border-blue-200";
       case "Concluído":
@@ -91,7 +91,7 @@ export default function CaseDetails() {
 
   if (caseLoading) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-50 flex items-center justify-center">
+      <div className="min-h-screen bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))] to-[hsl(var(--warm-brown))]/10 flex items-center justify-center">
         <div className="text-center">
           <div className="inline-block animate-spin rounded-full h-8 w-8 border-b-2 border-[hsl(var(--warm-brown))]"></div>
           <p className="mt-2 text-[hsl(var(--dark-brown))]/60">Carregando caso...</p>
@@ -102,7 +102,7 @@ export default function CaseDetails() {
 
   if (!caseData) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-50 flex items-center justify-center">
+      <div className="min-h-screen bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))] to-[hsl(var(--warm-brown))]/10 flex items-center justify-center">
         <Card className="max-w-md">
           <CardContent className="text-center py-8">
             <AlertCircle className="mx-auto h-12 w-12 text-red-400 mb-4" />
@@ -122,7 +122,7 @@ export default function CaseDetails() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-50">
+    <div className="min-h-screen bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))] to-[hsl(var(--warm-brown))]/10">
       <div className="container mx-auto px-4 py-8">
         {/* Header */}
         <div className="flex items-center mb-8">
