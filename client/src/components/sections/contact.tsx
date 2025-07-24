@@ -170,15 +170,16 @@ export default function Contact() {
               
               <Button 
                 type="submit" 
-                className="w-full bg-[hsl(var(--dark-brown))] hover:bg-[hsl(var(--warm-brown))] hover:scale-105 hover:shadow-lg py-4 h-auto transition-all duration-300 group border-2 border-[hsl(var(--dark-brown))] shadow-lg text-white font-semibold relative z-10"
+                className="w-full bg-[#5c4a3d] hover:bg-[#7d6047] text-white hover:scale-105 hover:shadow-lg py-4 h-auto transition-all duration-300 group border-2 border-[#5c4a3d] shadow-lg font-semibold relative z-20"
                 disabled={submitContactForm.isPending}
+                style={{ color: 'white !important', backgroundColor: '#5c4a3d' }}
               >
                 {submitContactForm.isPending ? (
-                  "Enviando..."
+                  <span style={{ color: 'white' }}>Enviando...</span>
                 ) : (
                   <>
-                    <Send className="mr-2 h-4 w-4 group-hover:translate-x-1 transition-transform duration-300" />
-                    Enviar mensagem
+                    <Send className="mr-2 h-4 w-4 group-hover:translate-x-1 transition-transform duration-300" style={{ color: 'white' }} />
+                    <span style={{ color: 'white' }}>Enviar mensagem</span>
                   </>
                 )}
               </Button>
@@ -201,12 +202,13 @@ export default function Contact() {
                 </p>
                 <a 
                   href="https://wa.me/5511952442436?text=Olá! Gostaria de agendar uma consulta para conversar sobre meu caso." 
-                  className="inline-flex items-center bg-gradient-to-r from-[hsl(var(--dark-brown))] to-[hsl(var(--warm-brown))] text-white px-6 py-3 rounded-full font-semibold hover:scale-105 hover:shadow-lg transition-all duration-300 group/btn shadow-md"
+                  className="inline-flex items-center bg-gradient-to-r from-[#5c4a3d] to-[#7d6047] text-white px-6 py-3 rounded-full font-semibold hover:scale-105 hover:shadow-lg transition-all duration-300 group/btn shadow-md"
                   target="_blank"
                   rel="noopener noreferrer"
+                  style={{ color: 'white !important' }}
                 >
-                  <Calendar className="mr-2 h-4 w-4 group-hover/btn:scale-110 transition-transform duration-300" />
-                  Agendar Agora
+                  <Calendar className="mr-2 h-4 w-4 group-hover/btn:scale-110 transition-transform duration-300" style={{ color: 'white' }} />
+                  <span style={{ color: 'white' }}>Agendar Agora</span>
                 </a>
               </div>
             </div>
