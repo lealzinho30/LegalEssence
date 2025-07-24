@@ -2,6 +2,7 @@ import { Home, Monitor, MessageSquare, Clock, Zap, Smartphone, Handshake, Video,
 import { SiWhatsapp } from "react-icons/si";
 import biancaPhoto from "@assets/image_1753310861101.png";
 import googleMeetLogo from "@assets/image_1753327066893.png";
+import clockIcon from "@assets/image_1753327263844.png";
 
 export default function MyWay() {
   return (
@@ -84,8 +85,12 @@ export default function MyWay() {
             <div className="bg-gradient-to-br from-[hsl(var(--warm-brown))]/15 to-[hsl(var(--cream))]/60 backdrop-blur-sm rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-500 hover:scale-105 hover:-translate-y-2 relative overflow-hidden border border-[hsl(var(--warm-brown))]/30">
               <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--warm-brown))]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <div className="relative z-10 text-center">
-                <div className="w-24 h-24 bg-gradient-to-br from-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))] rounded-3xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-300 shadow-2xl group-hover:shadow-[hsl(var(--warm-brown))]/30">
-                  <Clock className="text-white h-12 w-12 group-hover:scale-110 transition-transform duration-300" />
+                <div className="w-24 h-24 bg-white rounded-3xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-300 shadow-2xl group-hover:shadow-[hsl(var(--warm-brown))]/30 p-3">
+                  <img 
+                    src={clockIcon} 
+                    alt="Clock" 
+                    className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300"
+                  />
                 </div>
                 <h3 className="font-bold text-[hsl(var(--dark-brown))] mb-3 text-lg">Horários Flexíveis</h3>
                 <p className="text-[hsl(var(--dark-brown))]/80 text-sm leading-relaxed">
