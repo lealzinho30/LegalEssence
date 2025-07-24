@@ -85,24 +85,16 @@ export default function Testimonials() {
   };
 
   return (
-    <section id="depoimentos" className="py-20 bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))]/30 to-[hsl(var(--warm-brown))]/5 relative overflow-hidden">
-      {/* Background Decorations */}
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-20 right-20 w-32 h-32 bg-[hsl(var(--light-gold))]/10 rounded-full blur-2xl animate-float-slow"></div>
-        <div className="absolute bottom-32 left-16 w-40 h-40 bg-[hsl(var(--warm-brown))]/8 rounded-full blur-3xl animate-float-medium"></div>
-        <div className="absolute top-1/2 right-1/4 w-6 h-6 bg-[hsl(var(--soft-green))]/20 rounded-full animate-pulse"></div>
-      </div>
+    <section id="depoimentos" className="py-24 bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))]/30 to-[hsl(var(--warm-brown))]/5 relative">
+      {/* Simple Background */}
+      <div className="absolute inset-0 bg-[hsl(var(--soft-beige))]/10"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        {/* Enhanced Title */}
+        {/* Title */}
         <div className="text-center mb-16">
-          <div className="flex items-center justify-center mb-4">
-            <Heart className="text-[hsl(var(--warm-brown))] h-8 w-8 mr-3 animate-pulse" />
-            <h2 className="text-3xl md:text-4xl font-bold text-[hsl(var(--dark-brown))]" style={{ fontFamily: 'Playfair Display, serif' }}>
-              Histórias de quem confia em mim
-            </h2>
-            <Heart className="text-[hsl(var(--warm-brown))] h-8 w-8 ml-3 animate-pulse" />
-          </div>
+          <h2 className="text-3xl md:text-4xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
+            Histórias de quem confia em mim
+          </h2>
           <p className="text-lg text-[hsl(var(--dark-brown))]/80 max-w-2xl mx-auto">
             Experiências reais com meu atendimento humanizado
           </p>
@@ -121,13 +113,12 @@ export default function Testimonials() {
                     <div className="absolute inset-0 bg-gradient-to-br from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                     
                     <div className="relative z-10">
-                      {/* Rating Stars with Animation */}
-                      <div className="flex mb-6 justify-center">
+                      {/* Rating Stars */}
+                      <div className="flex mb-6 justify-center gap-1">
                         {[...Array(testimonial.rating)].map((_, i) => (
                           <Star 
                             key={i} 
-                            className="w-6 h-6 text-[hsl(var(--light-gold))] fill-current hover:scale-110 transition-transform duration-300" 
-                            style={{ animationDelay: `${i * 0.1}s` }}
+                            className="w-6 h-6 text-[hsl(var(--light-gold))] fill-current" 
                           />
                         ))}
                       </div>
@@ -139,7 +130,7 @@ export default function Testimonials() {
                       
                       {/* Professional Avatar and Info */}
                       <div className="flex items-center justify-center">
-                        <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))] rounded-full flex items-center justify-center mr-4 shadow-lg hover:scale-110 transition-all duration-300">
+                        <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))] rounded-full flex items-center justify-center mr-4 shadow-lg">
                           <span className="text-white font-bold text-lg">
                             {testimonial.avatar}
                           </span>
@@ -159,16 +150,16 @@ export default function Testimonials() {
           {/* Navigation Arrows */}
           <button 
             onClick={prevSlide}
-            className="absolute left-4 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-110 transition-all duration-300 group border border-[hsl(var(--warm-brown))]/20"
+            className="absolute left-4 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-white/90 rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300 border border-[hsl(var(--warm-brown))]/20"
           >
-            <ChevronLeft className="text-[hsl(var(--warm-brown))] h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
+            <ChevronLeft className="text-[hsl(var(--warm-brown))] h-6 w-6" />
           </button>
           
           <button 
             onClick={nextSlide}
-            className="absolute right-4 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-110 transition-all duration-300 group border border-[hsl(var(--warm-brown))]/20"
+            className="absolute right-4 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-white/90 rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300 border border-[hsl(var(--warm-brown))]/20"
           >
-            <ChevronRight className="text-[hsl(var(--warm-brown))] h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
+            <ChevronRight className="text-[hsl(var(--warm-brown))] h-6 w-6" />
           </button>
 
           {/* Dots Indicator */}

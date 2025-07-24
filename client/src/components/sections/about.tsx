@@ -6,19 +6,18 @@ export default function About() {
     <section id="sobre" className="py-20 bg-gradient-to-br from-[hsl(var(--soft-beige))]/60 via-[hsl(var(--cream))]/80 to-[hsl(var(--light-gold))]/20">
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Photo */}
-          <div className="relative group floating-element">
+          <div className="relative order-2 lg:order-1">
             <img 
               src={biancaPhoto} 
               alt="Bianca Weber" 
-              className="w-full rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 hover:scale-105"
+              className="w-full max-w-lg mx-auto lg:mx-0 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300"
             />
-            
           </div>
 
           {/* Content */}
-          <div>
+          <div className="order-1 lg:order-2 text-center lg:text-left">
             <h2 className="text-3xl md:text-4xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
               Sobre Bianca Weber
             </h2>

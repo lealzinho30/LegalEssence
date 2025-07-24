@@ -75,19 +75,9 @@ export default function Contact() {
   };
 
   return (
-    <section id="contato" className="py-20 relative overflow-hidden">
-      {/* Sophisticated Background Animation */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))]/35 via-[hsl(var(--warm-brown))]/8 to-[hsl(var(--light-gold))]/12 animate-gradient-shift"></div>
-      
-      {/* Elegant floating elements */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-1/5 left-1/6 w-28 h-28 bg-gradient-to-br from-[hsl(var(--light-gold))]/12 to-[hsl(var(--warm-brown))]/8 rounded-full blur-2xl animate-float-gentle"></div>
-        <div className="absolute bottom-1/4 right-1/5 w-36 h-36 bg-gradient-to-tl from-[hsl(var(--rose-gold))]/10 to-[hsl(var(--sage-green))]/6 rounded-full blur-2xl animate-float-gentle-2"></div>
-        <div className="absolute top-1/2 right-1/3 w-8 h-8 border border-[hsl(var(--warm-brown))]/10 rotate-45 animate-float-gentle-3"></div>
-        <div className="absolute top-1/3 left-1/4 w-3 h-3 bg-[hsl(var(--light-gold))]/18 rounded-full animate-pulse-subtle"></div>
-        <div className="absolute bottom-1/3 left-1/3 w-2 h-2 bg-[hsl(var(--sage-green))]/20 rounded-full animate-fade-in-out"></div>
-        <div className="absolute top-2/3 right-1/4 w-1 h-1 bg-[hsl(var(--warm-brown))]/25 rounded-full animate-fade-in-out"></div>
-      </div>
+    <section id="contato" className="py-24 bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))]/30 to-[hsl(var(--warm-brown))]/5 relative">
+      {/* Simple Background */}
+      <div className="absolute inset-0 bg-[hsl(var(--soft-beige))]/20"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-16">

@@ -27,16 +27,16 @@
   --ring: hsl(25, 30%, 65%);
   --radius: 0.75rem;
   
-  /* Custom colors for Bianca Weber brand - Improved contrast */
-  --warm-brown: hsl(25, 35%, 45%);
+  /* Custom colors for Bianca Weber brand - Optimized contrast */
+  --warm-brown: hsl(25, 40%, 45%);
   --soft-beige: hsl(44, 25%, 95%);
-  --soft-green: hsl(140, 40%, 50%);
-  --light-gold: hsl(40, 50%, 55%);
+  --soft-green: hsl(140, 45%, 50%);
+  --light-gold: hsl(40, 55%, 55%);
   --cream: hsl(44, 40%, 97%);
-  --dark-brown: hsl(25, 35%, 20%);
-  --deep-gold: hsl(35, 45%, 50%);
-  --sage-green: hsl(120, 30%, 55%);
-  --rose-gold: hsl(20, 35%, 60%);
+  --dark-brown: hsl(25, 40%, 20%);
+  --deep-gold: hsl(35, 50%, 50%);
+  --sage-green: hsl(120, 35%, 55%);
+  --rose-gold: hsl(20, 40%, 60%);
 }
 
 .dark {
@@ -69,14 +69,36 @@
   body {
     @apply bg-background text-foreground font-sans antialiased;
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
   }
 
   h1, h2, h3, h4, h5, h6 {
     font-family: 'Playfair Display', serif;
+    line-height: 1.2;
+    font-weight: 600;
+  }
+
+  p {
+    line-height: 1.7;
   }
 }
 
-/* Sophisticated Background Animations */
+/* Card Styles */
+.card-elegant {
+  background: linear-gradient(135deg, hsl(var(--cream)) 0%, hsl(var(--soft-beige)) 100%);
+  border: 1px solid hsl(var(--warm-brown) / 0.1);
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, hsl(var(--cream)) 0%, hsl(var(--soft-beige)) 50%, hsl(var(--warm-brown) / 0.05) 100%);
+}
+
+.nav-sticky {
+  background: rgba(249, 247, 244, 0.95);
+  backdrop-filter: blur(10px);
+}
+
+/* Smooth Animations */
 @keyframes gradientShift {
   0%, 100% {
     background-position: 0% 50%;
@@ -120,6 +142,19 @@
   50% {
     opacity: 0.3;
   }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.floating-element {
+  animation: float 6s ease-in-out infinite;
 }
 
 @keyframes shimmer {
