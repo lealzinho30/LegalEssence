@@ -166,18 +166,7 @@ export default function Blog() {
           </div>
         </div>
 
-        {/* Call to Action */}
-        <div className="text-center bg-gradient-to-r from-[hsl(var(--soft-beige))]/30 to-[hsl(var(--cream))]/40 rounded-2xl p-8 border border-[hsl(var(--warm-brown))]/10">
-          <h3 className="text-xl font-bold text-[hsl(var(--dark-brown))] mb-4">Tem dúvidas sobre seu caso?</h3>
-          <p className="text-[hsl(var(--dark-brown))]/80 mb-6">Vamos conversar! Explico tudo de forma clara e personalizada para sua situação.</p>
-          <a 
-            href="#contato" 
-            className="inline-flex items-center bg-[hsl(var(--warm-brown))] text-white px-6 py-3 rounded-full font-semibold hover:bg-[hsl(var(--dark-brown))] hover:scale-105 transition-all duration-300 group shadow-lg"
-          >
-            Conversar sobre meu caso
-            <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform duration-300" />
-          </a>
-        </div>
+
       </div>
     </section>
   );
