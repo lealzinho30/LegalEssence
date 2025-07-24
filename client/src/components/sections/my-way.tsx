@@ -1,4 +1,5 @@
 import { Home, Monitor, MessageSquare, Clock, Zap, Smartphone, Handshake, Video, MessageCircle, Heart, Star, Shield, Users } from "lucide-react";
+import { SiGooglemeet, SiWhatsapp } from "react-icons/si";
 import biancaPhoto from "@assets/image_1753310861101.png";
 
 export default function MyWay() {
@@ -40,14 +41,14 @@ export default function MyWay() {
         </div>
 
         {/* Enhanced Service Cards */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-          {/* Presencial Card */}
+        <div className="grid sm:grid-cols-1 lg:grid-cols-3 gap-8 mb-16 max-w-5xl mx-auto">
+          {/* Reuniões Presenciais com Google Meet */}
           <div className="group cursor-pointer animate-fade-in" style={{ animationDelay: '0.1s' }}>
             <div className="bg-gradient-to-br from-[hsl(var(--soft-beige))]/80 to-[hsl(var(--cream))]/60 backdrop-blur-sm rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-500 hover:scale-105 hover:-translate-y-2 relative overflow-hidden border border-[hsl(var(--warm-brown))]/20">
               <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--light-gold))]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <div className="relative z-10 text-center">
-                <div className="w-24 h-24 bg-gradient-to-br from-[hsl(var(--dark-brown))] to-[hsl(var(--warm-brown))] rounded-3xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-300 shadow-2xl group-hover:shadow-[hsl(var(--light-gold))]/30">
-                  <Home className="text-white h-12 w-12 group-hover:scale-110 transition-transform duration-300" />
+                <div className="w-24 h-24 bg-gradient-to-br from-[#0f9d58] to-[#34a853] rounded-3xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-300 shadow-2xl group-hover:shadow-[#0f9d58]/30">
+                  <SiGooglemeet className="text-white text-4xl group-hover:scale-110 transition-transform duration-300" />
                 </div>
                 <h3 className="font-bold text-[hsl(var(--dark-brown))] mb-3 text-lg">Reuniões Presenciais</h3>
                 <p className="text-[hsl(var(--dark-brown))]/80 text-sm leading-relaxed">
@@ -57,29 +58,13 @@ export default function MyWay() {
             </div>
           </div>
 
-          {/* Videochamadas Card */}
-          <div className="group cursor-pointer animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            <div className="bg-gradient-to-br from-[hsl(var(--light-gold))]/20 to-[hsl(var(--cream))]/60 backdrop-blur-sm rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-500 hover:scale-105 hover:-translate-y-2 relative overflow-hidden border border-[hsl(var(--light-gold))]/30">
-              <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--light-gold))]/15 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <div className="relative z-10 text-center">
-                <div className="w-24 h-24 bg-gradient-to-br from-[hsl(var(--light-gold))] to-[hsl(var(--deep-gold))] rounded-3xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-300 shadow-2xl group-hover:shadow-[hsl(var(--light-gold))]/40">
-                  <Video className="text-white h-12 w-12 group-hover:scale-110 transition-transform duration-300" />
-                </div>
-                <h3 className="font-bold text-[hsl(var(--dark-brown))] mb-3 text-lg">Videochamadas Humanizadas</h3>
-                <p className="text-[hsl(var(--dark-brown))]/80 text-sm leading-relaxed">
-                  Atendimento sem distância, com a mesma atenção de uma reunião presencial
-                </p>
-              </div>
-            </div>
-          </div>
-
           {/* WhatsApp Card */}
-          <div className="group cursor-pointer animate-fade-in" style={{ animationDelay: '0.3s' }}>
+          <div className="group cursor-pointer animate-fade-in" style={{ animationDelay: '0.2s' }}>
             <div className="bg-gradient-to-br from-[#25D366]/10 to-[hsl(var(--cream))]/60 backdrop-blur-sm rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-500 hover:scale-105 hover:-translate-y-2 relative overflow-hidden border border-[#25D366]/20">
               <div className="absolute inset-0 bg-gradient-to-br from-[#25D366]/15 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <div className="relative z-10 text-center">
                 <div className="w-24 h-24 bg-gradient-to-br from-[#25D366] to-[#128C7E] rounded-3xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-300 shadow-2xl group-hover:shadow-[#25D366]/30">
-                  <MessageSquare className="text-white h-12 w-12 group-hover:scale-110 transition-transform duration-300" />
+                  <SiWhatsapp className="text-white text-4xl group-hover:scale-110 transition-transform duration-300" />
                 </div>
                 <h3 className="font-bold text-[hsl(var(--dark-brown))] mb-3 text-lg">Sempre no WhatsApp</h3>
                 <p className="text-[hsl(var(--dark-brown))]/80 text-sm leading-relaxed">
@@ -89,8 +74,8 @@ export default function MyWay() {
             </div>
           </div>
 
-          {/* Flexibilidade Card */}
-          <div className="group cursor-pointer animate-fade-in" style={{ animationDelay: '0.4s' }}>
+          {/* Horários Flexíveis Card */}
+          <div className="group cursor-pointer animate-fade-in" style={{ animationDelay: '0.3s' }}>
             <div className="bg-gradient-to-br from-[hsl(var(--warm-brown))]/15 to-[hsl(var(--cream))]/60 backdrop-blur-sm rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-500 hover:scale-105 hover:-translate-y-2 relative overflow-hidden border border-[hsl(var(--warm-brown))]/30">
               <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--warm-brown))]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <div className="relative z-10 text-center">
