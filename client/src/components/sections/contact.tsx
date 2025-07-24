@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { MessageCircle, Mail, MapPin, Send, Calendar, Clock, Heart } from "lucide-react";
+import { SiWhatsapp } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -251,8 +252,8 @@ export default function Contact() {
               <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--soft-green))]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <div className="relative z-10">
                 <div className="text-center mb-4">
-                  <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--soft-green))] to-[hsl(var(--sage-green))] rounded-2xl flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-all duration-300 shadow-lg">
-                    <MessageCircle className="text-white h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
+                  <div className="w-16 h-16 bg-gradient-to-br from-[#25D366] to-[#128C7E] rounded-2xl flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-all duration-300 shadow-lg">
+                    <SiWhatsapp className="text-white h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
                   </div>
                   <h4 className="font-bold text-[hsl(var(--dark-brown))] text-lg mb-1">WhatsApp</h4>
                   <p className="text-[hsl(var(--dark-brown))]/70 font-semibold">(11) 95244-2436</p>
