@@ -45,12 +45,9 @@ export default function Blog() {
         <div className="absolute bottom-32 right-16 w-16 h-16 bg-[hsl(var(--warm-brown))]/8 rounded-full animate-float-medium"></div>
         <div className="absolute top-1/2 left-1/4 w-2 h-2 bg-[hsl(var(--soft-green))]/30 rounded-full animate-pulse"></div>
       </div>
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
-            Aprenda com quem entende
-          </h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>Dicas e Orientações</h2>
           <p className="text-lg text-[hsl(var(--dark-brown))]/80 max-w-2xl mx-auto">
             Orientações práticas e dicas valiosas para resolver suas dúvidas jurídicas de forma simples e clara
           </p>
