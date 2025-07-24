@@ -5,8 +5,35 @@ import familyUnityImage from "@assets/Design sem nome (24)_1753320942361.png";
 
 export default function Services() {
   return (
-    <section id="servicos" className="py-20 gradient-bg">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="servicos" className="py-20 gradient-bg relative overflow-hidden">
+      {/* Animated Background Effects */}
+      <div className="absolute inset-0 pointer-events-none">
+        {/* Floating Legal-themed Elements */}
+        <div className="absolute top-24 left-8 w-4 h-4 bg-[hsl(var(--soft-green))]/20 rounded-full animate-float-slow"></div>
+        <div className="absolute top-1/4 right-12 w-3 h-3 bg-[hsl(var(--light-gold))]/25 rounded-full animate-bounce-gentle"></div>
+        <div className="absolute bottom-1/4 left-1/4 w-5 h-5 bg-[hsl(var(--warm-brown))]/15 rounded-full animate-float-fast"></div>
+        <div className="absolute bottom-20 right-20 w-2 h-2 bg-[hsl(var(--rose-gold))]/30 rounded-full animate-float-medium"></div>
+        
+        {/* Rotating Justice Scales (Abstract) */}
+        <div className="absolute top-40 right-1/4 w-10 h-10 border-2 border-[hsl(var(--warm-brown))]/15 rounded-full animate-spin-slow"></div>
+        <div className="absolute bottom-40 left-1/3 w-8 h-8 border border-[hsl(var(--light-gold))]/20 rotate-45 animate-pulse-gentle"></div>
+        
+        {/* Document-like Shapes */}
+        <div className="absolute top-60 left-20 w-6 h-8 bg-[hsl(var(--soft-beige))]/20 rounded-sm animate-float-slow"></div>
+        <div className="absolute bottom-60 right-16 w-4 h-6 bg-[hsl(var(--cream))]/25 rounded-sm animate-wiggle"></div>
+        
+        {/* Professional Gradient Orbs */}
+        <div className="absolute top-20 right-20 w-40 h-40 bg-gradient-radial from-[hsl(var(--soft-green))]/8 to-transparent rounded-full animate-pulse-slow"></div>
+        <div className="absolute bottom-20 left-20 w-36 h-36 bg-gradient-radial from-[hsl(var(--light-gold))]/8 to-transparent rounded-full animate-float-medium"></div>
+        
+        {/* Subtle Grid Pattern */}
+        <div className="absolute inset-0 opacity-5" style={{
+          backgroundImage: `radial-gradient(circle at 1px 1px, hsl(var(--warm-brown)) 1px, transparent 0)`,
+          backgroundSize: '20px 20px'
+        }}></div>
+      </div>
+      
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10"></div>
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
             Serviços Especializados

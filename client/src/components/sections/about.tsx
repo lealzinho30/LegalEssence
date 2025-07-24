@@ -3,8 +3,31 @@ import biancaPhoto from "@assets/image_1753310861101.png";
 
 export default function About() {
   return (
-    <section id="sobre" className="py-20 warm-gradient">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="sobre" className="py-20 warm-gradient relative overflow-hidden">
+      {/* Animated Background Effects */}
+      <div className="absolute inset-0 pointer-events-none">
+        {/* Floating Particles */}
+        <div className="absolute top-20 left-10 w-3 h-3 bg-[hsl(var(--light-gold))]/30 rounded-full animate-float-slow"></div>
+        <div className="absolute top-40 right-20 w-2 h-2 bg-[hsl(var(--warm-brown))]/40 rounded-full animate-float-medium"></div>
+        <div className="absolute bottom-40 left-20 w-4 h-4 bg-[hsl(var(--soft-green))]/25 rounded-full animate-float-fast"></div>
+        <div className="absolute bottom-20 right-40 w-2 h-2 bg-[hsl(var(--rose-gold))]/35 rounded-full animate-float-slow"></div>
+        <div className="absolute top-60 left-40 w-3 h-3 bg-[hsl(var(--deep-gold))]/30 rounded-full animate-float-medium"></div>
+        
+        {/* Geometric Shapes */}
+        <div className="absolute top-32 right-16 w-8 h-8 border border-[hsl(var(--warm-brown))]/20 rotate-45 animate-rotate-slow"></div>
+        <div className="absolute bottom-32 left-16 w-6 h-6 border border-[hsl(var(--light-gold))]/25 animate-pulse-gentle"></div>
+        <div className="absolute top-1/2 right-32 w-5 h-5 bg-[hsl(var(--soft-green))]/15 transform rotate-12 animate-wiggle"></div>
+        
+        {/* Gradient Orbs */}
+        <div className="absolute top-16 left-1/4 w-32 h-32 bg-gradient-to-br from-[hsl(var(--light-gold))]/10 to-[hsl(var(--warm-brown))]/15 rounded-full blur-xl animate-pulse-slow"></div>
+        <div className="absolute bottom-16 right-1/4 w-24 h-24 bg-gradient-to-br from-[hsl(var(--soft-green))]/10 to-[hsl(var(--rose-gold))]/15 rounded-full blur-lg animate-float-medium"></div>
+        
+        {/* Dynamic Lines */}
+        <div className="absolute top-1/3 left-0 w-full h-px bg-gradient-to-r from-transparent via-[hsl(var(--warm-brown))]/20 to-transparent animate-shimmer"></div>
+        <div className="absolute bottom-1/3 left-0 w-full h-px bg-gradient-to-r from-transparent via-[hsl(var(--light-gold))]/20 to-transparent animate-shimmer-reverse"></div>
+      </div>
+      
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10"></div>
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Photo */}
           <div className="relative group floating-element">
@@ -13,7 +36,7 @@ export default function About() {
               alt="Bianca Weber" 
               className="w-full rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 hover:scale-105"
             />
-            <div className="absolute inset-0 bg-[hsl(var(--soft-beige))]/10 rounded-2xl group-hover:bg-[hsl(var(--soft-beige))]/20 transition-all duration-500 soft-glow"></div>
+            
           </div>
 
           {/* Content */}
