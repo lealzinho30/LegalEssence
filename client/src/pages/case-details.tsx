@@ -93,8 +93,7 @@ export default function CaseDetails() {
     return (
       <div className="min-h-screen bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))] to-[hsl(var(--warm-brown))]/10 flex items-center justify-center">
         <div className="text-center">
-          <div className="inline-block animate-spin rounded-full h-8 w-8 border-b-2 border-[hsl(var(--warm-brown))]"></div>
-          <p className="mt-2 text-[hsl(var(--dark-brown))]/60">Carregando caso...</p>
+          <p className="text-[hsl(var(--dark-brown))]/60">Carregando caso...</p>
         </div>
       </div>
     );
