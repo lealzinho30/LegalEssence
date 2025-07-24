@@ -43,6 +43,12 @@ export default function Header() {
               </a>
             ))}
             <a
+              href="/portal"
+              className="bg-[hsl(var(--soft-green))] text-white px-4 py-2 rounded-full hover:bg-[hsl(var(--soft-green))]/80 transition-all duration-300 hover:scale-105 hover:shadow-lg text-sm"
+            >
+              Portal do Cliente
+            </a>
+            <a
               href="#contato"
               className="bg-[hsl(var(--warm-brown))] text-white px-6 py-2 rounded-full hover:bg-[hsl(var(--dark-brown))] transition-all duration-300 hover:scale-105 hover:shadow-lg"
             >
@@ -77,6 +83,13 @@ export default function Header() {
                   {item.label}
                 </a>
               ))}
+              <a
+                href="/portal"
+                className="bg-[hsl(var(--soft-green))] text-white px-4 py-2 rounded-full hover:bg-[hsl(var(--soft-green))]/80 transition-colors text-center text-sm"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                Portal do Cliente
+              </a>
               <a
                 href="#contato"
                 className="bg-[hsl(var(--warm-brown))] text-white px-6 py-2 rounded-full hover:bg-[hsl(var(--dark-brown))] transition-colors text-center"
