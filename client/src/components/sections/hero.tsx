@@ -22,10 +22,8 @@ export default function Hero() {
             <div className="flex flex-col gap-4 justify-center lg:justify-start animate-fade-in-up animate-delay-600">
               {/* Primary CTA - WhatsApp */}
               <a 
-                href="https://wa.me/5511952442436" 
+                href="#contato" 
                 className="bg-[#8B4513] hover:bg-[#A0522D] text-white px-12 py-6 rounded-full font-bold text-xl hover:scale-105 hover:shadow-2xl transition-all duration-300 flex items-center justify-center group relative overflow-hidden shadow-xl"
-                target="_blank"
-                rel="noopener noreferrer"
               >
                 <MessageCircle className="mr-3 h-7 w-7 group-hover:scale-110 group-hover:rotate-12 transition-all duration-300 relative z-10" />
                 <span className="relative z-10">Fale comigo</span>
