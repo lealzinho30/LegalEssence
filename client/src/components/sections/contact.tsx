@@ -224,29 +224,6 @@ export default function Contact() {
 
           {/* Contact Info - Smaller Column */}
           <div className="space-y-6">
-            {/* CTA Principal para Consulta */}
-            <div className="bg-gradient-to-br from-[hsl(var(--dark-brown))]/5 via-[hsl(var(--warm-brown))]/5 to-[hsl(var(--light-gold))]/5 rounded-2xl p-6 shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-500 group relative overflow-hidden border border-[hsl(var(--warm-brown))]/20">
-              <div className="relative z-10 text-center">
-                <div className="w-20 h-20 bg-gradient-to-br from-[hsl(var(--dark-brown))] to-[hsl(var(--warm-brown))] rounded-3xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all duration-300 shadow-2xl">
-                  <Mail className="text-white h-12 w-12 group-hover:scale-110 transition-transform duration-300" />
-                </div>
-                <h4 className="font-bold text-[hsl(var(--dark-brown))] mb-3 text-lg">Agende sua Consulta</h4>
-                <p className="text-[hsl(var(--dark-brown))]/70 text-sm mb-6 leading-relaxed">
-                  Primeira consulta para entender seu caso e traçar a melhor estratégia
-                </p>
-                <a 
-                  href="https://wa.me/5511952442436?text=Olá! Gostaria de agendar uma consulta para conversar sobre meu caso." 
-                  className="inline-flex items-center bg-gradient-to-r from-[hsl(var(--dark-brown))] to-[hsl(var(--warm-brown))] text-white px-6 py-3 rounded-full font-bold hover:scale-105 hover:shadow-xl transition-all duration-300 group/btn shadow-lg hover:from-[hsl(var(--warm-brown))] hover:to-[hsl(var(--dark-brown))] relative overflow-hidden"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <div className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover/btn:opacity-100 transition-opacity duration-300"></div>
-                  <Mail className="mr-2 h-5 w-5 group-hover/btn:scale-110 transition-transform duration-300 relative z-10" />
-                  <span className="relative z-10">Agendar Agora</span>
-                </a>
-              </div>
-            </div>
-
             {/* WhatsApp Card */}
             <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-500 group relative overflow-hidden border border-[hsl(var(--soft-green))]/20">
               <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--soft-green))]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
