@@ -170,7 +170,7 @@ export default function Contact() {
               
               <Button 
                 type="submit" 
-                className="w-full bg-[hsl(var(--dark-brown))] hover:bg-[hsl(var(--warm-brown))] hover:scale-105 hover:shadow-lg py-4 h-auto transition-all duration-300 group border-2 border-[hsl(var(--dark-brown))] shadow-lg text-white"
+                className="w-full bg-[hsl(var(--dark-brown))] hover:bg-[hsl(var(--warm-brown))] hover:scale-105 hover:shadow-lg py-4 h-auto transition-all duration-300 group border-2 border-[hsl(var(--dark-brown))] shadow-lg text-white font-semibold relative z-10"
                 disabled={submitContactForm.isPending}
               >
                 {submitContactForm.isPending ? (
@@ -190,7 +190,7 @@ export default function Contact() {
           <div className="space-y-8">
             {/* CTA Principal para Consulta */}
             <div className="card-elegant rounded-2xl p-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-500 group relative overflow-hidden bg-gradient-to-br from-[hsl(var(--warm-brown))]/5 to-[hsl(var(--dark-brown))]/5">
-              <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-30 transition-opacity duration-500"></div>
               <div className="relative z-10 text-center">
                 <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--dark-brown))] to-[hsl(var(--warm-brown))] rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all duration-300 shadow-lg">
                   <Calendar className="text-white h-8 w-8 group-hover:scale-110 transition-transform duration-300" />

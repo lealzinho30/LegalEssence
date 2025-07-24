@@ -191,10 +191,19 @@
   .shimmer {
     background: linear-gradient(90deg, 
       transparent, 
-      hsl(var(--light-gold))/20, 
+      hsl(var(--light-gold))/8, 
       transparent);
     background-size: 200px 100%;
     animation: shimmer 3s infinite;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  /* Button content visibility fix */
+  button *, .btn *, a[role="button"] *, [class*="button"] * {
+    position: relative;
+    z-index: 15 !important;
+    color: inherit !important;
   }
 
   /* Floating animation for enhanced visual appeal */

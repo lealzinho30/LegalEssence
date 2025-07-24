@@ -16,7 +16,7 @@ export default function Services() {
         <div className="grid lg:grid-cols-2 gap-8">
           {/* Family Law */}
           <div className="card-elegant rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 hover:scale-105 hover:-translate-y-2 group cursor-pointer relative overflow-hidden">
-            <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-30 transition-opacity duration-500"></div>
             <div className="relative z-10">
               <div className="flex items-center mb-6">
                 <div className="w-16 h-16 bg-[hsl(var(--soft-green))]/10 rounded-xl flex items-center justify-center mr-4 group-hover:bg-[hsl(var(--soft-green))]/20 group-hover:scale-110 transition-all duration-300">
@@ -57,7 +57,7 @@ export default function Services() {
 
           {/* Probate */}
           <div className="card-elegant rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 hover:scale-105 hover:-translate-y-2 group cursor-pointer relative overflow-hidden">
-            <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-30 transition-opacity duration-500"></div>
             <div className="relative z-10">
               <div className="flex items-center mb-6">
                 <div className="w-16 h-16 bg-[hsl(var(--light-gold))]/10 rounded-xl flex items-center justify-center mr-4 group-hover:bg-[hsl(var(--light-gold))]/20 group-hover:scale-110 transition-all duration-300">
