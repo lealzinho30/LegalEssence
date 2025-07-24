@@ -1,5 +1,5 @@
 import { Heart, MessageSquare, Zap } from "lucide-react";
-import biancaPhoto from "@assets/image_1753310861101.png";
+import biancaPhoto from "@assets/image_1753328615765.png";
 
 export default function About() {
   return (

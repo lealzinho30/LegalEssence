@@ -10,7 +10,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { useToast } from "@/hooks/use-toast";
 import { useMutation } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
-import biancaPhoto from "@assets/image_1753310861101.png";
+import biancaPhoto from "@assets/image_1753328615765.png";
 
 interface ContactForm {
   name: string;

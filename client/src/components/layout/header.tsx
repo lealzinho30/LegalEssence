@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
-import biancaPhoto from "@assets/image_1753310861101.png";
+import biancaPhoto from "@assets/image_1753328615765.png";
 import biancaLogo from "@assets/image_1753310896027.png";
 
 export default function Header() {

@@ -1,5 +1,5 @@
 import { MessageCircle, User } from "lucide-react";
-import biancaPhoto from "@assets/image_1753310861101.png";
+import biancaPhoto from "@assets/image_1753328615765.png";
 import Captura_de_tela_2025_07_23_201402 from "@assets/Captura de tela 2025-07-23 201402.png";
 
 export default function Hero() {

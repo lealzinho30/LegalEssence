@@ -1,6 +1,6 @@
 import { Home, Monitor, MessageSquare, Clock, Zap, Smartphone, Handshake, Video, MessageCircle, Heart, Star, Shield, Users } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
-import biancaPhoto from "@assets/image_1753310861101.png";
+import biancaPhoto from "@assets/image_1753328615765.png";
 import googleMeetLogo from "@assets/image_1753327066893.png";
 import clockIcon from "@assets/image_1753327263844.png";
 
