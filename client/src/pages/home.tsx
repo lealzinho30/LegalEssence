@@ -8,6 +8,7 @@ import Testimonials from "@/components/sections/testimonials";
 import Blog from "@/components/sections/blog";
 import Contact from "@/components/sections/contact";
 import FloatingWhatsApp from "@/components/ui/floating-whatsapp";
+import ScrollToTop from "@/components/ui/scroll-to-top";
 import { useEffect } from "react";
 
 export default function Home() {
@@ -63,6 +64,7 @@ export default function Home() {
       </main>
       <Footer />
       <FloatingWhatsApp />
+      <ScrollToTop />
     </>
   );
 }

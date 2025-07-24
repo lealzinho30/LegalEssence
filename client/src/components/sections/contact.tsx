@@ -170,7 +170,7 @@ export default function Contact() {
               
               <Button 
                 type="submit" 
-                className="w-full bg-[hsl(var(--dark-brown))] hover:bg-[hsl(var(--warm-brown))] hover:scale-105 hover:shadow-lg py-4 h-auto transition-all duration-300 group border-2 border-[hsl(var(--dark-brown))] shadow-lg text-[#645346]"
+                className="w-full bg-[hsl(var(--dark-brown))] hover:bg-[hsl(var(--warm-brown))] hover:scale-105 hover:shadow-lg py-4 h-auto transition-all duration-300 group border-2 border-[hsl(var(--dark-brown))] shadow-lg text-white"
                 disabled={submitContactForm.isPending}
               >
                 {submitContactForm.isPending ? (

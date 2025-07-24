@@ -20,10 +20,10 @@ export default function Hero() {
           {/* Content */}
           <div className="text-center lg:text-left">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[hsl(var(--dark-brown))] leading-tight mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
-              Direito humano e acolhimento em cada caso
+              Direito <span className="text-[hsl(var(--warm-brown))]">humano</span> e <span className="text-[hsl(var(--light-gold))]">acolhimento</span> em cada caso
             </h1>
-            <p className="text-lg md:text-xl text-[hsl(var(--dark-brown))]/80 mb-8 leading-relaxed">
-              Especialista em Direito de Família e Inventário, oferecendo um atendimento próximo, moderno e humanizado para resolver suas questões jurídicas com tranquilidade.
+            <p className="text-lg md:text-xl text-[hsl(var(--dark-brown))]/80 mb-8 leading-relaxed max-w-2xl">
+              Sou <strong>Bianca Weber</strong>, advogada especialista em Direito de Família e Inventário. Ofereço um atendimento próximo, moderno e humanizado para resolver suas questões jurídicas com segurança e tranquilidade.
             </p>
             <div className="flex flex-col gap-4 justify-center lg:justify-start">
               {/* Primary CTA - Consulta */}
