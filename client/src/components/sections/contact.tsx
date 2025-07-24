@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { MessageCircle, Mail, MapPin, Send, Calendar } from "lucide-react";
+import { MessageCircle, Mail, MapPin, Send, Calendar, Clock, Heart } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -8,6 +8,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { useToast } from "@/hooks/use-toast";
 import { useMutation } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
+import biancaPhoto from "@assets/image_1753310861101.png";
 
 interface ContactForm {
   name: string;
@@ -72,26 +73,59 @@ export default function Contact() {
   };
 
   return (
-    <section id="contato" className="py-20 bg-[hsl(var(--cream))]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="contato" className="py-20 bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))]/30 to-[hsl(var(--warm-brown))]/5 relative overflow-hidden">
+      {/* Background Decorations */}
+      <div className="absolute inset-0 pointer-events-none">
+        <div className="absolute top-20 left-20 w-32 h-32 bg-[hsl(var(--light-gold))]/10 rounded-full blur-2xl animate-float-slow"></div>
+        <div className="absolute bottom-32 right-16 w-40 h-40 bg-[hsl(var(--warm-brown))]/8 rounded-full blur-3xl animate-float-medium"></div>
+        <div className="absolute top-1/2 left-1/4 w-6 h-6 bg-[hsl(var(--soft-green))]/20 rounded-full animate-pulse"></div>
+      </div>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
             Vamos conversar?
           </h2>
-          <p className="text-lg text-[hsl(var(--dark-brown))]/80">
-            Conte seu caso e descubra como posso ajudar você
+          <p className="text-lg text-[hsl(var(--dark-brown))]/80 max-w-2xl mx-auto">
+            Conte seu caso e descubra como posso ajudar você a resolver sua questão jurídica
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-16">
-          {/* Contact Form */}
-          <div className="card-elegant rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 relative overflow-hidden group">
-            <div className="absolute inset-0 soft-glow opacity-50"></div>
-            <div className="relative z-10">
-              <h3 className="text-2xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
-                Conte seu caso
-              </h3>
-              <form onSubmit={handleSubmit} className="space-y-6">
+        <div className="grid lg:grid-cols-3 gap-8">
+          {/* Contact Form - Larger */}
+          <div className="lg:col-span-2">
+            <div className="bg-white/90 backdrop-blur-sm rounded-3xl p-8 md:p-10 shadow-xl hover:shadow-2xl transition-all duration-500 relative overflow-hidden group border border-[hsl(var(--warm-brown))]/10">
+              <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--light-gold))]/5 via-transparent to-[hsl(var(--warm-brown))]/5"></div>
+              <div className="relative z-10">
+                <div className="flex items-center mb-8">
+                  <div className="flex items-center">
+                    <img 
+                      src={biancaPhoto} 
+                      alt="Bianca Weber" 
+                      className="w-16 h-16 rounded-full object-cover shadow-lg border-3 border-white mr-4"
+                    />
+                    <div>
+                      <h3 className="text-2xl md:text-3xl font-bold text-[hsl(var(--dark-brown))] mb-2" style={{ fontFamily: 'Playfair Display, serif' }}>
+                        Conte seu caso
+                      </h3>
+                      <p className="text-[hsl(var(--dark-brown))]/70 text-sm">
+                        Você fala diretamente comigo, <span className="font-semibold text-[hsl(var(--warm-brown))]">Bianca Weber</span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Trust Message */}
+                <div className="bg-gradient-to-r from-[hsl(var(--soft-beige))]/50 to-[hsl(var(--cream))]/50 rounded-2xl p-4 mb-8 border-l-4 border-[hsl(var(--warm-brown))]">
+                  <div className="flex items-center">
+                    <Heart className="text-[hsl(var(--warm-brown))] h-5 w-5 mr-3 flex-shrink-0" />
+                    <p className="text-[hsl(var(--dark-brown))]/90 text-sm italic">
+                      "Prometo te responder com atenção e cuidado, geralmente dentro de 24h."
+                    </p>
+                  </div>
+                </div>
+
+                <form onSubmit={handleSubmit} className="space-y-6">
               <div>
                 <Label htmlFor="name" className="text-[hsl(var(--dark-brown))] font-medium">
                   Nome completo *
@@ -170,97 +204,106 @@ export default function Contact() {
               
               <Button 
                 type="submit" 
-                className="w-full bg-[hsl(var(--warm-brown))] hover:bg-[hsl(var(--dark-brown))] text-[hsl(var(--cream))] hover:scale-105 hover:shadow-lg py-4 h-auto transition-all duration-300 group shadow-lg font-semibold relative z-20"
+                className="w-full bg-gradient-to-r from-[hsl(var(--dark-brown))] to-[hsl(var(--warm-brown))] hover:from-[hsl(var(--warm-brown))] hover:to-[hsl(var(--dark-brown))] text-white hover:scale-105 hover:shadow-2xl py-6 h-auto transition-all duration-300 group shadow-xl font-bold text-lg relative overflow-hidden"
                 disabled={submitContactForm.isPending}
               >
+                <div className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 {submitContactForm.isPending ? (
-                  <span>Enviando...</span>
+                  <span className="relative z-10">Enviando...</span>
                 ) : (
                   <>
-                    <Send className="mr-2 h-4 w-4 group-hover:translate-x-1 transition-transform duration-300" />
-                    <span>Enviar mensagem</span>
+                    <Send className="mr-3 h-5 w-5 group-hover:translate-x-1 group-hover:scale-110 transition-all duration-300 relative z-10" />
+                    <span className="relative z-10">Enviar mensagem</span>
                   </>
                 )}
               </Button>
-              </form>
+                </form>
+              </div>
             </div>
           </div>
 
-          {/* Contact Info */}
-          <div className="space-y-8">
+          {/* Contact Info - Smaller Column */}
+          <div className="space-y-6">
             {/* CTA Principal para Consulta */}
-            <div className="card-elegant rounded-2xl p-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-500 group relative overflow-hidden bg-gradient-to-br from-[hsl(var(--warm-brown))]/5 to-[hsl(var(--dark-brown))]/5">
-              <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-30 transition-opacity duration-500"></div>
+            <div className="bg-gradient-to-br from-[hsl(var(--dark-brown))]/5 via-[hsl(var(--warm-brown))]/5 to-[hsl(var(--light-gold))]/5 rounded-2xl p-6 shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-500 group relative overflow-hidden border border-[hsl(var(--warm-brown))]/20">
+              <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--light-gold))]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <div className="relative z-10 text-center">
-                <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--dark-brown))] to-[hsl(var(--warm-brown))] rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all duration-300 shadow-lg">
-                  <Calendar className="text-white h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
+                <div className="w-20 h-20 bg-gradient-to-br from-[hsl(var(--dark-brown))] to-[hsl(var(--warm-brown))] rounded-3xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all duration-300 shadow-2xl">
+                  <Calendar className="text-white h-10 w-10 group-hover:scale-110 transition-transform duration-300" />
                 </div>
-                <h4 className="font-bold text-[hsl(var(--dark-brown))] mb-2 text-lg">Agende sua Consulta</h4>
-                <p className="text-[hsl(var(--dark-brown))]/70 text-sm mb-4">
+                <h4 className="font-bold text-[hsl(var(--dark-brown))] mb-3 text-lg">Agende sua Consulta</h4>
+                <p className="text-[hsl(var(--dark-brown))]/70 text-sm mb-6 leading-relaxed">
                   Primeira consulta para entender seu caso e traçar a melhor estratégia
                 </p>
                 <a 
                   href="https://wa.me/5511952442436?text=Olá! Gostaria de agendar uma consulta para conversar sobre meu caso." 
-                  className="inline-flex items-center bg-gradient-to-r from-[#5c4a3d] to-[#7d6047] text-white px-6 py-3 rounded-full font-semibold hover:scale-105 hover:shadow-lg transition-all duration-300 group/btn shadow-md"
+                  className="inline-flex items-center bg-gradient-to-r from-[hsl(var(--dark-brown))] to-[hsl(var(--warm-brown))] text-white px-6 py-3 rounded-full font-bold hover:scale-105 hover:shadow-xl transition-all duration-300 group/btn shadow-lg hover:from-[hsl(var(--warm-brown))] hover:to-[hsl(var(--dark-brown))] relative overflow-hidden"
                   target="_blank"
                   rel="noopener noreferrer"
-                  style={{ color: 'white !important' }}
                 >
-                  <Calendar className="mr-2 h-4 w-4 group-hover/btn:scale-110 transition-transform duration-300" style={{ color: 'white' }} />
-                  <span style={{ color: 'white' }}>Agendar Agora</span>
+                  <div className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover/btn:opacity-100 transition-opacity duration-300"></div>
+                  <Calendar className="mr-2 h-4 w-4 group-hover/btn:scale-110 transition-transform duration-300 relative z-10" />
+                  <span className="relative z-10">Agendar Agora</span>
                 </a>
               </div>
             </div>
-            <div className="card-elegant rounded-2xl p-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-500 group relative overflow-hidden">
-              <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-500 group relative overflow-hidden border border-[hsl(var(--soft-green))]/20">
+              <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--soft-green))]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <div className="relative z-10">
-                <div className="flex items-center mb-4">
-                  <div className="w-12 h-12 bg-[hsl(var(--soft-green))]/10 rounded-xl flex items-center justify-center mr-4 group-hover:bg-[hsl(var(--soft-green))]/20 group-hover:scale-110 transition-all duration-300">
-                    <MessageCircle className="text-[hsl(var(--soft-green))] h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
+                <div className="text-center mb-4">
+                  <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--soft-green))] to-[hsl(var(--sage-green))] rounded-2xl flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-all duration-300 shadow-lg">
+                    <MessageCircle className="text-white h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
                   </div>
-                <div>
-                  <h4 className="font-semibold text-[hsl(var(--dark-brown))]">WhatsApp</h4>
-                  <p className="text-[hsl(var(--dark-brown))]/60">(11) 95244-2436</p>
+                  <h4 className="font-bold text-[hsl(var(--dark-brown))] text-lg mb-1">WhatsApp</h4>
+                  <p className="text-[hsl(var(--dark-brown))]/70 font-semibold">(11) 95244-2436</p>
                 </div>
-              </div>
-                <p className="text-[hsl(var(--dark-brown))]/80 text-sm">
-                  Atendimento rápido e direto pelo WhatsApp. Respondo pessoalmente suas mensagens.
+                <p className="text-[hsl(var(--dark-brown))]/80 text-sm text-center leading-relaxed">
+                  Atendimento rápido e direto. Respondo pessoalmente suas mensagens.
                 </p>
               </div>
             </div>
 
-            <div className="card-elegant rounded-2xl p-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-500 group relative overflow-hidden">
-              <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-500 group relative overflow-hidden border border-[hsl(var(--light-gold))]/20">
+              <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--light-gold))]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <div className="relative z-10">
-                <div className="flex items-center mb-4">
-                  <div className="w-12 h-12 bg-[hsl(var(--warm-brown))]/10 rounded-xl flex items-center justify-center mr-4 group-hover:bg-[hsl(var(--warm-brown))]/20 group-hover:scale-110 transition-all duration-300">
-                    <Mail className="text-[hsl(var(--warm-brown))] h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
+                <div className="text-center mb-4">
+                  <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--light-gold))] to-[hsl(var(--deep-gold))] rounded-2xl flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-all duration-300 shadow-lg">
+                    <Mail className="text-white h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
                   </div>
-                <div>
-                  <h4 className="font-semibold text-[hsl(var(--dark-brown))]">E-mail</h4>
-                  <p className="text-[hsl(var(--dark-brown))]/60">contato@biancaweber.adv.br</p>
+                  <h4 className="font-bold text-[hsl(var(--dark-brown))] text-lg mb-1">E-mail</h4>
+                  <p className="text-[hsl(var(--dark-brown))]/70 font-semibold text-sm">contato@biancaweber.adv.br</p>
                 </div>
-              </div>
-                <p className="text-[hsl(var(--dark-brown))]/80 text-sm">
-                  Para casos mais complexos ou documentos, prefere o e-mail.
+                <p className="text-[hsl(var(--dark-brown))]/80 text-sm text-center leading-relaxed">
+                  Para casos complexos ou documentos, prefere o e-mail.
                 </p>
               </div>
             </div>
 
-            <div className="card-elegant rounded-2xl p-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-500 group relative overflow-hidden">
-              <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-500 group relative overflow-hidden border border-[hsl(var(--warm-brown))]/20">
+              <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--warm-brown))]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <div className="relative z-10">
-                <div className="flex items-center mb-4">
-                  <div className="w-12 h-12 bg-[hsl(var(--light-gold))]/10 rounded-xl flex items-center justify-center mr-4 group-hover:bg-[hsl(var(--light-gold))]/20 group-hover:scale-110 transition-all duration-300">
-                    <MapPin className="text-[hsl(var(--light-gold))] h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
+                <div className="text-center mb-4">
+                  <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))] rounded-2xl flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-all duration-300 shadow-lg">
+                    <MapPin className="text-white h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
                   </div>
-                <div>
-                  <h4 className="font-semibold text-[hsl(var(--dark-brown))]">Escritório</h4>
-                  <p className="text-[hsl(var(--dark-brown))]/60">São Paulo - SP</p>
+                  <h4 className="font-bold text-[hsl(var(--dark-brown))] text-lg mb-1">Escritório</h4>
+                  <p className="text-[hsl(var(--dark-brown))]/70 font-semibold">São Paulo - SP</p>
                 </div>
-              </div>
-                <p className="text-[hsl(var(--dark-brown))]/80 text-sm">
+                <p className="text-[hsl(var(--dark-brown))]/80 text-sm text-center leading-relaxed">
                   Atendimento presencial em ambiente acolhedor e moderno.
+                </p>
+              </div>
+            </div>
+
+            {/* Response Time Promise */}
+            <div className="bg-gradient-to-r from-[hsl(var(--soft-beige))]/60 to-[hsl(var(--cream))]/60 rounded-2xl p-6 shadow-lg border border-[hsl(var(--warm-brown))]/10">
+              <div className="text-center">
+                <div className="w-12 h-12 bg-gradient-to-br from-[hsl(var(--warm-brown))] to-[hsl(var(--light-gold))] rounded-xl flex items-center justify-center mx-auto mb-3">
+                  <Clock className="text-white h-6 w-6" />
+                </div>
+                <h4 className="font-bold text-[hsl(var(--dark-brown))] mb-2">Resposta Garantida</h4>
+                <p className="text-[hsl(var(--dark-brown))]/80 text-sm leading-relaxed">
+                  Geralmente respondo em até 24h, com atenção total ao seu caso.
                 </p>
               </div>
             </div>
