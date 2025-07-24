@@ -228,7 +228,7 @@ export default function Contact() {
             <div className="bg-gradient-to-br from-[hsl(var(--dark-brown))]/5 via-[hsl(var(--warm-brown))]/5 to-[hsl(var(--light-gold))]/5 rounded-2xl p-6 shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-500 group relative overflow-hidden border border-[hsl(var(--warm-brown))]/20">
               <div className="relative z-10 text-center">
                 <div className="w-20 h-20 bg-gradient-to-br from-[hsl(var(--dark-brown))] to-[hsl(var(--warm-brown))] rounded-3xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all duration-300 shadow-2xl">
-                  <MdDateRange className="text-white h-12 w-12 group-hover:scale-110 transition-transform duration-300" />
+                  <Mail className="text-white h-12 w-12 group-hover:scale-110 transition-transform duration-300" />
                 </div>
                 <h4 className="font-bold text-[hsl(var(--dark-brown))] mb-3 text-lg">Agende sua Consulta</h4>
                 <p className="text-[hsl(var(--dark-brown))]/70 text-sm mb-6 leading-relaxed">
@@ -241,7 +241,7 @@ export default function Contact() {
                   rel="noopener noreferrer"
                 >
                   <div className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover/btn:opacity-100 transition-opacity duration-300"></div>
-                  <MdDateRange className="mr-2 h-5 w-5 group-hover/btn:scale-110 transition-transform duration-300 relative z-10" />
+                  <Mail className="mr-2 h-5 w-5 group-hover/btn:scale-110 transition-transform duration-300 relative z-10" />
                   <span className="relative z-10">Agendar Agora</span>
                 </a>
               </div>
