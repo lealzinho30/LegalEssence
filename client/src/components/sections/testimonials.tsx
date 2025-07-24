@@ -187,27 +187,7 @@ export default function Testimonials() {
           </div>
         </div>
 
-        {/* Call to Action */}
-        <div className="text-center bg-gradient-to-r from-[hsl(var(--soft-beige))]/60 to-[hsl(var(--cream))]/60 rounded-3xl p-8 md:p-12 shadow-xl border border-[hsl(var(--warm-brown))]/10 hover:shadow-2xl transition-all duration-500 group">
-          <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--light-gold))]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-3xl"></div>
-          <div className="relative z-10">
-            <h3 className="text-2xl md:text-3xl font-bold text-[hsl(var(--dark-brown))] mb-4" style={{ fontFamily: 'Playfair Display, serif' }}>
-              Quer ter uma experiência como a deles?
-            </h3>
-            <p className="text-lg text-[hsl(var(--dark-brown))]/80 mb-8 max-w-2xl mx-auto">
-              Vamos conversar! Explico tudo de forma clara e personalizada para sua situação.
-            </p>
-            <a 
-              href="#contato" 
-              className="inline-flex items-center bg-gradient-to-r from-[hsl(var(--dark-brown))] to-[hsl(var(--warm-brown))] text-white px-8 py-4 rounded-full font-bold text-lg hover:scale-105 hover:shadow-xl transition-all duration-300 group/btn shadow-lg hover:from-[hsl(var(--warm-brown))] hover:to-[hsl(var(--dark-brown))] relative overflow-hidden"
-            >
-              <div className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover/btn:opacity-100 transition-opacity duration-300"></div>
-              <Heart className="mr-3 h-5 w-5 group-hover/btn:scale-110 transition-all duration-300 relative z-10" />
-              <span className="relative z-10">Agende sua consulta</span>
-              <ArrowRight className="ml-3 h-5 w-5 group-hover/btn:translate-x-1 group-hover/btn:scale-110 transition-all duration-300 relative z-10" />
-            </a>
-          </div>
-        </div>
+
       </div>
     </section>
   );
