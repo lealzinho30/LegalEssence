@@ -93,7 +93,6 @@ export default function About() {
                 <path d="M12 12c0 .55-.45 1-1 1s-1-.45-1-1 .45-1 1-1 1 .45 1 1zm6-8c-.55 0-1 .45-1 1s.45 1 1 1 1-.45 1-1-.45-1-1-1z"/>
               </svg>
             </div>
-            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent group-hover:from-black/30 transition-all duration-500"></div>
             <div className="absolute bottom-4 left-4 text-white">
               <h4 className="font-semibold text-sm">Unindo famílias</h4>
             </div>
@@ -106,7 +105,6 @@ export default function About() {
                 <path d="M9 12c1.93 0 3.5-1.57 3.5-3.5S10.93 5 9 5 5.5 6.57 5.5 8.5 7.07 12 9 12zm0-5c.83 0 1.5.67 1.5 1.5S9.83 10 9 10s-1.5-.67-1.5-1.5S8.17 7 9 7zm6.5 2c.83 0 1.5-.67 1.5-1.5S16.33 7 15.5 7 14 7.67 14 8.5s.67 1.5 1.5 1.5zm1.5 2c-1.83 0-5.5.92-5.5 2.75V19h11v-4.25c0-1.83-3.67-2.75-5.5-2.75zm-8.5 0c-.17 0-.36.01-.57.03.54.62.97 1.42.97 2.22V19H3v-4.25C3 12.92 6.67 12 8.5 12z"/>
               </svg>
             </div>
-            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent group-hover:from-black/30 transition-all duration-500"></div>
             <div className="absolute bottom-4 left-4 text-white">
               <h4 className="font-semibold text-sm">Protegendo direitos</h4>
             </div>
