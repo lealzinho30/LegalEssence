@@ -1,48 +1,85 @@
 import { MessageCircle, User } from "lucide-react";
 import biancaPhoto from "@assets/image_1753328615765.png";
 import Captura_de_tela_2025_07_23_201402 from "@assets/Captura de tela 2025-07-23 201402.png";
+import { AnimatedText } from "@/components/ui/animated-text";
+import { ParallaxBackground, FloatingElement } from "@/components/ui/parallax-container";
 
 export default function Hero() {
   return (
     <section id="inicio" className="min-h-screen pt-20 pb-16 relative overflow-hidden">
-      {/* Sophisticated Animated Background */}
-      <div className="absolute inset-0 animate-gradient-shift bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))]/40 via-[hsl(var(--light-gold))]/20 to-[hsl(var(--warm-brown))]/15"></div>
+      {/* Parallax Background */}
+      <ParallaxBackground speed={0.3} className="absolute inset-0">
+        <div className="animate-gradient-shift bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))]/40 via-[hsl(var(--light-gold))]/20 to-[hsl(var(--warm-brown))]/15 h-full"></div>
+      </ParallaxBackground>
       
-      {/* Floating Geometric Elements */}
+      {/* Floating Geometric Elements with Parallax */}
       <div className="absolute inset-0 overflow-hidden">
-        {/* Large floating circles */}
-        <div className="absolute top-1/4 left-1/4 w-32 h-32 bg-gradient-to-br from-[hsl(var(--light-gold))]/10 to-[hsl(var(--warm-brown))]/5 rounded-full blur-xl animate-float-gentle"></div>
-        <div className="absolute top-3/4 right-1/3 w-48 h-48 bg-gradient-to-tl from-[hsl(var(--soft-beige))]/15 to-[hsl(var(--rose-gold))]/8 rounded-full blur-2xl animate-float-gentle-2"></div>
-        <div className="absolute top-1/2 right-1/4 w-24 h-24 bg-gradient-to-br from-[hsl(var(--sage-green))]/12 to-[hsl(var(--light-gold))]/6 rounded-full blur-lg animate-float-gentle-3"></div>
+        {/* Large floating circles with different parallax speeds */}
+        <FloatingElement speed={0.2} className="absolute top-1/4 left-1/4">
+          <div className="w-32 h-32 bg-gradient-to-br from-[hsl(var(--light-gold))]/10 to-[hsl(var(--warm-brown))]/5 rounded-full blur-xl animate-float-gentle"></div>
+        </FloatingElement>
+        <FloatingElement speed={0.4} className="absolute top-3/4 right-1/3">
+          <div className="w-48 h-48 bg-gradient-to-tl from-[hsl(var(--soft-beige))]/15 to-[hsl(var(--rose-gold))]/8 rounded-full blur-2xl animate-float-gentle-2"></div>
+        </FloatingElement>
+        <FloatingElement speed={0.1} className="absolute top-1/2 right-1/4">
+          <div className="w-24 h-24 bg-gradient-to-br from-[hsl(var(--sage-green))]/12 to-[hsl(var(--light-gold))]/6 rounded-full blur-lg animate-float-gentle-3"></div>
+        </FloatingElement>
         
-        {/* Geometric shapes */}
-        <div className="absolute top-1/3 right-1/5 w-16 h-16 border border-[hsl(var(--warm-brown))]/10 rotate-45 animate-float-gentle"></div>
-        <div className="absolute bottom-1/4 left-1/5 w-12 h-12 bg-[hsl(var(--light-gold))]/8 rotate-12 animate-float-gentle-2"></div>
+        {/* Geometric shapes with parallax */}
+        <FloatingElement speed={0.3} direction="left" className="absolute top-1/3 right-1/5">
+          <div className="w-16 h-16 border border-[hsl(var(--warm-brown))]/10 rotate-45 animate-float-gentle"></div>
+        </FloatingElement>
+        <FloatingElement speed={0.25} direction="right" className="absolute bottom-1/4 left-1/5">
+          <div className="w-12 h-12 bg-[hsl(var(--light-gold))]/8 rotate-12 animate-float-gentle-2"></div>
+        </FloatingElement>
         
-        {/* Subtle particles */}
-        <div className="absolute top-1/6 left-1/3 w-2 h-2 bg-[hsl(var(--warm-brown))]/20 rounded-full animate-pulse-subtle"></div>
-        <div className="absolute top-2/3 left-2/3 w-3 h-3 bg-[hsl(var(--light-gold))]/15 rounded-full animate-pulse-subtle"></div>
-        <div className="absolute bottom-1/3 right-1/6 w-1 h-1 bg-[hsl(var(--rose-gold))]/25 rounded-full animate-fade-in-out"></div>
-        <div className="absolute top-1/5 right-2/5 w-2 h-2 bg-[hsl(var(--sage-green))]/20 rounded-full animate-fade-in-out"></div>
-        
-        {/* Light rays/beams */}
-        <div className="absolute top-0 left-1/4 w-px h-32 bg-gradient-to-b from-[hsl(var(--light-gold))]/20 to-transparent animate-shimmer"></div>
-        <div className="absolute top-1/3 right-1/3 w-px h-24 bg-gradient-to-b from-[hsl(var(--warm-brown))]/15 to-transparent animate-shimmer" style={{ animationDelay: '1s' }}></div>
+        {/* Subtle particles with different parallax */}
+        <FloatingElement speed={0.15} className="absolute top-1/6 left-1/3">
+          <div className="w-2 h-2 bg-[hsl(var(--warm-brown))]/20 rounded-full animate-pulse-subtle"></div>
+        </FloatingElement>
+        <FloatingElement speed={0.35} className="absolute top-2/3 left-2/3">
+          <div className="w-3 h-3 bg-[hsl(var(--light-gold))]/15 rounded-full animate-pulse-subtle"></div>
+        </FloatingElement>
+        <FloatingElement speed={0.2} className="absolute bottom-1/3 right-1/6">
+          <div className="w-1 h-1 bg-[hsl(var(--rose-gold))]/25 rounded-full animate-fade-in-out"></div>
+        </FloatingElement>
+        <FloatingElement speed={0.4} className="absolute top-1/5 right-2/5">
+          <div className="w-2 h-2 bg-[hsl(var(--sage-green))]/20 rounded-full animate-fade-in-out"></div>
+        </FloatingElement>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center min-h-screen py-20">
           {/* Content */}
-          <div className="text-center lg:text-left animate-fade-in-up">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[hsl(var(--dark-brown))] leading-tight mb-6 animate-slide-in-left" style={{ fontFamily: 'Playfair Display, serif' }}>
-              Soluções jurídicas com o <span className="text-[hsl(var(--warm-brown))] relative">
-                cuidado
+          <div className="text-center lg:text-left">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[hsl(var(--dark-brown))] leading-tight mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
+              <AnimatedText 
+                text="Soluções jurídicas com o" 
+                type="slideInWords"
+                delay={200}
+              />
+              <span className="text-[hsl(var(--warm-brown))] relative block">
+                <AnimatedText 
+                  text="cuidado" 
+                  type="typewriter"
+                  delay={1000}
+                  speed={100}
+                />
                 <div className="absolute bottom-0 left-0 w-full h-2 bg-gradient-to-r from-[hsl(var(--light-gold))]/30 to-[hsl(var(--warm-brown))]/30 rounded-full"></div>
-              </span> que você merece
+              </span>
+              <AnimatedText 
+                text="que você merece" 
+                type="fadeInWords"
+                delay={2500}
+              />
             </h1>
-            <p className="text-lg md:text-xl text-[hsl(var(--dark-brown))]/80 mb-8 leading-relaxed max-w-2xl animate-slide-in-right animate-delay-300">
-              Sou <strong>Bianca Weber</strong>, advogada de Direito de Família e Inventário. Acredito em um atendimento próximo e humano para que cada cliente se sinta seguro e bem orientado.
-            </p>
+            <div className="text-lg md:text-xl text-[hsl(var(--dark-brown))]/80 mb-8 leading-relaxed max-w-2xl">
+              <AnimatedText 
+                text="Sou Bianca Weber, advogada de Direito de Família e Inventário. Acredito em um atendimento próximo e humano para que cada cliente se sinta seguro e bem orientado."
+                type="fadeInWords"
+                delay={3500}
+              />
+            </div>
             <div className="flex flex-col gap-4 justify-center lg:justify-start animate-fade-in-up animate-delay-600">
               {/* Primary CTA - WhatsApp */}
               <a 

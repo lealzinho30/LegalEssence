@@ -1,18 +1,30 @@
 import { Heart, MessageSquare, Zap } from "lucide-react";
 import biancaPhoto from "@assets/image_1753328615765.png";
+import { AnimatedText, AnimatedCounter } from "@/components/ui/animated-text";
+import { ParallaxBackground, FloatingElement } from "@/components/ui/parallax-container";
 
 export default function About() {
   return (
     <section id="sobre" className="py-20 relative overflow-hidden">
-      {/* Sophisticated Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--soft-beige))]/60 via-[hsl(var(--cream))]/80 to-[hsl(var(--light-gold))]/20 animate-gradient-shift"></div>
+      {/* Parallax Background */}
+      <ParallaxBackground speed={0.2} className="absolute inset-0">
+        <div className="bg-gradient-to-br from-[hsl(var(--soft-beige))]/60 via-[hsl(var(--cream))]/80 to-[hsl(var(--light-gold))]/20 animate-gradient-shift h-full"></div>
+      </ParallaxBackground>
       
-      {/* Subtle floating elements */}
+      {/* Floating elements with parallax */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute top-1/4 right-1/6 w-20 h-20 bg-gradient-to-br from-[hsl(var(--warm-brown))]/8 to-[hsl(var(--light-gold))]/5 rounded-full blur-lg animate-float-gentle-2"></div>
-        <div className="absolute bottom-1/3 left-1/5 w-16 h-16 bg-gradient-to-tl from-[hsl(var(--rose-gold))]/10 to-[hsl(var(--sage-green))]/6 rounded-full blur-xl animate-float-gentle"></div>
-        <div className="absolute top-1/6 left-1/2 w-2 h-2 bg-[hsl(var(--warm-brown))]/15 rounded-full animate-pulse-subtle"></div>
-        <div className="absolute bottom-1/4 right-1/3 w-1 h-1 bg-[hsl(var(--light-gold))]/20 rounded-full animate-fade-in-out"></div>
+        <FloatingElement speed={0.3} className="absolute top-1/4 right-1/6">
+          <div className="w-20 h-20 bg-gradient-to-br from-[hsl(var(--warm-brown))]/8 to-[hsl(var(--light-gold))]/5 rounded-full blur-lg animate-float-gentle-2"></div>
+        </FloatingElement>
+        <FloatingElement speed={0.1} className="absolute bottom-1/3 left-1/5">
+          <div className="w-16 h-16 bg-gradient-to-tl from-[hsl(var(--rose-gold))]/10 to-[hsl(var(--sage-green))]/6 rounded-full blur-xl animate-float-gentle"></div>
+        </FloatingElement>
+        <FloatingElement speed={0.4} className="absolute top-1/6 left-1/2">
+          <div className="w-2 h-2 bg-[hsl(var(--warm-brown))]/15 rounded-full animate-pulse-subtle"></div>
+        </FloatingElement>
+        <FloatingElement speed={0.2} className="absolute bottom-1/4 right-1/3">
+          <div className="w-1 h-1 bg-[hsl(var(--light-gold))]/20 rounded-full animate-fade-in-out"></div>
+        </FloatingElement>
       </div>
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -30,7 +42,11 @@ export default function About() {
           {/* Content */}
           <div>
             <h2 className="text-3xl md:text-4xl font-bold text-[hsl(var(--dark-brown))] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
-              Sobre Bianca Weber
+              <AnimatedText 
+                text="Sobre Bianca Weber" 
+                type="slideInWords"
+                delay={200}
+              />
             </h2>
             <div className="space-y-6 text-lg text-[hsl(var(--dark-brown))]/80">
               <p>
