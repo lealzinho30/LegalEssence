@@ -7,12 +7,7 @@ import clockIcon from "@assets/image_1753327263844.png";
 export default function MyWay() {
   return (
     <section id="atendimento" className="py-20 bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))]/30 to-[hsl(var(--warm-brown))]/5 relative overflow-hidden">
-      {/* Background Decorations */}
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-20 left-20 w-32 h-32 bg-[hsl(var(--light-gold))]/10 rounded-full blur-2xl animate-float-slow"></div>
-        <div className="absolute bottom-32 right-16 w-40 h-40 bg-[hsl(var(--warm-brown))]/8 rounded-full blur-3xl animate-float-medium"></div>
-        <div className="absolute top-1/2 left-1/4 w-6 h-6 bg-[hsl(var(--soft-green))]/20 rounded-full animate-pulse"></div>
-      </div>
+
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Enhanced Header with Bianca's Photo */}
