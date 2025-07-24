@@ -65,11 +65,12 @@ export default function Blog() {
 
         <div className="text-center mt-12">
           <a 
-            href="#" 
-            className="inline-flex items-center text-[hsl(var(--warm-brown))] font-semibold hover:text-[hsl(var(--dark-brown))] hover:scale-105 transition-all duration-300 group"
+            href="#contato" 
+            className="inline-flex items-center text-[#7d6047] font-semibold hover:text-[#5c4a3d] hover:scale-105 transition-all duration-300 group"
+            style={{ color: '#7d6047' }}
           >
-            Ver todas as dicas
-            <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform duration-300" />
+            <span style={{ color: '#7d6047' }}>Conversar sobre meu caso</span>
+            <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform duration-300" style={{ color: '#7d6047' }} />
           </a>
         </div>
       </div>

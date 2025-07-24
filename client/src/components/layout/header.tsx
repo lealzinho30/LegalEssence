@@ -44,15 +44,17 @@ export default function Header() {
             ))}
             <a
               href="/portal"
-              className="bg-[hsl(var(--soft-green))] text-white px-4 py-2 rounded-full hover:bg-[hsl(var(--soft-green))]/80 transition-all duration-300 hover:scale-105 hover:shadow-lg text-sm"
+              className="bg-[#a8b67c] text-white px-4 py-2 rounded-full hover:bg-[#95a366] transition-all duration-300 hover:scale-105 hover:shadow-lg text-sm"
+              style={{ backgroundColor: '#a8b67c', color: 'white' }}
             >
-              Portal do Cliente
+              <span style={{ color: 'white' }}>Portal do Cliente</span>
             </a>
             <a
               href="#contato"
-              className="bg-[hsl(var(--warm-brown))] text-white px-6 py-2 rounded-full hover:bg-[hsl(var(--dark-brown))] transition-all duration-300 hover:scale-105 hover:shadow-lg"
+              className="bg-[#7d6047] text-white px-6 py-2 rounded-full hover:bg-[#5c4a3d] transition-all duration-300 hover:scale-105 hover:shadow-lg"
+              style={{ backgroundColor: '#7d6047', color: 'white' }}
             >
-              Contato
+              <span style={{ color: 'white' }}>Contato</span>
             </a>
           </div>
 

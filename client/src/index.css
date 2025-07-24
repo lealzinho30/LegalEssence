@@ -192,26 +192,39 @@
     display: none; /* Temporarily disable shimmer effect */
   }
 
-  /* Button content visibility fix */
-  button *, .btn *, a[role="button"] *, [class*="button"] *, button span, button svg {
-    position: relative;
-    z-index: 20 !important;
-    color: white !important;
-  }
-
-  /* Ensure button backgrounds are solid */
-  button, .btn, a[role="button"], [class*="bg-gradient"] {
+  /* Comprehensive visibility fix for all interactive elements */
+  button, .btn, a[role="button"], [class*="bg-gradient"], [class*="bg-[#"] {
     position: relative;
     z-index: 10;
   }
 
-  /* Force white text on dark buttons */
-  [class*="bg-"][class*="dark"], [class*="bg-gradient"] {
+  /* Dark button backgrounds - force white text */
+  [class*="bg-[#5c4a3d]"], [class*="bg-[#7d6047]"], [class*="bg-gradient"], 
+  .bg-green-500, .bg-green-600 {
     color: white !important;
   }
 
-  [class*="bg-"][class*="dark"] *, [class*="bg-gradient"] * {
+  [class*="bg-[#5c4a3d]"] *, [class*="bg-[#7d6047]"] *, [class*="bg-gradient"] *, 
+  .bg-green-500 *, .bg-green-600 * {
     color: white !important;
+  }
+
+  /* Text elements with inline styles should take precedence */
+  [style*="color: white"] {
+    color: white !important;
+  }
+
+  [style*="color: #7d6047"] {
+    color: #7d6047 !important;
+  }
+
+  [style*="color: #a8b67c"] {
+    color: #a8b67c !important;
+  }
+
+  /* Ensure all span and svg elements respect their parent's styling */
+  button span, button svg, a span, a svg {
+    color: inherit !important;
   }
 
   /* Floating animation for enhanced visual appeal */
