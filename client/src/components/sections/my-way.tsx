@@ -1,6 +1,7 @@
 import { Home, Monitor, MessageSquare, Clock, Zap, Smartphone, Handshake, Video, MessageCircle, Heart, Star, Shield, Users } from "lucide-react";
-import { SiGooglemeet, SiWhatsapp } from "react-icons/si";
+import { SiWhatsapp } from "react-icons/si";
 import biancaPhoto from "@assets/image_1753310861101.png";
+import googleMeetLogo from "@assets/image_1753327066893.png";
 
 export default function MyWay() {
   return (
@@ -47,8 +48,12 @@ export default function MyWay() {
             <div className="bg-gradient-to-br from-[hsl(var(--soft-beige))]/80 to-[hsl(var(--cream))]/60 backdrop-blur-sm rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-500 hover:scale-105 hover:-translate-y-2 relative overflow-hidden border border-[hsl(var(--warm-brown))]/20">
               <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--light-gold))]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <div className="relative z-10 text-center">
-                <div className="w-24 h-24 bg-gradient-to-br from-[#0f9d58] to-[#34a853] rounded-3xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-300 shadow-2xl group-hover:shadow-[#0f9d58]/30">
-                  <SiGooglemeet className="text-white text-4xl group-hover:scale-110 transition-transform duration-300" />
+                <div className="w-24 h-24 bg-white rounded-3xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-all duration-300 shadow-2xl group-hover:shadow-[#0f9d58]/30 p-3">
+                  <img 
+                    src={googleMeetLogo} 
+                    alt="Google Meet" 
+                    className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300"
+                  />
                 </div>
                 <h3 className="font-bold text-[hsl(var(--dark-brown))] mb-3 text-lg">Reuniões Presenciais</h3>
                 <p className="text-[hsl(var(--dark-brown))]/80 text-sm leading-relaxed">
