@@ -1,4 +1,4 @@
-import { MessageCircle, User } from "lucide-react";
+import { MessageCircle, User, Heart, Shield, Handshake } from "lucide-react";
 import biancaPhoto from "@assets/image_1753328615765.png";
 import Captura_de_tela_2025_07_23_201402 from "@assets/Captura de tela 2025-07-23 201402.png";
 
@@ -52,7 +52,7 @@ export default function Hero() {
           {/* Card 1 */}
           <div className="text-center group">
             <div className="bg-[hsl(var(--warm-brown))]/20 backdrop-blur-sm rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 group-hover:bg-[hsl(var(--warm-brown))]/30 transition-all duration-300">
-              <MessageCircle className="w-10 h-10 text-[hsl(var(--warm-brown))]" />
+              <Handshake className="w-10 h-10 text-[hsl(var(--warm-brown))]" />
             </div>
             <h3 className="text-xl font-semibold text-[hsl(var(--dark-brown))] mb-3">Atendimento personalizado</h3>
             <p className="text-[hsl(var(--dark-brown))]/70 leading-relaxed">Cada caso é único e merece atenção especial e cuidadosa</p>
@@ -61,9 +61,7 @@ export default function Hero() {
           {/* Card 2 */}
           <div className="text-center group">
             <div className="bg-[hsl(var(--warm-brown))]/20 backdrop-blur-sm rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 group-hover:bg-[hsl(var(--warm-brown))]/30 transition-all duration-300">
-              <div className="w-10 h-10 flex items-center justify-center">
-                <img src={Captura_de_tela_2025_07_23_201402} alt="OAB" className="w-8 h-8 object-contain" />
-              </div>
+              <Shield className="w-10 h-10 text-[hsl(var(--warm-brown))]" />
             </div>
             <h3 className="text-xl font-semibold text-[hsl(var(--dark-brown))] mb-3">Experiência comprovada</h3>
             <p className="text-[hsl(var(--dark-brown))]/70 leading-relaxed">Anos de experiência em Direito de Família e Inventário</p>
@@ -72,7 +70,7 @@ export default function Hero() {
           {/* Card 3 */}
           <div className="text-center group">
             <div className="bg-[hsl(var(--warm-brown))]/20 backdrop-blur-sm rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 group-hover:bg-[hsl(var(--warm-brown))]/30 transition-all duration-300">
-              <User className="w-10 h-10 text-[hsl(var(--warm-brown))]" />
+              <Heart className="w-10 h-10 text-[hsl(var(--warm-brown))]" />
             </div>
             <h3 className="text-xl font-semibold text-[hsl(var(--dark-brown))] mb-3">Abordagem humanizada</h3>
             <p className="text-[hsl(var(--dark-brown))]/70 leading-relaxed">Cuidado e atenção em cada etapa do processo jurídico</p>
