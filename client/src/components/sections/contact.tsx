@@ -280,34 +280,7 @@ export default function Contact() {
               </div>
             </div>
 
-            <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-500 group relative overflow-hidden border border-[hsl(var(--warm-brown))]/20">
-              <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--warm-brown))]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <div className="relative z-10">
-                <div className="text-center mb-4">
-                  <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))] rounded-2xl flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-all duration-300 shadow-lg">
-                    <MapPin className="text-white h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
-                  </div>
-                  <h4 className="font-bold text-[hsl(var(--dark-brown))] text-lg mb-1">Escritório</h4>
-                  <p className="text-[hsl(var(--dark-brown))]/70 font-semibold">São Paulo - SP</p>
-                </div>
-                <p className="text-[hsl(var(--dark-brown))]/80 text-sm text-center leading-relaxed">
-                  Atendimento presencial em ambiente acolhedor e moderno.
-                </p>
-              </div>
-            </div>
 
-            {/* Response Time Promise */}
-            <div className="bg-gradient-to-r from-[hsl(var(--soft-beige))]/60 to-[hsl(var(--cream))]/60 rounded-2xl p-6 shadow-lg border border-[hsl(var(--warm-brown))]/10">
-              <div className="text-center">
-                <div className="w-12 h-12 bg-gradient-to-br from-[hsl(var(--warm-brown))] to-[hsl(var(--light-gold))] rounded-xl flex items-center justify-center mx-auto mb-3">
-                  <Clock className="text-white h-6 w-6" />
-                </div>
-                <h4 className="font-bold text-[hsl(var(--dark-brown))] mb-2">Resposta Garantida</h4>
-                <p className="text-[hsl(var(--dark-brown))]/80 text-sm leading-relaxed">
-                  Geralmente respondo em até 24h, com atenção total ao seu caso.
-                </p>
-              </div>
-            </div>
           </div>
         </div>
       </div>
