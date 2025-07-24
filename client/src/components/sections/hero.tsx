@@ -34,7 +34,7 @@ export default function Hero() {
           <div className="flex flex-col sm:flex-row gap-6 justify-center mb-20">
             <button
               onClick={() => document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' })}
-              className="px-8 py-4 bg-[hsl(var(--warm-brown))] text-white text-lg font-semibold rounded-xl hover:bg-[hsl(var(--dark-brown))] transform hover:scale-105 transition-all duration-300 shadow-lg"
+              className="px-8 py-4 bg-[#8B4513] text-white text-lg font-semibold rounded-xl hover:bg-[#7A3E12] transform hover:scale-105 transition-all duration-300 shadow-lg"
             >
               FALE CONOSCO
             </button>
