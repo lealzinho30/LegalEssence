@@ -228,7 +228,6 @@ export default function Contact() {
           <div className="space-y-6">
             {/* CTA Principal para Consulta */}
             <div className="bg-gradient-to-br from-[hsl(var(--dark-brown))]/5 via-[hsl(var(--warm-brown))]/5 to-[hsl(var(--light-gold))]/5 rounded-2xl p-6 shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-500 group relative overflow-hidden border border-[hsl(var(--warm-brown))]/20">
-              <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--light-gold))]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <div className="relative z-10 text-center">
                 <div className="w-20 h-20 bg-gradient-to-br from-[hsl(var(--dark-brown))] to-[hsl(var(--warm-brown))] rounded-3xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all duration-300 shadow-2xl">
                   <MdDateRange className="text-white h-12 w-12 group-hover:scale-110 transition-transform duration-300" />
