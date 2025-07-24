@@ -98,36 +98,7 @@ export default function ImageUpload({
               </div>
             </div>
           </>
-        ) : (
-          <div
-            className={`w-full h-full bg-gradient-to-br from-[#f9f7f4] via-[#f5f1eb] to-[#ede6db] flex items-center justify-center border-2 border-dashed transition-all duration-300 cursor-pointer ${
-              dragActive 
-                ? 'border-[#7d6047] bg-[#7d6047]/5' 
-                : 'border-[#7d6047]/30 hover:border-[#7d6047]/60'
-            }`}
-            onDragEnter={handleDrag}
-            onDragLeave={handleDrag}
-            onDragOver={handleDrag}
-            onDrop={handleDrop}
-            onClick={onButtonClick}
-          >
-            <div className="text-center p-8">
-              <div className="mb-4">
-                {dragActive ? (
-                  <Upload className="w-16 h-16 text-[#7d6047] mx-auto animate-bounce" />
-                ) : (
-                  <ImageIcon className="w-16 h-16 text-[#7d6047]/60 mx-auto" />
-                )}
-              </div>
-              <h3 className="text-lg font-semibold text-[#5c4a3d] mb-2">{title}</h3>
-              <p className="text-sm text-[#5c4a3d]/70 mb-4">{subtitle}</p>
-              <p className="text-xs text-[#5c4a3d]/50">
-                Clique ou arraste uma imagem aqui
-              </p>
-            </div>
-          </div>
-        )}
-        
+        ) : null}
         <input
           ref={inputRef}
           type="file"
