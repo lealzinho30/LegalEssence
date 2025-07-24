@@ -13,7 +13,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="bg-[hsl(var(--dark-brown))] text-white py-16">
+    <footer className="bg-[hsl(var(--dark-brown))] text-[hsl(var(--cream))] py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Logo and Info */}
@@ -34,7 +34,7 @@ export default function Footer() {
                 />
               </div>
             </div>
-            <p className="text-white/80 mb-6 max-w-md">
+            <p className="text-[hsl(var(--cream))]/80 mb-6 max-w-md">
               Direito humano e acolhimento em cada caso. Especialista em Direito de Família e Inventário com atendimento humanizado e moderno.
             </p>
             <div className="flex space-x-4">
@@ -66,8 +66,8 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-semibold text-white mb-4">Navegação</h4>
-            <ul className="space-y-2 text-white/70">
+            <h4 className="font-semibold text-[hsl(var(--cream))] mb-4">Navegação</h4>
+            <ul className="space-y-2 text-[hsl(var(--cream))]/70">
               {navLinks.map((link) => (
                 <li key={link.href}>
                   <a href={link.href} className="hover:text-[hsl(var(--warm-brown))] transition-colors">
@@ -80,8 +80,8 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 className="font-semibold text-white mb-4">Contato</h4>
-            <div className="space-y-3 text-white/70">
+            <h4 className="font-semibold text-[hsl(var(--cream))] mb-4">Contato</h4>
+            <div className="space-y-3 text-[hsl(var(--cream))]/70">
               <div className="flex items-center">
                 <MessageCircle className="mr-3 text-[hsl(var(--warm-brown))] h-4 w-4 flex-shrink-0" />
                 <span>(11) 95244-2436</span>
@@ -99,8 +99,8 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center">
-          <div className="text-white/60 text-sm mb-4 md:mb-0">
+        <div className="border-t border-[hsl(var(--cream))]/10 pt-8 flex flex-col md:flex-row justify-between items-center">
+          <div className="text-[hsl(var(--cream))]/60 text-sm mb-4 md:mb-0">
             © 2024 Bianca Weber. Todos os direitos reservados.
           </div>
           <div className="flex items-center space-x-4">
