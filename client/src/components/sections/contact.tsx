@@ -98,8 +98,7 @@ export default function Contact() {
           <div className="lg:col-span-2">
             <div className="bg-white/90 backdrop-blur-sm rounded-3xl p-8 md:p-10 shadow-xl hover:shadow-2xl transition-all duration-500 relative overflow-hidden group border border-[hsl(var(--warm-brown))]/10">
               <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--light-gold))]/5 via-transparent to-[hsl(var(--warm-brown))]/5"></div>
-              <div className="relative z-10">
-                <div className="flex items-center mb-8">
+              <div className="flex items-center mb-8">
                   <div className="flex items-center">
                     <img 
                       src={biancaPhoto} 
@@ -220,7 +219,6 @@ export default function Contact() {
                 )}
               </Button>
                 </form>
-              </div>
             </div>
           </div>
 
