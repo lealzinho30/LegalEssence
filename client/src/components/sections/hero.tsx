@@ -4,16 +4,16 @@ import Captura_de_tela_2025_07_23_201402 from "@assets/Captura de tela 2025-07-2
 
 export default function Hero() {
   return (
-    <section id="inicio" className="min-h-screen pt-20 pb-16 relative overflow-hidden bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-50">
-      {/* Animated Aurora Background */}
+    <section id="inicio" className="min-h-screen pt-20 pb-16 relative overflow-hidden bg-white">
+      {/* Subtle Animated Background */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute inset-0 opacity-30">
+        <div className="absolute inset-0 opacity-20">
           <div className="aurora-bg animate-aurora"></div>
         </div>
         {/* Organic background shapes */}
-        <div className="absolute top-20 left-10 w-64 h-64 bg-amber-200/20 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-20 right-10 w-80 h-80 bg-orange-200/20 rounded-full blur-2xl animate-pulse delay-700"></div>
-        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-yellow-200/15 rounded-full blur-xl animate-bounce"></div>
+        <div className="absolute top-20 left-10 w-64 h-64 bg-amber-100/15 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-20 right-10 w-80 h-80 bg-orange-100/15 rounded-full blur-2xl animate-pulse delay-700"></div>
+        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-yellow-100/10 rounded-full blur-xl animate-bounce"></div>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
