@@ -192,7 +192,7 @@ export default function Contact() {
             <div className="card-elegant rounded-2xl p-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-500 group relative overflow-hidden bg-gradient-to-br from-[hsl(var(--warm-brown))]/5 to-[hsl(var(--dark-brown))]/5">
               <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <div className="relative z-10 text-center">
-                <div className="w-16 h-16 bg-gradient-to-br from-amber-600 to-amber-800 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all duration-300 shadow-lg">
+                <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--dark-brown))] to-[hsl(var(--warm-brown))] rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-all duration-300 shadow-lg">
                   <Calendar className="text-white h-8 w-8 group-hover:scale-110 transition-transform duration-300" />
                 </div>
                 <h4 className="font-bold text-[hsl(var(--dark-brown))] mb-2 text-lg">Agende sua Consulta</h4>
@@ -201,7 +201,7 @@ export default function Contact() {
                 </p>
                 <a 
                   href="https://wa.me/5511952442436?text=Olá! Gostaria de agendar uma consulta para conversar sobre meu caso." 
-                  className="inline-flex items-center bg-gradient-to-r from-amber-600 to-amber-800 text-white px-6 py-3 rounded-full font-semibold hover:scale-105 hover:shadow-lg transition-all duration-300 group/btn shadow-md"
+                  className="inline-flex items-center bg-gradient-to-r from-[hsl(var(--dark-brown))] to-[hsl(var(--warm-brown))] text-white px-6 py-3 rounded-full font-semibold hover:scale-105 hover:shadow-lg transition-all duration-300 group/btn shadow-md"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

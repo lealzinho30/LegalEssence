@@ -31,12 +31,12 @@
   --warm-brown: hsl(25, 45%, 60%);
   --soft-beige: hsl(44, 40%, 92%);
   --soft-green: hsl(140, 35%, 68%);
-  --light-gold: hsl(25, 35%, 45%);
+  --light-gold: hsl(25, 45%, 65%);
   --cream: hsl(44, 50%, 98%);
   --dark-brown: hsl(25, 35%, 25%);
-  --deep-gold: hsl(25, 40%, 50%);
+  --deep-gold: hsl(25, 50%, 60%);
   --sage-green: hsl(120, 25%, 65%);
-  --rose-gold: hsl(20, 35%, 55%);
+  --rose-gold: hsl(20, 40%, 65%);
 }
 
 .dark {
