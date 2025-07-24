@@ -4,66 +4,78 @@ import Captura_de_tela_2025_07_23_201402 from "@assets/Captura de tela 2025-07-2
 
 export default function Hero() {
   return (
-    <section id="inicio" className="min-h-screen pt-20 pb-16 relative overflow-hidden bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))]/50 to-[hsl(var(--warm-brown))]/10">
+    <section id="inicio" className="min-h-screen pt-20 pb-20 relative overflow-hidden">
+      {/* Geometric Dark Background */}
+      <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--dark-brown))] via-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))]"></div>
+      <div 
+        className="absolute inset-0 opacity-15"
+        style={{
+          backgroundImage: `
+            linear-gradient(45deg, transparent 35%, rgba(139,69,19,0.2) 35%, rgba(139,69,19,0.2) 65%, transparent 65%),
+            linear-gradient(-45deg, transparent 35%, rgba(160,82,45,0.1) 35%, rgba(160,82,45,0.1) 65%, transparent 65%)
+          `,
+          backgroundSize: '80px 80px, 80px 80px',
+          backgroundPosition: '0 0, 40px 40px'
+        }}
+      ></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-12 items-center min-h-screen py-20">
-          {/* Content */}
-          <div className="text-center lg:text-left">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[hsl(var(--dark-brown))] leading-tight mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
-              Soluções jurídicas com o <span className="text-[hsl(var(--warm-brown))] relative">
-                cuidado
-                <div className="absolute bottom-0 left-0 w-full h-2 bg-gradient-to-r from-[hsl(var(--light-gold))]/30 to-[hsl(var(--warm-brown))]/30 rounded-full"></div>
-              </span> que você merece
-            </h1>
-            <p className="text-lg md:text-xl text-[hsl(var(--dark-brown))]/80 mb-8 leading-relaxed max-w-2xl">
-              Sou <strong>Bianca Weber</strong>, advogada de Direito de Família e Inventário. Acredito em um atendimento próximo e humano para que cada cliente se sinta seguro e bem orientado.
-            </p>
-            <div className="flex flex-col gap-4 justify-center lg:justify-start animate-fade-in-up animate-delay-600">
-              {/* Primary CTA - WhatsApp */}
-              <a 
-                href="#contato" 
-                className="bg-[#8B4513] hover:bg-[#A0522D] text-white px-12 py-6 rounded-full font-bold text-xl hover:scale-105 hover:shadow-2xl transition-all duration-300 flex items-center justify-center group relative overflow-hidden shadow-xl"
-              >
-                <MessageCircle className="mr-3 h-7 w-7 group-hover:scale-110 group-hover:rotate-12 transition-all duration-300 relative z-10" />
-                <span className="relative z-10">Fale comigo</span>
-              </a>
+        {/* Main Content */}
+        <div className="pt-16 pb-16 text-center">
+          <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold text-white leading-tight mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
+            Advogada especialista em<br />
+            <span className="text-[hsl(var(--light-gold))]">Direito de Família</span>
+          </h1>
+          <p className="text-xl md:text-2xl text-white/90 mb-12 max-w-4xl mx-auto leading-relaxed">
+            Soluções jurídicas humanizadas com atendimento próximo e cuidadoso para cada cliente
+          </p>
+          
+          {/* Action Buttons */}
+          <div className="flex flex-col sm:flex-row gap-6 justify-center mb-20">
+            <button
+              onClick={() => document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' })}
+              className="px-8 py-4 bg-[hsl(var(--light-gold))] text-[hsl(var(--dark-brown))] text-lg font-semibold rounded-xl hover:bg-[hsl(var(--light-gold))]/90 transform hover:scale-105 transition-all duration-300 shadow-lg"
+            >
+              FALE CONOSCO
+            </button>
+            <button
+              onClick={() => document.getElementById('sobre')?.scrollIntoView({ behavior: 'smooth' })}
+              className="px-8 py-4 bg-transparent border-2 border-white text-white text-lg font-semibold rounded-xl hover:bg-white hover:text-[hsl(var(--dark-brown))] transform hover:scale-105 transition-all duration-300"
+            >
+              SAIBA MAIS
+            </button>
+          </div>
+        </div>
+
+        {/* Feature Cards */}
+        <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          {/* Card 1 */}
+          <div className="text-center group">
+            <div className="bg-[hsl(var(--light-gold))]/20 backdrop-blur-sm rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 group-hover:bg-[hsl(var(--light-gold))]/30 transition-all duration-300">
+              <MessageCircle className="w-10 h-10 text-[hsl(var(--light-gold))]" />
             </div>
+            <h3 className="text-xl font-semibold text-white mb-3">Atendimento personalizado</h3>
+            <p className="text-white/80 leading-relaxed">Cada caso é único e merece atenção especial e cuidadosa</p>
           </div>
 
-          {/* Photo */}
-          <div className="relative lg:order-2 animate-fade-in-right animate-delay-300">
-            <div className="relative mx-auto max-w-md lg:max-w-lg">
-              {/* Enhanced Background decoration */}
-              <div className="absolute -inset-8 bg-gradient-to-br from-[hsl(var(--light-gold))]/20 via-[hsl(var(--warm-brown))]/15 to-[hsl(var(--soft-green))]/25 rounded-3xl blur-2xl animate-pulse-slow"></div>
-              <div className="absolute -inset-4 bg-gradient-to-tr from-[hsl(var(--dark-brown))]/10 via-transparent to-[hsl(var(--light-gold))]/15 rounded-3xl blur-xl"></div>
-              
-              {/* Photo container with organic shapes */}
-              <div className="relative bg-gradient-to-br from-white via-white to-[hsl(var(--cream))]/80 rounded-3xl p-4 shadow-2xl floating-element border border-[hsl(var(--warm-brown))]/10">
-                <div className="relative overflow-hidden rounded-2xl">
-                  {/* Subtle overlay gradient for image depth */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-[hsl(var(--warm-brown))]/5 via-transparent to-[hsl(var(--light-gold))]/5 z-10 rounded-2xl"></div>
-                  
-                  <img 
-                    src={biancaPhoto} 
-                    alt="Bianca Weber - Advogada especialista em Direito de Família e Inventário"
-                    className="w-full h-auto rounded-2xl shadow-lg hover:scale-105 transition-transform duration-700"
-                  />
-                </div>
-                
-                {/* Enhanced floating elements */}
-                <div className="absolute -top-6 -left-6 w-12 h-12 bg-gradient-to-br from-[hsl(var(--light-gold))] to-[hsl(var(--warm-brown))] rounded-full shadow-xl floating-element flex items-center justify-center">
-                  <div className="w-4 h-4 bg-white rounded-full"></div>
-                </div>
-                <div className="absolute -bottom-4 -right-4 w-10 h-10 bg-gradient-to-br from-[hsl(var(--soft-green))] to-[hsl(var(--light-gold))] rounded-full shadow-xl floating-element" style={{ animationDelay: '0.5s' }}></div>
-                <div className="absolute top-1/4 -right-8 w-6 h-6 bg-gradient-to-br from-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))] rounded-full shadow-xl floating-element" style={{ animationDelay: '1s' }}></div>
-                
-                {/* Trust badge */}
-                <div className="absolute top-6 -left-4 bg-white rounded-full px-4 py-2 shadow-xl border border-[hsl(var(--warm-brown))]/20 floating-element" style={{ animationDelay: '1.5s' }}>
-                  <span className="text-xs font-bold text-[hsl(var(--dark-brown))]">OAB/SP</span>
-                </div>
+          {/* Card 2 */}
+          <div className="text-center group">
+            <div className="bg-[hsl(var(--light-gold))]/20 backdrop-blur-sm rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 group-hover:bg-[hsl(var(--light-gold))]/30 transition-all duration-300">
+              <div className="w-10 h-10 flex items-center justify-center">
+                <img src={Captura_de_tela_2025_07_23_201402} alt="OAB" className="w-8 h-8 object-contain filter brightness-0 invert" />
               </div>
             </div>
+            <h3 className="text-xl font-semibold text-white mb-3">Experiência comprovada</h3>
+            <p className="text-white/80 leading-relaxed">Anos de experiência em Direito de Família e Inventário</p>
+          </div>
+
+          {/* Card 3 */}
+          <div className="text-center group">
+            <div className="bg-[hsl(var(--light-gold))]/20 backdrop-blur-sm rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 group-hover:bg-[hsl(var(--light-gold))]/30 transition-all duration-300">
+              <User className="w-10 h-10 text-[hsl(var(--light-gold))]" />
+            </div>
+            <h3 className="text-xl font-semibold text-white mb-3">Abordagem humanizada</h3>
+            <p className="text-white/80 leading-relaxed">Cuidado e atenção em cada etapa do processo jurídico</p>
           </div>
         </div>
       </div>
