@@ -59,6 +59,49 @@ export default function About() {
             </div>
           </div>
         </div>
+
+        {/* Family Values Section */}
+        <div className="mt-20 grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {/* Family Image 1 */}
+          <div className="relative rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-500 group">
+            <div className="aspect-video bg-gradient-to-br from-amber-100 to-orange-100 flex items-center justify-center">
+              <svg className="w-24 h-24 text-amber-600/60" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M16 4c0-1.11.89-2 2-2s2 .89 2 2-.89 2-2 2-2-.89-2-2zM4 18v-6h2.5l6 6H4zm16.5-9.5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5-.67-1.5-1.5-1.5zm-2.5 6c-.28 0-.5.22-.5.5s.22.5.5.5.5-.22.5-.5-.22-.5-.5-.5zm-9-1c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5-.67-1.5-1.5-1.5z"/>
+                <path d="M12 12c0 .55-.45 1-1 1s-1-.45-1-1 .45-1 1-1 1 .45 1 1zm6-8c-.55 0-1 .45-1 1s.45 1 1 1 1-.45 1-1-.45-1-1-1z"/>
+              </svg>
+            </div>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent group-hover:from-black/30 transition-all duration-500"></div>
+            <div className="absolute bottom-4 left-4 text-white">
+              <h4 className="font-semibold text-sm">Unindo famílias</h4>
+            </div>
+          </div>
+
+          {/* Family Image 2 */}
+          <div className="relative rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-500 group">
+            <div className="aspect-video bg-gradient-to-br from-green-100 to-emerald-100 flex items-center justify-center">
+              <svg className="w-24 h-24 text-green-600/60" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M9 12c1.93 0 3.5-1.57 3.5-3.5S10.93 5 9 5 5.5 6.57 5.5 8.5 7.07 12 9 12zm0-5c.83 0 1.5.67 1.5 1.5S9.83 10 9 10s-1.5-.67-1.5-1.5S8.17 7 9 7zm6.5 2c.83 0 1.5-.67 1.5-1.5S16.33 7 15.5 7 14 7.67 14 8.5s.67 1.5 1.5 1.5zm1.5 2c-1.83 0-5.5.92-5.5 2.75V19h11v-4.25c0-1.83-3.67-2.75-5.5-2.75zm-8.5 0c-.17 0-.36.01-.57.03.54.62.97 1.42.97 2.22V19H3v-4.25C3 12.92 6.67 12 8.5 12z"/>
+              </svg>
+            </div>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent group-hover:from-black/30 transition-all duration-500"></div>
+            <div className="absolute bottom-4 left-4 text-white">
+              <h4 className="font-semibold text-sm">Protegendo direitos</h4>
+            </div>
+          </div>
+
+          {/* Family Image 3 */}
+          <div className="relative rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-500 group md:col-span-2 lg:col-span-1">
+            <div className="aspect-video bg-gradient-to-br from-rose-100 to-pink-100 flex items-center justify-center">
+              <svg className="w-24 h-24 text-rose-600/60" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+            </div>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent group-hover:from-black/30 transition-all duration-500"></div>
+            <div className="absolute bottom-4 left-4 text-white">
+              <h4 className="font-semibold text-sm">Cuidando com amor</h4>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
