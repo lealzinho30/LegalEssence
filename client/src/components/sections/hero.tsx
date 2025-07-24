@@ -23,7 +23,7 @@ export default function Hero() {
               {/* Primary CTA - WhatsApp */}
               <a 
                 href="https://wa.me/5511952442436" 
-                className="bg-gradient-to-r from-[hsl(var(--dark-brown))] to-[hsl(var(--warm-brown))] text-white px-12 py-6 rounded-full font-bold text-xl hover:scale-105 hover:shadow-2xl transition-all duration-300 flex items-center justify-center group relative overflow-hidden shadow-xl hover:from-[hsl(var(--warm-brown))] hover:to-[hsl(var(--dark-brown))]"
+                className="bg-gradient-to-r from-[hsl(var(--warm-brown))] to-[hsl(var(--light-gold))] text-white px-12 py-6 rounded-full font-bold text-xl hover:scale-105 hover:shadow-2xl transition-all duration-300 flex items-center justify-center group relative overflow-hidden shadow-xl hover:from-[hsl(var(--light-gold))] hover:to-[hsl(var(--warm-brown))]"
                 target="_blank"
                 rel="noopener noreferrer"
               >
