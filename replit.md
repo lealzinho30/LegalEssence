@@ -118,6 +118,7 @@ Preferred communication style: Simple, everyday language.
 - **Button Visibility Fix**: Resolved invisibility issues caused by shimmer animations and color conflicts
 - **Image Upload System**: Added drag-and-drop image upload functionality for testimonials section with preview and removal capabilities
 - **My Way Section Enhancement**: Enhanced with larger icons, branded logos (Google Meet, WhatsApp), improved cards, and removed background animations per user preference
+- **Button Color Fix**: Corrected "Fale comigo" button color from light gradient to solid dark brown (#8B4513) for better visibility
 
 ### Hosting Considerations
 - Designed for deployment on platforms supporting Node.js and PostgreSQL
