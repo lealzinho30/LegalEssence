@@ -15,7 +15,6 @@ export default function Hero() {
         <div className="absolute bottom-20 right-10 w-80 h-80 bg-[hsl(var(--light-gold))]/15 rounded-full blur-2xl animate-pulse delay-700"></div>
         <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[hsl(var(--dark-brown))]/10 rounded-full blur-xl animate-bounce"></div>
       </div>
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center min-h-screen py-20">
           {/* Content */}
@@ -34,7 +33,7 @@ export default function Hero() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-[#5c4a3d]"></div>
                 <Calendar className="mr-3 h-6 w-6 group-hover:scale-110 transition-transform duration-300 relative z-10" />
                 <span className="relative z-10">Agendar Consulta</span>
               </a>
