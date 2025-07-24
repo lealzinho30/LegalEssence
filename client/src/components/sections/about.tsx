@@ -3,8 +3,17 @@ import biancaPhoto from "@assets/image_1753328615765.png";
 
 export default function About() {
   return (
-    <section id="sobre" className="py-20 warm-gradient relative overflow-hidden">
+    <section id="sobre" className="py-20 relative overflow-hidden">
+      {/* Sophisticated Background */}
+      <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--soft-beige))]/60 via-[hsl(var(--cream))]/80 to-[hsl(var(--light-gold))]/20 animate-gradient-shift"></div>
       
+      {/* Subtle floating elements */}
+      <div className="absolute inset-0 overflow-hidden">
+        <div className="absolute top-1/4 right-1/6 w-20 h-20 bg-gradient-to-br from-[hsl(var(--warm-brown))]/8 to-[hsl(var(--light-gold))]/5 rounded-full blur-lg animate-float-gentle-2"></div>
+        <div className="absolute bottom-1/3 left-1/5 w-16 h-16 bg-gradient-to-tl from-[hsl(var(--rose-gold))]/10 to-[hsl(var(--sage-green))]/6 rounded-full blur-xl animate-float-gentle"></div>
+        <div className="absolute top-1/6 left-1/2 w-2 h-2 bg-[hsl(var(--warm-brown))]/15 rounded-full animate-pulse-subtle"></div>
+        <div className="absolute bottom-1/4 right-1/3 w-1 h-1 bg-[hsl(var(--light-gold))]/20 rounded-full animate-fade-in-out"></div>
+      </div>
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid lg:grid-cols-2 gap-16 items-center">

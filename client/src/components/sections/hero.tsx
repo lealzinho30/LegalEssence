@@ -4,8 +4,31 @@ import Captura_de_tela_2025_07_23_201402 from "@assets/Captura de tela 2025-07-2
 
 export default function Hero() {
   return (
-    <section id="inicio" className="min-h-screen pt-20 pb-16 relative overflow-hidden bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))]/50 to-[hsl(var(--warm-brown))]/10">
-
+    <section id="inicio" className="min-h-screen pt-20 pb-16 relative overflow-hidden">
+      {/* Sophisticated Animated Background */}
+      <div className="absolute inset-0 animate-gradient-shift bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))]/40 via-[hsl(var(--light-gold))]/20 to-[hsl(var(--warm-brown))]/15"></div>
+      
+      {/* Floating Geometric Elements */}
+      <div className="absolute inset-0 overflow-hidden">
+        {/* Large floating circles */}
+        <div className="absolute top-1/4 left-1/4 w-32 h-32 bg-gradient-to-br from-[hsl(var(--light-gold))]/10 to-[hsl(var(--warm-brown))]/5 rounded-full blur-xl animate-float-gentle"></div>
+        <div className="absolute top-3/4 right-1/3 w-48 h-48 bg-gradient-to-tl from-[hsl(var(--soft-beige))]/15 to-[hsl(var(--rose-gold))]/8 rounded-full blur-2xl animate-float-gentle-2"></div>
+        <div className="absolute top-1/2 right-1/4 w-24 h-24 bg-gradient-to-br from-[hsl(var(--sage-green))]/12 to-[hsl(var(--light-gold))]/6 rounded-full blur-lg animate-float-gentle-3"></div>
+        
+        {/* Geometric shapes */}
+        <div className="absolute top-1/3 right-1/5 w-16 h-16 border border-[hsl(var(--warm-brown))]/10 rotate-45 animate-float-gentle"></div>
+        <div className="absolute bottom-1/4 left-1/5 w-12 h-12 bg-[hsl(var(--light-gold))]/8 rotate-12 animate-float-gentle-2"></div>
+        
+        {/* Subtle particles */}
+        <div className="absolute top-1/6 left-1/3 w-2 h-2 bg-[hsl(var(--warm-brown))]/20 rounded-full animate-pulse-subtle"></div>
+        <div className="absolute top-2/3 left-2/3 w-3 h-3 bg-[hsl(var(--light-gold))]/15 rounded-full animate-pulse-subtle"></div>
+        <div className="absolute bottom-1/3 right-1/6 w-1 h-1 bg-[hsl(var(--rose-gold))]/25 rounded-full animate-fade-in-out"></div>
+        <div className="absolute top-1/5 right-2/5 w-2 h-2 bg-[hsl(var(--sage-green))]/20 rounded-full animate-fade-in-out"></div>
+        
+        {/* Light rays/beams */}
+        <div className="absolute top-0 left-1/4 w-px h-32 bg-gradient-to-b from-[hsl(var(--light-gold))]/20 to-transparent animate-shimmer"></div>
+        <div className="absolute top-1/3 right-1/3 w-px h-24 bg-gradient-to-b from-[hsl(var(--warm-brown))]/15 to-transparent animate-shimmer" style={{ animationDelay: '1s' }}></div>
+      </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center min-h-screen py-20">

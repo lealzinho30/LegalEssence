@@ -6,8 +6,18 @@ import clockIcon from "@assets/image_1753327263844.png";
 
 export default function MyWay() {
   return (
-    <section id="atendimento" className="py-20 bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))]/30 to-[hsl(var(--warm-brown))]/5 relative overflow-hidden">
-
+    <section id="atendimento" className="py-20 relative overflow-hidden">
+      {/* Elegant Background Animation */}
+      <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--cream))] via-[hsl(var(--soft-beige))]/40 via-[hsl(var(--warm-brown))]/8 to-[hsl(var(--light-gold))]/15 animate-gradient-shift"></div>
+      
+      {/* Minimalist floating elements */}
+      <div className="absolute inset-0 overflow-hidden">
+        <div className="absolute top-1/5 left-1/6 w-24 h-24 bg-gradient-to-br from-[hsl(var(--sage-green))]/10 to-[hsl(var(--warm-brown))]/6 rounded-full blur-2xl animate-float-gentle"></div>
+        <div className="absolute bottom-1/5 right-1/4 w-32 h-32 bg-gradient-to-tl from-[hsl(var(--light-gold))]/12 to-[hsl(var(--rose-gold))]/8 rounded-full blur-xl animate-float-gentle-3"></div>
+        <div className="absolute top-2/3 left-1/3 w-10 h-10 border border-[hsl(var(--warm-brown))]/8 rotate-45 animate-float-gentle-2"></div>
+        <div className="absolute top-1/3 right-1/5 w-3 h-3 bg-[hsl(var(--light-gold))]/20 rounded-full animate-pulse-subtle"></div>
+        <div className="absolute bottom-1/2 left-1/4 w-1 h-1 bg-[hsl(var(--sage-green))]/25 rounded-full animate-fade-in-out"></div>
+      </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Enhanced Header with Bianca's Photo */}
