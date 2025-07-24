@@ -67,46 +67,44 @@ export default function ImageUpload({
 
   return (
     <div className={`relative rounded-2xl overflow-hidden shadow-xl ${className}`}>
-      <div className="aspect-[4/3] relative">
-        {currentImage ? (
-          <>
-            <img 
-              src={currentImage} 
-              alt={title}
-              className="w-full h-full object-cover"
-            />
-            <div className="absolute inset-0 bg-black/20 opacity-0 hover:opacity-100 transition-opacity duration-300">
-              <div className="absolute top-2 right-2 flex gap-2">
+      {currentImage ? (
+        <>
+          <img 
+            src={currentImage} 
+            alt={title}
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-black/20 opacity-0 hover:opacity-100 transition-opacity duration-300">
+            <div className="absolute top-2 right-2 flex gap-2">
+              <Button
+                size="sm"
+                variant="secondary"
+                onClick={onButtonClick}
+                className="bg-white/90 hover:bg-white text-gray-800"
+              >
+                <Upload className="w-4 h-4" />
+              </Button>
+              {onImageRemove && (
                 <Button
                   size="sm"
-                  variant="secondary"
-                  onClick={onButtonClick}
-                  className="bg-white/90 hover:bg-white text-gray-800"
+                  variant="destructive"
+                  onClick={onImageRemove}
+                  className="bg-red-500/90 hover:bg-red-500 text-white"
                 >
-                  <Upload className="w-4 h-4" />
+                  <X className="w-4 h-4" />
                 </Button>
-                {onImageRemove && (
-                  <Button
-                    size="sm"
-                    variant="destructive"
-                    onClick={onImageRemove}
-                    className="bg-red-500/90 hover:bg-red-500 text-white"
-                  >
-                    <X className="w-4 h-4" />
-                  </Button>
-                )}
-              </div>
+              )}
             </div>
-          </>
-        ) : null}
-        <input
-          ref={inputRef}
-          type="file"
-          className="hidden"
-          accept="image/*"
-          onChange={handleChange}
-        />
-      </div>
+          </div>
+        </>
+      ) : null}
+      <input
+        ref={inputRef}
+        type="file"
+        className="hidden"
+        accept="image/*"
+        onChange={handleChange}
+      />
     </div>
   );
 }
