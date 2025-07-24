@@ -5,14 +5,14 @@ import Captura_de_tela_2025_07_23_201402 from "@assets/Captura de tela 2025-07-2
 export default function Hero() {
   return (
     <section id="inicio" className="min-h-screen pt-20 pb-20 relative overflow-hidden">
-      {/* Geometric Dark Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--dark-brown))] via-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))]"></div>
+      {/* Solid Dark Background */}
+      <div className="absolute inset-0 bg-[#2D1810]"></div>
       <div 
-        className="absolute inset-0 opacity-15"
+        className="absolute inset-0 opacity-20"
         style={{
           backgroundImage: `
-            linear-gradient(45deg, transparent 35%, rgba(139,69,19,0.2) 35%, rgba(139,69,19,0.2) 65%, transparent 65%),
-            linear-gradient(-45deg, transparent 35%, rgba(160,82,45,0.1) 35%, rgba(160,82,45,0.1) 65%, transparent 65%)
+            linear-gradient(45deg, transparent 35%, rgba(139,69,19,0.3) 35%, rgba(139,69,19,0.3) 65%, transparent 65%),
+            linear-gradient(-45deg, transparent 35%, rgba(160,82,45,0.2) 35%, rgba(160,82,45,0.2) 65%, transparent 65%)
           `,
           backgroundSize: '80px 80px, 80px 80px',
           backgroundPosition: '0 0, 40px 40px'
@@ -22,11 +22,11 @@ export default function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Main Content */}
         <div className="pt-16 pb-16 text-center">
-          <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold text-white leading-tight mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
+          <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold text-white leading-tight mb-6 drop-shadow-lg" style={{ fontFamily: 'Playfair Display, serif' }}>
             Advogada especialista em<br />
-            <span className="text-[hsl(var(--light-gold))]">Direito de Família</span>
+            <span className="text-[#D4AF37]">Direito de Família</span>
           </h1>
-          <p className="text-xl md:text-2xl text-white/90 mb-12 max-w-4xl mx-auto leading-relaxed">
+          <p className="text-xl md:text-2xl text-white mb-12 max-w-4xl mx-auto leading-relaxed drop-shadow-md">
             Soluções jurídicas humanizadas com atendimento próximo e cuidadoso para cada cliente
           </p>
           
@@ -34,13 +34,13 @@ export default function Hero() {
           <div className="flex flex-col sm:flex-row gap-6 justify-center mb-20">
             <button
               onClick={() => document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' })}
-              className="px-8 py-4 bg-[hsl(var(--light-gold))] text-[hsl(var(--dark-brown))] text-lg font-semibold rounded-xl hover:bg-[hsl(var(--light-gold))]/90 transform hover:scale-105 transition-all duration-300 shadow-lg"
+              className="px-8 py-4 bg-[#D4AF37] text-[#2D1810] text-lg font-semibold rounded-xl hover:bg-[#C19B26] transform hover:scale-105 transition-all duration-300 shadow-lg"
             >
               FALE CONOSCO
             </button>
             <button
               onClick={() => document.getElementById('sobre')?.scrollIntoView({ behavior: 'smooth' })}
-              className="px-8 py-4 bg-transparent border-2 border-white text-white text-lg font-semibold rounded-xl hover:bg-white hover:text-[hsl(var(--dark-brown))] transform hover:scale-105 transition-all duration-300"
+              className="px-8 py-4 bg-transparent border-2 border-white text-white text-lg font-semibold rounded-xl hover:bg-white hover:text-[#2D1810] transform hover:scale-105 transition-all duration-300"
             >
               SAIBA MAIS
             </button>
@@ -51,8 +51,8 @@ export default function Hero() {
         <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
           {/* Card 1 */}
           <div className="text-center group">
-            <div className="bg-[hsl(var(--light-gold))]/20 backdrop-blur-sm rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 group-hover:bg-[hsl(var(--light-gold))]/30 transition-all duration-300">
-              <MessageCircle className="w-10 h-10 text-[hsl(var(--light-gold))]" />
+            <div className="bg-[#D4AF37]/20 backdrop-blur-sm rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 group-hover:bg-[#D4AF37]/30 transition-all duration-300">
+              <MessageCircle className="w-10 h-10 text-[#D4AF37]" />
             </div>
             <h3 className="text-xl font-semibold text-white mb-3">Atendimento personalizado</h3>
             <p className="text-white/80 leading-relaxed">Cada caso é único e merece atenção especial e cuidadosa</p>
@@ -60,7 +60,7 @@ export default function Hero() {
 
           {/* Card 2 */}
           <div className="text-center group">
-            <div className="bg-[hsl(var(--light-gold))]/20 backdrop-blur-sm rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 group-hover:bg-[hsl(var(--light-gold))]/30 transition-all duration-300">
+            <div className="bg-[#D4AF37]/20 backdrop-blur-sm rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 group-hover:bg-[#D4AF37]/30 transition-all duration-300">
               <div className="w-10 h-10 flex items-center justify-center">
                 <img src={Captura_de_tela_2025_07_23_201402} alt="OAB" className="w-8 h-8 object-contain filter brightness-0 invert" />
               </div>
@@ -71,8 +71,8 @@ export default function Hero() {
 
           {/* Card 3 */}
           <div className="text-center group">
-            <div className="bg-[hsl(var(--light-gold))]/20 backdrop-blur-sm rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 group-hover:bg-[hsl(var(--light-gold))]/30 transition-all duration-300">
-              <User className="w-10 h-10 text-[hsl(var(--light-gold))]" />
+            <div className="bg-[#D4AF37]/20 backdrop-blur-sm rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 group-hover:bg-[#D4AF37]/30 transition-all duration-300">
+              <User className="w-10 h-10 text-[#D4AF37]" />
             </div>
             <h3 className="text-xl font-semibold text-white mb-3">Abordagem humanizada</h3>
             <p className="text-white/80 leading-relaxed">Cuidado e atenção em cada etapa do processo jurídico</p>
