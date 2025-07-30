@@ -3,7 +3,12 @@ import biancaPhoto from "@assets/image_1753328615765.png";
 
 export default function About() {
   return (
-    <section id="sobre" className="py-20 bg-gradient-to-br from-[hsl(var(--soft-beige))]/60 via-[hsl(var(--cream))]/80 to-[hsl(var(--light-gold))]/20">
+    <section id="sobre" className="py-24 bg-gradient-to-br from-[hsl(var(--soft-beige))]/60 via-[hsl(var(--cream))]/80 to-[hsl(var(--light-gold))]/20 relative overflow-hidden">
+      {/* Background Elements */}
+      <div className="absolute inset-0 pointer-events-none">
+        <div className="absolute top-20 right-10 w-32 h-32 bg-[hsl(var(--light-gold))]/10 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-20 left-10 w-40 h-40 bg-[hsl(var(--warm-brown))]/8 rounded-full blur-3xl"></div>
+      </div>
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
@@ -34,27 +39,38 @@ export default function About() {
             </div>
 
             {/* Values */}
-            <div className="mt-10 grid sm:grid-cols-3 gap-6">
+            <div className="mt-12 grid sm:grid-cols-3 gap-8">
               <div className="text-center group cursor-pointer">
-                <div className="w-16 h-16 bg-[hsl(var(--soft-beige))] rounded-full flex items-center justify-center mx-auto mb-4 hover:bg-[hsl(var(--warm-brown))]/10 hover:scale-110 transition-all duration-300 group-hover:shadow-lg">
-                  <Heart className="text-[hsl(var(--warm-brown))] h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
+                <div className="relative">
+                  <div className="w-24 h-24 bg-gradient-to-br from-[hsl(var(--light-gold))]/20 via-[hsl(var(--warm-brown))]/10 to-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl transition-all duration-500 group-hover:scale-110 border border-[hsl(var(--warm-brown))]/20">
+                    <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--light-gold))]/30 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <Heart className="text-[hsl(var(--warm-brown))] h-8 w-8 relative z-10 group-hover:scale-110 transition-transform duration-300" />
+                  </div>
                 </div>
-                <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Humanização</h3>
-                <p className="text-sm text-[hsl(var(--dark-brown))]/70">Atendimento próximo e empático</p>
+                <h3 className="font-bold text-[hsl(var(--dark-brown))] mb-3 text-lg">Humanização</h3>
+                <p className="text-[hsl(var(--dark-brown))]/80 leading-relaxed">Atendimento próximo e empático</p>
               </div>
+              
               <div className="text-center group cursor-pointer">
-                <div className="w-16 h-16 bg-[hsl(var(--soft-beige))] rounded-full flex items-center justify-center mx-auto mb-4 hover:bg-[hsl(var(--warm-brown))]/10 hover:scale-110 transition-all duration-300 group-hover:shadow-lg">
-                  <MessageSquare className="text-[hsl(var(--warm-brown))] h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
+                <div className="relative">
+                  <div className="w-24 h-24 bg-gradient-to-br from-[hsl(var(--sage-green))]/20 via-[hsl(var(--soft-green))]/10 to-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl transition-all duration-500 group-hover:scale-110 border border-[hsl(var(--warm-brown))]/20">
+                    <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--soft-green))]/30 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <MessageSquare className="text-[hsl(var(--warm-brown))] h-8 w-8 relative z-10 group-hover:scale-110 transition-transform duration-300" />
+                  </div>
                 </div>
-                <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Clareza</h3>
-                <p className="text-sm text-[hsl(var(--dark-brown))]/70">Linguagem simples e direta</p>
+                <h3 className="font-bold text-[hsl(var(--dark-brown))] mb-3 text-lg">Clareza</h3>
+                <p className="text-[hsl(var(--dark-brown))]/80 leading-relaxed">Linguagem simples e direta</p>
               </div>
+              
               <div className="text-center group cursor-pointer">
-                <div className="w-16 h-16 bg-[hsl(var(--soft-beige))] rounded-full flex items-center justify-center mx-auto mb-4 hover:bg-[hsl(var(--warm-brown))]/10 hover:scale-110 transition-all duration-300 group-hover:shadow-lg">
-                  <Zap className="text-[hsl(var(--warm-brown))] h-6 w-6 group-hover:scale-110 transition-transform duration-300" />
+                <div className="relative">
+                  <div className="w-24 h-24 bg-gradient-to-br from-[hsl(var(--rose-gold))]/20 via-[hsl(var(--warm-brown))]/10 to-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl transition-all duration-500 group-hover:scale-110 border border-[hsl(var(--warm-brown))]/20">
+                    <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--warm-brown))]/30 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <Zap className="text-[hsl(var(--warm-brown))] h-8 w-8 relative z-10 group-hover:scale-110 transition-transform duration-300" />
+                  </div>
                 </div>
-                <h3 className="font-semibold text-[hsl(var(--dark-brown))] mb-2">Modernidade</h3>
-                <p className="text-sm text-[hsl(var(--dark-brown))]/70">Abordagem jovem e inovadora</p>
+                <h3 className="font-bold text-[hsl(var(--dark-brown))] mb-3 text-lg">Modernidade</h3>
+                <p className="text-[hsl(var(--dark-brown))]/80 leading-relaxed">Abordagem jovem e inovadora</p>
               </div>
             </div>
           </div>
