@@ -1,7 +1,4 @@
 import { Home, ScrollText, Check, ArrowRight, Heart, Shield, Sparkles, Users } from "lucide-react";
-import familyProtectionImage from "@assets/Design sem nome (22)_1753320873714.png";
-import careImage from "@assets/Design sem nome (23)_1753320877664.png";
-import familyUnityImage from "@assets/Design sem nome (24)_1753320942361.png";
 
 export default function Services() {
   return (
@@ -28,7 +25,7 @@ export default function Services() {
             <div className="relative z-10">
               <div className="flex items-center mb-6">
                 <div className="w-20 h-20 bg-gradient-to-br from-[hsl(var(--soft-green))]/20 via-[hsl(var(--sage-green))]/10 to-[hsl(var(--cream))] rounded-2xl flex items-center justify-center mr-4 shadow-lg group-hover:shadow-xl transition-all duration-300 border border-[hsl(var(--warm-brown))]/20">
-                  <img src={familyProtectionImage} alt="Família" className="w-16 h-16 object-cover rounded-xl" />
+                  <img src="https://diffusionart.co/wp-content/uploads/2024/10/Minimalist-watercolor-of-a-family-holding-hands-in-a-circle-soft-pastel-tones-warm-beige-and-green-.png" alt="Família" className="w-16 h-16 object-cover rounded-xl" />
                 </div>
               <h3 className="text-2xl font-bold text-[hsl(var(--dark-brown))]" style={{ fontFamily: 'Playfair Display, serif' }}>
                 Direito de Família
@@ -66,7 +63,7 @@ export default function Services() {
             <div className="relative z-10">
               <div className="flex items-center mb-6">
                 <div className="w-20 h-20 bg-gradient-to-br from-[hsl(var(--light-gold))]/20 via-[hsl(var(--deep-gold))]/10 to-[hsl(var(--cream))] rounded-2xl flex items-center justify-center mr-4 shadow-lg group-hover:shadow-xl transition-all duration-300 border border-[hsl(var(--warm-brown))]/20">
-                  <img src={careImage} alt="Inventário" className="w-16 h-16 object-cover rounded-xl" />
+                  <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Inventário" className="w-16 h-16 object-cover rounded-xl" />
                 </div>
               <h3 className="text-2xl font-bold text-[hsl(var(--dark-brown))]" style={{ fontFamily: 'Playfair Display, serif' }}>
                 Inventário
@@ -235,7 +232,7 @@ export default function Services() {
               <div className="relative rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300">
                 <div className="aspect-square relative">
                   <img 
-                    src={familyProtectionImage} 
+                    src="https://images.unsplash.com/photo-1609220136736-443140cffec6?w=400&h=400&fit=crop" 
                     alt="Protegendo direitos" 
                     className="w-full h-full object-cover"
                   />
@@ -249,7 +246,7 @@ export default function Services() {
               <div className="relative rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300">
                 <div className="aspect-square relative">
                   <img 
-                    src={familyUnityImage} 
+                    src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=400&h=400&fit=crop" 
                     alt="Unindo famílias" 
                     className="w-full h-full object-cover"
                   />
@@ -263,7 +260,7 @@ export default function Services() {
               <div className="relative rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300">
                 <div className="aspect-square relative">
                   <img 
-                    src={careImage} 
+                    src="https://images.unsplash.com/photo-1559893088-c0787ebfc084?w=400&h=400&fit=crop" 
                     alt="Cuidando com amor" 
                     className="w-full h-full object-cover"
                   />
