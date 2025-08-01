@@ -40,7 +40,7 @@ export default function Hero() {
             </button>
             <button
               onClick={() => document.getElementById('sobre')?.scrollIntoView({ behavior: 'smooth' })}
-              className="px-6 sm:px-8 py-3 sm:py-4 bg-transparent border-2 border-[hsl(var(--warm-brown))] text-[hsl(var(--warm-brown))] text-base sm:text-lg font-semibold rounded-xl hover:bg-[hsl(var(--warm-brown))] hover:text-white transform hover:scale-105 transition-all duration-300"
+              className="px-6 sm:px-8 py-3 sm:py-4 bg-[#F5E6D3] border-2 border-[#8B4513] text-[#8B4513] text-base sm:text-lg font-semibold rounded-xl hover:bg-[#8B4513] hover:text-white transform hover:scale-105 transition-all duration-300 shadow-md"
             >
               SAIBA MAIS
             </button>
