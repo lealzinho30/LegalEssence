@@ -240,6 +240,7 @@
 @media (max-width: 640px) {
   .title-gradient {
     letter-spacing: -0.3px;
+    word-break: break-word;
   }
 }
 
@@ -269,6 +270,14 @@
   .title-underline::after {
     width: 80px;
     height: 3px;
+  }
+  
+  .title-underline {
+    padding-bottom: 1rem;
+  }
+  
+  .title-shadow {
+    text-shadow: 0 2px 15px rgba(139, 69, 19, 0.15);
   }
 }
 
