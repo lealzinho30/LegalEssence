@@ -139,19 +139,19 @@ export default function Services() {
                     title: "Experiência comprovada",  
                     description: "Anos de experiência em Direito de Família e Inventário",
                     icon: Shield,
-                    color: "soft-green", 
-                    gradient: "from-[#228B22] to-[#008000]",
-                    bgGradient: "from-[#228B22]/20 to-[#008000]/10",
-                    accentColor: "#32CD32"
+                    color: "warm-brown", 
+                    gradient: "from-[#B8860B] to-[#8B4513]",
+                    bgGradient: "from-[#B8860B]/20 to-[#8B4513]/10",
+                    accentColor: "#DAA520"
                   },
                   {
                     title: "Abordagem humanizada",
                     description: "Cuidado e atenção em cada etapa do processo jurídico", 
                     icon: Heart,
-                    color: "rose-gold",
-                    gradient: "from-[#CD5C5C] to-[#DC143C]",
-                    bgGradient: "from-[#CD5C5C]/20 to-[#DC143C]/10",
-                    accentColor: "#FF69B4"
+                    color: "warm-brown",
+                    gradient: "from-[#B8860B] to-[#8B4513]",
+                    bgGradient: "from-[#B8860B]/20 to-[#8B4513]/10",
+                    accentColor: "#DAA520"
                   }
                 ].map((item, index) => {
                   const Icon = item.icon;
