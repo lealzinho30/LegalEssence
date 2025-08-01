@@ -223,6 +223,109 @@
   animation: shimmer 3s ease-in-out infinite;
 }
 
+/* Enhanced Title Styles */
+.title-gradient {
+  background: linear-gradient(135deg, #8B4513 0%, #DAA520 50%, #8B4513 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+  position: relative;
+  display: inline-block;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.title-shadow {
+  text-shadow: 0 4px 30px rgba(139, 69, 19, 0.25);
+}
+
+.title-underline {
+  position: relative;
+  padding-bottom: 1.5rem;
+}
+
+.title-underline::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, #DAA520, #8B4513, #DAA520, transparent);
+  border-radius: 2px;
+  animation: titleUnderlineGlow 3s ease-in-out infinite;
+}
+
+@keyframes titleUnderlineGlow {
+  0%, 100% {
+    opacity: 0.6;
+    width: 120px;
+  }
+  50% {
+    opacity: 1;
+    width: 140px;
+  }
+}
+
+.title-animate {
+  animation: titleFadeIn 0.8s ease-out;
+  position: relative;
+}
+
+@keyframes titleFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.subtitle-enhance {
+  position: relative;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  line-height: 1.8;
+  opacity: 0.9;
+  animation: subtitleFade 1s ease-out 0.3s both;
+}
+
+@keyframes subtitleFade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 0.9;
+    transform: translateY(0);
+  }
+}
+
+.title-decor::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #DAA520, transparent);
+  animation: titleDecorGlow 3s ease-in-out infinite;
+}
+
+@keyframes titleDecorGlow {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
 .animate-pulse-subtle {
   animation: pulse-subtle 4s ease-in-out infinite;
 }

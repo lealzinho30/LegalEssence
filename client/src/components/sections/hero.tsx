@@ -22,11 +22,11 @@ export default function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Main Content */}
         <div className="pt-16 pb-16 text-center">
-          <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold text-[hsl(var(--dark-brown))] leading-tight mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
-            Advogada especialista em<br />
-            <span className="text-[hsl(var(--warm-brown))]">Direito de Família</span>
+          <h1 className="text-5xl md:text-6xl lg:text-8xl font-bold leading-tight mb-8 title-animate title-shadow" style={{ fontFamily: 'Playfair Display, serif' }}>
+            <span className="title-gradient">Advogada especialista em</span><br />
+            <span className="title-gradient text-6xl md:text-7xl lg:text-9xl">Direito de Família</span>
           </h1>
-          <p className="text-xl md:text-2xl text-[hsl(var(--dark-brown))]/80 mb-12 max-w-4xl mx-auto leading-relaxed">
+          <p className="text-xl md:text-2xl text-[hsl(var(--dark-brown))]/80 mb-12 max-w-4xl mx-auto leading-relaxed subtitle-enhance">
             Soluções jurídicas humanizadas com atendimento próximo e cuidadoso para cada cliente
           </p>
           
