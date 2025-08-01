@@ -98,18 +98,18 @@ export default function Services() {
         </div>
 
         {/* Interactive Checklist - Service Qualities */}
-        <div className="mt-24">
-          <div className="text-center mb-16">
-            <h3 className="text-2xl md:text-3xl font-bold text-[hsl(var(--dark-brown))] mb-4" style={{ fontFamily: 'Playfair Display, serif' }}>
+        <div className="mt-12 sm:mt-16 md:mt-24">
+          <div className="text-center mb-8 sm:mb-12 md:mb-16">
+            <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-[hsl(var(--dark-brown))] mb-2 sm:mb-4" style={{ fontFamily: 'Playfair Display, serif' }}>
               ✓ Checklist das Minhas Qualidades
             </h3>
-            <p className="text-lg text-[hsl(var(--dark-brown))]/80 max-w-2xl mx-auto">
+            <p className="text-sm sm:text-base md:text-lg text-[hsl(var(--dark-brown))]/80 max-w-2xl mx-auto px-4">
               O que você pode esperar do meu atendimento jurídico
             </p>
           </div>
           
-          <div className="max-w-4xl mx-auto">
-            <div className="bg-gradient-to-br from-white via-[hsl(var(--cream))]/90 to-[hsl(var(--soft-beige))]/50 rounded-3xl p-8 md:p-12 shadow-2xl border-2 border-[hsl(var(--warm-brown))]/20 relative overflow-hidden">
+          <div className="max-w-4xl mx-auto px-4">
+            <div className="bg-gradient-to-br from-white via-[hsl(var(--cream))]/90 to-[hsl(var(--soft-beige))]/50 rounded-2xl sm:rounded-3xl p-4 sm:p-6 md:p-8 lg:p-12 shadow-2xl border-2 border-[hsl(var(--warm-brown))]/20 relative overflow-hidden">
               {/* Enhanced Background Pattern */}
               <div className="absolute inset-0">
                 <div className="absolute top-10 left-10 w-32 h-32 border-4 border-[#DAA520] rounded-full opacity-10 animate-pulse"></div>
@@ -118,7 +118,7 @@ export default function Services() {
                 <div className="absolute bottom-10 left-1/2 w-16 h-16 bg-gradient-to-br from-[#DAA520] to-[#B8860B] rounded-full opacity-10 blur-lg"></div>
               </div>
               
-              <div className="relative z-10 space-y-6">
+              <div className="relative z-10 space-y-3 sm:space-y-4 md:space-y-6">
                 {/* Checklist Items */}
                 {[
                   {
@@ -156,7 +156,7 @@ export default function Services() {
                     className="group cursor-pointer transition-all duration-500 hover:scale-102"
                     style={{ animationDelay: `${index * 150}ms` }}
                   >
-                    <div className={`bg-gradient-to-r ${item.bgGradient} rounded-2xl p-8 border-2 transition-all duration-500 hover:shadow-2xl relative overflow-hidden`}
+                    <div className={`bg-gradient-to-r ${item.bgGradient} rounded-xl sm:rounded-2xl p-3 sm:p-5 md:p-6 lg:p-8 border-2 transition-all duration-500 hover:shadow-2xl relative overflow-hidden`}
                          style={{ borderColor: `${item.accentColor}30` }}>
                       {/* Decorative Background Elements */}
                       <div className="absolute top-0 right-0 w-32 h-32 rounded-full opacity-10 -translate-y-16 translate-x-16"
@@ -167,42 +167,42 @@ export default function Services() {
                       {/* Hover Effect Background */}
                       <div className={`absolute inset-0 bg-gradient-to-r ${item.bgGradient} opacity-0 group-hover:opacity-30 transition-opacity duration-500`}></div>
                       
-                      <div className="relative z-10 flex items-center space-x-6">
+                      <div className="relative z-10 flex items-center space-x-3 sm:space-x-4 md:space-x-6">
                         {/* Animated Icon Box */}
                         <div className="flex-shrink-0">
-                          <div className={`w-20 h-20 bg-gradient-to-br ${item.gradient} rounded-2xl flex items-center justify-center shadow-xl group-hover:shadow-2xl transition-all duration-300 group-hover:scale-110 relative transform group-hover:rotate-3`}>
+                          <div className={`w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 lg:w-20 lg:h-20 bg-gradient-to-br ${item.gradient} rounded-lg sm:rounded-xl md:rounded-2xl flex items-center justify-center shadow-xl group-hover:shadow-2xl transition-all duration-300 group-hover:scale-110 relative transform group-hover:rotate-3`}>
                             {/* Decorative Ring */}
                             <div className="absolute inset-0 rounded-2xl opacity-50 group-hover:opacity-100 transition-opacity duration-300"
                                  style={{ background: `conic-gradient(from 180deg, ${item.accentColor}20, transparent, ${item.accentColor}20)` }}></div>
                             {/* Icon */}
                             <div className="relative">
-                              <Icon className="text-white h-10 w-10 transform group-hover:scale-110 transition-transform duration-300" />
+                              <Icon className="text-white h-6 w-6 sm:h-7 sm:w-7 md:h-8 md:w-8 lg:h-10 lg:w-10 transform group-hover:scale-110 transition-transform duration-300" />
                               {/* Sparkle Effect */}
-                              <Sparkles className="absolute -top-1 -right-1 text-white h-4 w-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                              <Sparkles className="absolute -top-1 -right-1 text-white h-3 w-3 sm:h-4 sm:w-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                             </div>
                           </div>
                         </div>
                         
                         {/* Content */}
                         <div className="flex-1 min-w-0">
-                          <h4 className="text-2xl font-bold mb-3 transition-colors duration-300"
+                          <h4 className="text-base sm:text-lg md:text-xl lg:text-2xl font-bold mb-1 sm:mb-2 md:mb-3 transition-colors duration-300"
                               style={{ color: item.gradient.includes('#8B4513') ? '#5D2C0C' : item.gradient.includes('#008000') ? '#004B00' : '#8B0000' }}>
                             {item.title}
                           </h4>
-                          <p className="text-[hsl(var(--dark-brown))]/80 leading-relaxed text-lg group-hover:text-[hsl(var(--dark-brown))] transition-colors duration-300">
+                          <p className="text-[hsl(var(--dark-brown))]/80 leading-relaxed text-xs sm:text-sm md:text-base lg:text-lg group-hover:text-[hsl(var(--dark-brown))] transition-colors duration-300">
                             {item.description}
                           </p>
                           {/* Progress Bar Effect */}
-                          <div className="mt-4 h-1 bg-gray-200 rounded-full overflow-hidden">
+                          <div className="mt-2 sm:mt-3 md:mt-4 h-0.5 sm:h-1 bg-gray-200 rounded-full overflow-hidden">
                             <div className={`h-full bg-gradient-to-r ${item.gradient} transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-700`}></div>
                           </div>
                         </div>
                         
                         {/* Interactive Arrow with Circle */}
-                        <div className="flex-shrink-0">
-                          <div className="w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 group-hover:scale-110"
+                        <div className="flex-shrink-0 hidden sm:block">
+                          <div className="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center transition-all duration-300 group-hover:scale-110"
                                style={{ backgroundColor: `${item.accentColor}20` }}>
-                            <ArrowRight className="h-6 w-6 transform group-hover:translate-x-1 transition-all duration-300"
+                            <ArrowRight className="h-4 w-4 sm:h-5 sm:w-5 md:h-6 md:w-6 transform group-hover:translate-x-1 transition-all duration-300"
                                         style={{ color: item.accentColor }} />
                           </div>
                         </div>
@@ -214,13 +214,13 @@ export default function Services() {
               </div>
               
               {/* Bottom Accent with Gradient */}
-              <div className="mt-10 text-center">
-                <div className="inline-flex items-center space-x-3 px-6 py-3 bg-gradient-to-r from-[#DAA520]/10 to-[#8B4513]/10 rounded-full">
-                  <div className="w-3 h-3 bg-gradient-to-br from-[#B8860B] to-[#8B4513] rounded-full animate-pulse"></div>
-                  <span className="text-lg font-bold bg-gradient-to-r from-[#B8860B] via-[#DAA520] to-[#8B4513] bg-clip-text text-transparent">
+              <div className="mt-6 sm:mt-8 md:mt-10 text-center">
+                <div className="inline-flex items-center space-x-2 sm:space-x-3 px-4 sm:px-6 py-2 sm:py-3 bg-gradient-to-r from-[#DAA520]/10 to-[#8B4513]/10 rounded-full">
+                  <div className="w-2 h-2 sm:w-3 sm:h-3 bg-gradient-to-br from-[#B8860B] to-[#8B4513] rounded-full animate-pulse"></div>
+                  <span className="text-sm sm:text-base md:text-lg font-bold bg-gradient-to-r from-[#B8860B] via-[#DAA520] to-[#8B4513] bg-clip-text text-transparent">
                     Atendimento que faz a diferença
                   </span>
-                  <div className="w-3 h-3 bg-gradient-to-br from-[#DAA520] to-[#B8860B] rounded-full animate-pulse"></div>
+                  <div className="w-2 h-2 sm:w-3 sm:h-3 bg-gradient-to-br from-[#DAA520] to-[#B8860B] rounded-full animate-pulse"></div>
                 </div>
               </div>
             </div>
