@@ -52,7 +52,9 @@ export default function Services() {
                 </li>
               ))}
             </ul>
-              <button className="w-full bg-[#8B4513] hover:bg-[#7A3E12] text-white px-4 sm:px-6 py-3 sm:py-4 rounded-xl transition-all duration-300 font-semibold text-base sm:text-lg flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105">
+              <button 
+                onClick={() => document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' })}
+                className="w-full bg-[#8B4513] hover:bg-[#7A3E12] text-white px-4 sm:px-6 py-3 sm:py-4 rounded-xl transition-all duration-300 font-semibold text-base sm:text-lg flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105">
                 Saiba mais
                 <ArrowRight className="ml-2 h-4 w-4 sm:h-5 sm:w-5" />
               </button>
@@ -89,7 +91,9 @@ export default function Services() {
                 </li>
               ))}
             </ul>
-              <button className="w-full bg-[#8B4513] hover:bg-[#7A3E12] text-white px-4 sm:px-6 py-3 sm:py-4 rounded-xl transition-all duration-300 font-semibold text-base sm:text-lg flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105">
+              <button 
+                onClick={() => document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' })}
+                className="w-full bg-[#8B4513] hover:bg-[#7A3E12] text-white px-4 sm:px-6 py-3 sm:py-4 rounded-xl transition-all duration-300 font-semibold text-base sm:text-lg flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105">
                 Saiba mais
                 <ArrowRight className="ml-2 h-4 w-4 sm:h-5 sm:w-5" />
               </button>

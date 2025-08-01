@@ -36,7 +36,12 @@ export default function Header() {
               <a
                 key={item.href}
                 href={item.href}
-                className="text-[hsl(var(--dark-brown))] hover:text-[hsl(var(--warm-brown))] transition-all duration-300 hover:scale-105 relative group"
+                onClick={(e) => {
+                  e.preventDefault();
+                  const element = document.querySelector(item.href);
+                  element?.scrollIntoView({ behavior: 'smooth' });
+                }}
+                className="text-[hsl(var(--dark-brown))] hover:text-[hsl(var(--warm-brown))] transition-all duration-300 hover:scale-105 relative group cursor-pointer"
               >
                 {item.label}
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[hsl(var(--warm-brown))] transition-all duration-300 group-hover:w-full"></span>
@@ -50,7 +55,11 @@ export default function Header() {
             </a>
             <a
               href="#contato"
-              className="bg-[hsl(var(--warm-brown))] text-[hsl(var(--cream))] px-6 py-2 rounded-full hover:bg-[hsl(var(--dark-brown))] transition-all duration-300 hover:scale-105 hover:shadow-lg"
+              onClick={(e) => {
+                e.preventDefault();
+                document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' });
+              }}
+              className="bg-[hsl(var(--warm-brown))] text-[hsl(var(--cream))] px-6 py-2 rounded-full hover:bg-[hsl(var(--dark-brown))] transition-all duration-300 hover:scale-105 hover:shadow-lg cursor-pointer"
             >
               Contato
             </a>
@@ -77,8 +86,13 @@ export default function Header() {
                 <a
                   key={item.href}
                   href={item.href}
-                  className="text-[hsl(var(--dark-brown))] hover:text-[hsl(var(--warm-brown))] transition-colors"
-                  onClick={() => setIsMenuOpen(false)}
+                  className="text-[hsl(var(--dark-brown))] hover:text-[hsl(var(--warm-brown))] transition-colors cursor-pointer"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    setIsMenuOpen(false);
+                    const element = document.querySelector(item.href);
+                    element?.scrollIntoView({ behavior: 'smooth' });
+                  }}
                 >
                   {item.label}
                 </a>
@@ -92,8 +106,12 @@ export default function Header() {
               </a>
               <a
                 href="#contato"
-                className="bg-[hsl(var(--warm-brown))] text-[hsl(var(--cream))] px-6 py-2 rounded-full hover:bg-[hsl(var(--dark-brown))] transition-colors text-center"
-                onClick={() => setIsMenuOpen(false)}
+                className="bg-[hsl(var(--warm-brown))] text-[hsl(var(--cream))] px-6 py-2 rounded-full hover:bg-[hsl(var(--dark-brown))] transition-colors text-center cursor-pointer"
+                onClick={(e) => {
+                  e.preventDefault();
+                  setIsMenuOpen(false);
+                  document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' });
+                }}
               >
                 Contato
               </a>
