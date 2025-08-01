@@ -1,5 +1,4 @@
-import { Home, ScrollText, Check, ArrowRight } from "lucide-react";
-import { Heart } from "lucide-react";
+import { Home, ScrollText, Check, ArrowRight, Heart, Shield, Sparkles, Users } from "lucide-react";
 import familyProtectionImage from "@assets/Design sem nome (22)_1753320873714.png";
 import careImage from "@assets/Design sem nome (23)_1753320877664.png";
 import familyUnityImage from "@assets/Design sem nome (24)_1753320942361.png";
@@ -115,12 +114,13 @@ export default function Services() {
           </div>
           
           <div className="max-w-4xl mx-auto">
-            <div className="bg-gradient-to-br from-white via-[hsl(var(--cream))]/80 to-[hsl(var(--soft-beige))]/40 rounded-3xl p-8 md:p-12 shadow-2xl border border-[hsl(var(--warm-brown))]/15 relative overflow-hidden">
-              {/* Background Pattern */}
-              <div className="absolute inset-0 opacity-5">
-                <div className="absolute top-10 left-10 w-20 h-20 border-2 border-[hsl(var(--warm-brown))] rounded-full"></div>
-                <div className="absolute bottom-20 right-16 w-12 h-12 bg-[hsl(var(--light-gold))] rounded-full"></div>
-                <div className="absolute top-32 right-10 w-16 h-16 border border-[hsl(var(--soft-green))] rounded-lg rotate-45"></div>
+            <div className="bg-gradient-to-br from-white via-[hsl(var(--cream))]/90 to-[hsl(var(--soft-beige))]/50 rounded-3xl p-8 md:p-12 shadow-2xl border-2 border-[hsl(var(--warm-brown))]/20 relative overflow-hidden">
+              {/* Enhanced Background Pattern */}
+              <div className="absolute inset-0">
+                <div className="absolute top-10 left-10 w-32 h-32 border-4 border-[#DAA520] rounded-full opacity-10 animate-pulse"></div>
+                <div className="absolute bottom-20 right-16 w-20 h-20 bg-gradient-to-br from-[#32CD32] to-[#228B22] rounded-full opacity-10 blur-xl"></div>
+                <div className="absolute top-32 right-10 w-24 h-24 border-2 border-[#FF69B4] rounded-lg rotate-45 opacity-10"></div>
+                <div className="absolute bottom-10 left-1/2 w-16 h-16 bg-gradient-to-br from-[#CD5C5C] to-[#DC143C] rounded-full opacity-10 blur-lg"></div>
               </div>
               
               <div className="relative z-10 space-y-6">
@@ -129,73 +129,103 @@ export default function Services() {
                   {
                     title: "Atendimento personalizado",
                     description: "Cada caso é único e merece atenção especial e cuidadosa",
+                    icon: Users,
                     color: "warm-brown",
-                    gradient: "from-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))]",
-                    bgGradient: "from-[hsl(var(--warm-brown))]/10 to-[hsl(var(--dark-brown))]/5"
+                    gradient: "from-[#B8860B] to-[#8B4513]",
+                    bgGradient: "from-[#B8860B]/20 to-[#8B4513]/10",
+                    accentColor: "#DAA520"
                   },
                   {
                     title: "Experiência comprovada",  
                     description: "Anos de experiência em Direito de Família e Inventário",
+                    icon: Shield,
                     color: "soft-green", 
-                    gradient: "from-[hsl(var(--soft-green))] to-[hsl(var(--sage-green))]",
-                    bgGradient: "from-[hsl(var(--soft-green))]/10 to-[hsl(var(--sage-green))]/5"
+                    gradient: "from-[#228B22] to-[#008000]",
+                    bgGradient: "from-[#228B22]/20 to-[#008000]/10",
+                    accentColor: "#32CD32"
                   },
                   {
                     title: "Abordagem humanizada",
                     description: "Cuidado e atenção em cada etapa do processo jurídico", 
+                    icon: Heart,
                     color: "rose-gold",
-                    gradient: "from-[hsl(var(--rose-gold))] to-[hsl(var(--light-gold))]",
-                    bgGradient: "from-[hsl(var(--rose-gold))]/10 to-[hsl(var(--light-gold))]/5"
+                    gradient: "from-[#CD5C5C] to-[#DC143C]",
+                    bgGradient: "from-[#CD5C5C]/20 to-[#DC143C]/10",
+                    accentColor: "#FF69B4"
                   }
-                ].map((item, index) => (
+                ].map((item, index) => {
+                  const Icon = item.icon;
+                  return (
                   <div 
                     key={item.title}
                     className="group cursor-pointer transition-all duration-500 hover:scale-102"
                     style={{ animationDelay: `${index * 150}ms` }}
                   >
-                    <div className={`bg-gradient-to-r ${item.bgGradient} rounded-2xl p-6 border border-[hsl(var(--warm-brown))]/10 hover:border-[hsl(var(--${item.color}))]/30 transition-all duration-500 hover:shadow-lg relative overflow-hidden`}>
+                    <div className={`bg-gradient-to-r ${item.bgGradient} rounded-2xl p-8 border-2 transition-all duration-500 hover:shadow-2xl relative overflow-hidden`}
+                         style={{ borderColor: `${item.accentColor}30` }}>
+                      {/* Decorative Background Elements */}
+                      <div className="absolute top-0 right-0 w-32 h-32 rounded-full opacity-10 -translate-y-16 translate-x-16"
+                           style={{ background: `radial-gradient(circle, ${item.accentColor}, transparent)` }}></div>
+                      <div className="absolute bottom-0 left-0 w-24 h-24 rounded-full opacity-10 translate-y-12 -translate-x-12"
+                           style={{ background: `radial-gradient(circle, ${item.accentColor}, transparent)` }}></div>
+                      
                       {/* Hover Effect Background */}
-                      <div className={`absolute inset-0 bg-gradient-to-r ${item.bgGradient} opacity-0 group-hover:opacity-50 transition-opacity duration-500`}></div>
+                      <div className={`absolute inset-0 bg-gradient-to-r ${item.bgGradient} opacity-0 group-hover:opacity-30 transition-opacity duration-500`}></div>
                       
                       <div className="relative z-10 flex items-center space-x-6">
-                        {/* Animated Checkbox */}
+                        {/* Animated Icon Box */}
                         <div className="flex-shrink-0">
-                          <div className={`w-12 h-12 bg-gradient-to-br ${item.gradient} rounded-xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110 relative`}>
-                            {/* Checkmark Animation */}
+                          <div className={`w-20 h-20 bg-gradient-to-br ${item.gradient} rounded-2xl flex items-center justify-center shadow-xl group-hover:shadow-2xl transition-all duration-300 group-hover:scale-110 relative transform group-hover:rotate-3`}>
+                            {/* Decorative Ring */}
+                            <div className="absolute inset-0 rounded-2xl opacity-50 group-hover:opacity-100 transition-opacity duration-300"
+                                 style={{ background: `conic-gradient(from 180deg, ${item.accentColor}20, transparent, ${item.accentColor}20)` }}></div>
+                            {/* Icon */}
                             <div className="relative">
-                              <Check className="text-white h-6 w-6 transform group-hover:scale-110 transition-transform duration-300" />
-                              {/* Pulse Ring */}
-                              <div className={`absolute inset-0 bg-gradient-to-br ${item.gradient} rounded-xl opacity-0 group-hover:opacity-30 animate-ping`}></div>
+                              <Icon className="text-white h-10 w-10 transform group-hover:scale-110 transition-transform duration-300" />
+                              {/* Sparkle Effect */}
+                              <Sparkles className="absolute -top-1 -right-1 text-white h-4 w-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                             </div>
                           </div>
                         </div>
                         
                         {/* Content */}
                         <div className="flex-1 min-w-0">
-                          <h4 className="text-xl font-bold text-[hsl(var(--dark-brown))] mb-2 group-hover:text-[hsl(var(--dark-brown))] transition-colors duration-300">
+                          <h4 className="text-2xl font-bold mb-3 transition-colors duration-300"
+                              style={{ color: item.gradient.includes('#8B4513') ? '#5D2C0C' : item.gradient.includes('#008000') ? '#004B00' : '#8B0000' }}>
                             {item.title}
                           </h4>
-                          <p className="text-[hsl(var(--dark-brown))]/80 leading-relaxed group-hover:text-[hsl(var(--dark-brown))]/90 transition-colors duration-300">
+                          <p className="text-[hsl(var(--dark-brown))]/80 leading-relaxed text-lg group-hover:text-[hsl(var(--dark-brown))] transition-colors duration-300">
                             {item.description}
                           </p>
+                          {/* Progress Bar Effect */}
+                          <div className="mt-4 h-1 bg-gray-200 rounded-full overflow-hidden">
+                            <div className={`h-full bg-gradient-to-r ${item.gradient} transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-700`}></div>
+                          </div>
                         </div>
                         
-                        {/* Interactive Arrow */}
+                        {/* Interactive Arrow with Circle */}
                         <div className="flex-shrink-0">
-                          <ArrowRight className="h-6 w-6 text-[hsl(var(--warm-brown))]/60 group-hover:text-[hsl(var(--dark-brown))] transform group-hover:translate-x-1 transition-all duration-300" />
+                          <div className="w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 group-hover:scale-110"
+                               style={{ backgroundColor: `${item.accentColor}20` }}>
+                            <ArrowRight className="h-6 w-6 transform group-hover:translate-x-1 transition-all duration-300"
+                                        style={{ color: item.accentColor }} />
+                          </div>
                         </div>
                       </div>
                     </div>
                   </div>
-                ))}
+                  );
+                })}
               </div>
               
-              {/* Bottom Accent */}
-              <div className="mt-8 text-center">
-                <div className="inline-flex items-center space-x-2 text-[hsl(var(--dark-brown))]/70">
-                  <div className="w-2 h-2 bg-[hsl(var(--soft-green))] rounded-full"></div>
-                  <span className="text-sm font-medium">Atendimento que faz a diferença</span>
-                  <div className="w-2 h-2 bg-[hsl(var(--light-gold))] rounded-full"></div>
+              {/* Bottom Accent with Gradient */}
+              <div className="mt-10 text-center">
+                <div className="inline-flex items-center space-x-3 px-6 py-3 bg-gradient-to-r from-[#DAA520]/10 via-[#32CD32]/10 to-[#FF69B4]/10 rounded-full">
+                  <div className="w-3 h-3 bg-gradient-to-br from-[#228B22] to-[#008000] rounded-full animate-pulse"></div>
+                  <span className="text-lg font-bold bg-gradient-to-r from-[#8B4513] via-[#008000] to-[#DC143C] bg-clip-text text-transparent">
+                    Atendimento que faz a diferença
+                  </span>
+                  <div className="w-3 h-3 bg-gradient-to-br from-[#CD5C5C] to-[#DC143C] rounded-full animate-pulse"></div>
                 </div>
               </div>
             </div>
