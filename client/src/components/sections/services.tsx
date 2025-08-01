@@ -117,10 +117,10 @@ export default function Services() {
             <div className="bg-gradient-to-br from-white via-[hsl(var(--cream))]/90 to-[hsl(var(--soft-beige))]/50 rounded-3xl p-8 md:p-12 shadow-2xl border-2 border-[hsl(var(--warm-brown))]/20 relative overflow-hidden">
               {/* Enhanced Background Pattern */}
               <div className="absolute inset-0">
-                <div className="absolute top-10 left-10 w-32 h-32 border-2 border-[hsl(var(--light-gold))] rounded-full opacity-10 animate-pulse"></div>
-                <div className="absolute bottom-20 right-16 w-20 h-20 bg-gradient-to-br from-[hsl(var(--soft-green))] to-[hsl(var(--sage-green))] rounded-full opacity-10 blur-xl"></div>
-                <div className="absolute top-32 right-10 w-24 h-24 border border-[hsl(var(--rose-gold))] rounded-lg rotate-45 opacity-10"></div>
-                <div className="absolute bottom-10 left-1/2 w-16 h-16 bg-gradient-to-br from-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))] rounded-full opacity-10 blur-lg"></div>
+                <div className="absolute top-10 left-10 w-32 h-32 border-4 border-[#DAA520] rounded-full opacity-10 animate-pulse"></div>
+                <div className="absolute bottom-20 right-16 w-20 h-20 bg-gradient-to-br from-[#32CD32] to-[#228B22] rounded-full opacity-10 blur-xl"></div>
+                <div className="absolute top-32 right-10 w-24 h-24 border-2 border-[#FF69B4] rounded-lg rotate-45 opacity-10"></div>
+                <div className="absolute bottom-10 left-1/2 w-16 h-16 bg-gradient-to-br from-[#CD5C5C] to-[#DC143C] rounded-full opacity-10 blur-lg"></div>
               </div>
               
               <div className="relative z-10 space-y-6">
@@ -131,27 +131,27 @@ export default function Services() {
                     description: "Cada caso é único e merece atenção especial e cuidadosa",
                     icon: Users,
                     color: "warm-brown",
-                    gradient: "from-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))]",
-                    bgGradient: "from-[hsl(var(--warm-brown))]/15 to-[hsl(var(--dark-brown))]/5",
-                    accentColor: "hsl(var(--light-gold))"
+                    gradient: "from-[#B8860B] to-[#8B4513]",
+                    bgGradient: "from-[#B8860B]/20 to-[#8B4513]/10",
+                    accentColor: "#DAA520"
                   },
                   {
                     title: "Experiência comprovada",  
                     description: "Anos de experiência em Direito de Família e Inventário",
                     icon: Shield,
                     color: "soft-green", 
-                    gradient: "from-[hsl(var(--soft-green))] to-[hsl(var(--sage-green))]",
-                    bgGradient: "from-[hsl(var(--soft-green))]/15 to-[hsl(var(--sage-green))]/5",
-                    accentColor: "hsl(var(--soft-green))"
+                    gradient: "from-[#228B22] to-[#008000]",
+                    bgGradient: "from-[#228B22]/20 to-[#008000]/10",
+                    accentColor: "#32CD32"
                   },
                   {
                     title: "Abordagem humanizada",
                     description: "Cuidado e atenção em cada etapa do processo jurídico", 
                     icon: Heart,
                     color: "rose-gold",
-                    gradient: "from-[hsl(var(--rose-gold))] to-[hsl(var(--warm-brown))]",
-                    bgGradient: "from-[hsl(var(--rose-gold))]/15 to-[hsl(var(--warm-brown))]/5",
-                    accentColor: "hsl(var(--rose-gold))"
+                    gradient: "from-[#CD5C5C] to-[#DC143C]",
+                    bgGradient: "from-[#CD5C5C]/20 to-[#DC143C]/10",
+                    accentColor: "#FF69B4"
                   }
                 ].map((item, index) => {
                   const Icon = item.icon;
@@ -190,7 +190,8 @@ export default function Services() {
                         
                         {/* Content */}
                         <div className="flex-1 min-w-0">
-                          <h4 className="text-2xl font-bold mb-3 text-[hsl(var(--dark-brown))] transition-colors duration-300">
+                          <h4 className="text-2xl font-bold mb-3 transition-colors duration-300"
+                              style={{ color: item.gradient.includes('#8B4513') ? '#5D2C0C' : item.gradient.includes('#008000') ? '#004B00' : '#8B0000' }}>
                             {item.title}
                           </h4>
                           <p className="text-[hsl(var(--dark-brown))]/80 leading-relaxed text-lg group-hover:text-[hsl(var(--dark-brown))] transition-colors duration-300">
@@ -219,12 +220,12 @@ export default function Services() {
               
               {/* Bottom Accent with Gradient */}
               <div className="mt-10 text-center">
-                <div className="inline-flex items-center space-x-3 px-6 py-3 bg-gradient-to-r from-[hsl(var(--light-gold))]/10 via-[hsl(var(--soft-green))]/10 to-[hsl(var(--rose-gold))]/10 rounded-full">
-                  <div className="w-3 h-3 bg-gradient-to-br from-[hsl(var(--soft-green))] to-[hsl(var(--sage-green))] rounded-full animate-pulse"></div>
-                  <span className="text-lg font-bold bg-gradient-to-r from-[hsl(var(--dark-brown))] via-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))] bg-clip-text text-transparent">
+                <div className="inline-flex items-center space-x-3 px-6 py-3 bg-gradient-to-r from-[#DAA520]/10 via-[#32CD32]/10 to-[#FF69B4]/10 rounded-full">
+                  <div className="w-3 h-3 bg-gradient-to-br from-[#228B22] to-[#008000] rounded-full animate-pulse"></div>
+                  <span className="text-lg font-bold bg-gradient-to-r from-[#8B4513] via-[#008000] to-[#DC143C] bg-clip-text text-transparent">
                     Atendimento que faz a diferença
                   </span>
-                  <div className="w-3 h-3 bg-gradient-to-br from-[hsl(var(--rose-gold))] to-[hsl(var(--warm-brown))] rounded-full animate-pulse"></div>
+                  <div className="w-3 h-3 bg-gradient-to-br from-[#CD5C5C] to-[#DC143C] rounded-full animate-pulse"></div>
                 </div>
               </div>
             </div>
