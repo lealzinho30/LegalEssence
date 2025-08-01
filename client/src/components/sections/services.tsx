@@ -118,9 +118,9 @@ export default function Services() {
               {/* Enhanced Background Pattern */}
               <div className="absolute inset-0">
                 <div className="absolute top-10 left-10 w-32 h-32 border-4 border-[#DAA520] rounded-full opacity-10 animate-pulse"></div>
-                <div className="absolute bottom-20 right-16 w-20 h-20 bg-gradient-to-br from-[#32CD32] to-[#228B22] rounded-full opacity-10 blur-xl"></div>
-                <div className="absolute top-32 right-10 w-24 h-24 border-2 border-[#FF69B4] rounded-lg rotate-45 opacity-10"></div>
-                <div className="absolute bottom-10 left-1/2 w-16 h-16 bg-gradient-to-br from-[#CD5C5C] to-[#DC143C] rounded-full opacity-10 blur-lg"></div>
+                <div className="absolute bottom-20 right-16 w-20 h-20 bg-gradient-to-br from-[#B8860B] to-[#8B4513] rounded-full opacity-10 blur-xl"></div>
+                <div className="absolute top-32 right-10 w-24 h-24 border-2 border-[#DAA520] rounded-lg rotate-45 opacity-10"></div>
+                <div className="absolute bottom-10 left-1/2 w-16 h-16 bg-gradient-to-br from-[#DAA520] to-[#B8860B] rounded-full opacity-10 blur-lg"></div>
               </div>
               
               <div className="relative z-10 space-y-6">
@@ -220,12 +220,12 @@ export default function Services() {
               
               {/* Bottom Accent with Gradient */}
               <div className="mt-10 text-center">
-                <div className="inline-flex items-center space-x-3 px-6 py-3 bg-gradient-to-r from-[#DAA520]/10 via-[#32CD32]/10 to-[#FF69B4]/10 rounded-full">
-                  <div className="w-3 h-3 bg-gradient-to-br from-[#228B22] to-[#008000] rounded-full animate-pulse"></div>
-                  <span className="text-lg font-bold bg-gradient-to-r from-[#8B4513] via-[#008000] to-[#DC143C] bg-clip-text text-transparent">
+                <div className="inline-flex items-center space-x-3 px-6 py-3 bg-gradient-to-r from-[#DAA520]/10 to-[#8B4513]/10 rounded-full">
+                  <div className="w-3 h-3 bg-gradient-to-br from-[#B8860B] to-[#8B4513] rounded-full animate-pulse"></div>
+                  <span className="text-lg font-bold bg-gradient-to-r from-[#B8860B] via-[#DAA520] to-[#8B4513] bg-clip-text text-transparent">
                     Atendimento que faz a diferença
                   </span>
-                  <div className="w-3 h-3 bg-gradient-to-br from-[#CD5C5C] to-[#DC143C] rounded-full animate-pulse"></div>
+                  <div className="w-3 h-3 bg-gradient-to-br from-[#DAA520] to-[#B8860B] rounded-full animate-pulse"></div>
                 </div>
               </div>
             </div>
