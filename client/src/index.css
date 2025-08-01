@@ -98,6 +98,26 @@
   backdrop-filter: blur(10px);
 }
 
+/* Interactive Checklist Animations */
+@keyframes checklistSlide {
+  0% {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.checklist-item {
+  animation: checklistSlide 0.6s ease-out forwards;
+}
+
+.scale-102 {
+  transform: scale(1.02);
+}
+
 /* Smooth Animations */
 @keyframes gradientShift {
   0%, 100% {

@@ -103,65 +103,99 @@ export default function Services() {
           </div>
         </div>
 
-        {/* Approach Values - Beautiful Cards */}
+        {/* Interactive Checklist - Service Qualities */}
         <div className="mt-24">
           <div className="text-center mb-16">
             <h3 className="text-2xl md:text-3xl font-bold text-[hsl(var(--dark-brown))] mb-4" style={{ fontFamily: 'Playfair Display, serif' }}>
-              Minha Abordagem Diferenciada
+              ✓ Checklist das Minhas Qualidades
             </h3>
             <p className="text-lg text-[hsl(var(--dark-brown))]/80 max-w-2xl mx-auto">
-              Três pilares que definem meu atendimento jurídico
+              O que você pode esperar do meu atendimento jurídico
             </p>
           </div>
           
-          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            <div className="group cursor-pointer">
-              <div className="bg-gradient-to-br from-white via-[hsl(var(--cream))] to-[hsl(var(--soft-beige))]/30 rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 border border-[hsl(var(--warm-brown))]/10 group-hover:scale-105 relative overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--light-gold))]/5 via-transparent to-[hsl(var(--warm-brown))]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                <div className="relative z-10 text-center">
-                  <div className="w-20 h-20 bg-gradient-to-br from-[hsl(var(--light-gold))]/20 via-[hsl(var(--warm-brown))]/10 to-[hsl(var(--cream))] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl transition-all duration-300 border border-[hsl(var(--warm-brown))]/20">
-                    <div className="w-12 h-12 bg-gradient-to-br from-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))] rounded-xl flex items-center justify-center">
-                      <Home className="text-white h-6 w-6" />
-                    </div>
-                  </div>
-                  <h4 className="text-xl font-bold text-[hsl(var(--dark-brown))] mb-4">Atendimento personalizado</h4>
-                  <p className="text-[hsl(var(--dark-brown))]/80 leading-relaxed">
-                    Cada caso é único e merece atenção especial e cuidadosa
-                  </p>
-                </div>
+          <div className="max-w-4xl mx-auto">
+            <div className="bg-gradient-to-br from-white via-[hsl(var(--cream))]/80 to-[hsl(var(--soft-beige))]/40 rounded-3xl p-8 md:p-12 shadow-2xl border border-[hsl(var(--warm-brown))]/15 relative overflow-hidden">
+              {/* Background Pattern */}
+              <div className="absolute inset-0 opacity-5">
+                <div className="absolute top-10 left-10 w-20 h-20 border-2 border-[hsl(var(--warm-brown))] rounded-full"></div>
+                <div className="absolute bottom-20 right-16 w-12 h-12 bg-[hsl(var(--light-gold))] rounded-full"></div>
+                <div className="absolute top-32 right-10 w-16 h-16 border border-[hsl(var(--soft-green))] rounded-lg rotate-45"></div>
               </div>
-            </div>
-
-            <div className="group cursor-pointer">
-              <div className="bg-gradient-to-br from-white via-[hsl(var(--cream))] to-[hsl(var(--soft-beige))]/30 rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 border border-[hsl(var(--warm-brown))]/10 group-hover:scale-105 relative overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--soft-green))]/5 via-transparent to-[hsl(var(--sage-green))]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                <div className="relative z-10 text-center">
-                  <div className="w-20 h-20 bg-gradient-to-br from-[hsl(var(--sage-green))]/20 via-[hsl(var(--soft-green))]/10 to-[hsl(var(--cream))] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl transition-all duration-300 border border-[hsl(var(--warm-brown))]/20">
-                    <div className="w-12 h-12 bg-gradient-to-br from-[hsl(var(--soft-green))] to-[hsl(var(--sage-green))] rounded-xl flex items-center justify-center">
-                      <Check className="text-white h-6 w-6" />
+              
+              <div className="relative z-10 space-y-6">
+                {/* Checklist Items */}
+                {[
+                  {
+                    title: "Atendimento personalizado",
+                    description: "Cada caso é único e merece atenção especial e cuidadosa",
+                    color: "warm-brown",
+                    gradient: "from-[hsl(var(--warm-brown))] to-[hsl(var(--dark-brown))]",
+                    bgGradient: "from-[hsl(var(--warm-brown))]/10 to-[hsl(var(--dark-brown))]/5"
+                  },
+                  {
+                    title: "Experiência comprovada",  
+                    description: "Anos de experiência em Direito de Família e Inventário",
+                    color: "soft-green", 
+                    gradient: "from-[hsl(var(--soft-green))] to-[hsl(var(--sage-green))]",
+                    bgGradient: "from-[hsl(var(--soft-green))]/10 to-[hsl(var(--sage-green))]/5"
+                  },
+                  {
+                    title: "Abordagem humanizada",
+                    description: "Cuidado e atenção em cada etapa do processo jurídico", 
+                    color: "rose-gold",
+                    gradient: "from-[hsl(var(--rose-gold))] to-[hsl(var(--light-gold))]",
+                    bgGradient: "from-[hsl(var(--rose-gold))]/10 to-[hsl(var(--light-gold))]/5"
+                  }
+                ].map((item, index) => (
+                  <div 
+                    key={item.title}
+                    className="group cursor-pointer transition-all duration-500 hover:scale-102"
+                    style={{ animationDelay: `${index * 150}ms` }}
+                  >
+                    <div className={`bg-gradient-to-r ${item.bgGradient} rounded-2xl p-6 border border-[hsl(var(--warm-brown))]/10 hover:border-[hsl(var(--${item.color}))]/30 transition-all duration-500 hover:shadow-lg relative overflow-hidden`}>
+                      {/* Hover Effect Background */}
+                      <div className={`absolute inset-0 bg-gradient-to-r ${item.bgGradient} opacity-0 group-hover:opacity-50 transition-opacity duration-500`}></div>
+                      
+                      <div className="relative z-10 flex items-center space-x-6">
+                        {/* Animated Checkbox */}
+                        <div className="flex-shrink-0">
+                          <div className={`w-12 h-12 bg-gradient-to-br ${item.gradient} rounded-xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110 relative`}>
+                            {/* Checkmark Animation */}
+                            <div className="relative">
+                              <Check className="text-white h-6 w-6 transform group-hover:scale-110 transition-transform duration-300" />
+                              {/* Pulse Ring */}
+                              <div className={`absolute inset-0 bg-gradient-to-br ${item.gradient} rounded-xl opacity-0 group-hover:opacity-30 animate-ping`}></div>
+                            </div>
+                          </div>
+                        </div>
+                        
+                        {/* Content */}
+                        <div className="flex-1 min-w-0">
+                          <h4 className="text-xl font-bold text-[hsl(var(--dark-brown))] mb-2 group-hover:text-[hsl(var(--dark-brown))] transition-colors duration-300">
+                            {item.title}
+                          </h4>
+                          <p className="text-[hsl(var(--dark-brown))]/80 leading-relaxed group-hover:text-[hsl(var(--dark-brown))]/90 transition-colors duration-300">
+                            {item.description}
+                          </p>
+                        </div>
+                        
+                        {/* Interactive Arrow */}
+                        <div className="flex-shrink-0">
+                          <ArrowRight className="h-6 w-6 text-[hsl(var(--warm-brown))]/60 group-hover:text-[hsl(var(--dark-brown))] transform group-hover:translate-x-1 transition-all duration-300" />
+                        </div>
+                      </div>
                     </div>
                   </div>
-                  <h4 className="text-xl font-bold text-[hsl(var(--dark-brown))] mb-4">Experiência comprovada</h4>
-                  <p className="text-[hsl(var(--dark-brown))]/80 leading-relaxed">
-                    Anos de experiência em Direito de Família e Inventário
-                  </p>
-                </div>
+                ))}
               </div>
-            </div>
-
-            <div className="group cursor-pointer">
-              <div className="bg-gradient-to-br from-white via-[hsl(var(--cream))] to-[hsl(var(--soft-beige))]/30 rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 border border-[hsl(var(--warm-brown))]/10 group-hover:scale-105 relative overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--rose-gold))]/5 via-transparent to-[hsl(var(--warm-brown))]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                <div className="relative z-10 text-center">
-                  <div className="w-20 h-20 bg-gradient-to-br from-[hsl(var(--rose-gold))]/20 via-[hsl(var(--warm-brown))]/10 to-[hsl(var(--cream))] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl transition-all duration-300 border border-[hsl(var(--warm-brown))]/20">
-                    <div className="w-12 h-12 bg-gradient-to-br from-[hsl(var(--warm-brown))] to-[hsl(var(--rose-gold))] rounded-xl flex items-center justify-center">
-                      <Heart className="text-white h-6 w-6" />
-                    </div>
-                  </div>
-                  <h4 className="text-xl font-bold text-[hsl(var(--dark-brown))] mb-4">Abordagem humanizada</h4>
-                  <p className="text-[hsl(var(--dark-brown))]/80 leading-relaxed">
-                    Cuidado e atenção em cada etapa do processo jurídico
-                  </p>
+              
+              {/* Bottom Accent */}
+              <div className="mt-8 text-center">
+                <div className="inline-flex items-center space-x-2 text-[hsl(var(--dark-brown))]/70">
+                  <div className="w-2 h-2 bg-[hsl(var(--soft-green))] rounded-full"></div>
+                  <span className="text-sm font-medium">Atendimento que faz a diferença</span>
+                  <div className="w-2 h-2 bg-[hsl(var(--light-gold))] rounded-full"></div>
                 </div>
               </div>
             </div>
