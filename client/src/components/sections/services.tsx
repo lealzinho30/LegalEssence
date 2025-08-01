@@ -52,9 +52,9 @@ export default function Services() {
                 </li>
               ))}
             </ul>
-              <button className="w-full bg-gradient-to-r from-[hsl(var(--soft-green))] to-[hsl(var(--sage-green))] hover:from-[hsl(var(--soft-green))]/90 hover:to-[hsl(var(--sage-green))]/90 text-white px-6 py-4 rounded-xl transition-all duration-300 font-semibold text-lg flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105">
+              <button className="w-full bg-[#8B4513] hover:bg-[#7A3E12] text-white px-4 sm:px-6 py-3 sm:py-4 rounded-xl transition-all duration-300 font-semibold text-base sm:text-lg flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105">
                 Saiba mais
-                <ArrowRight className="ml-2 h-5 w-5" />
+                <ArrowRight className="ml-2 h-4 w-4 sm:h-5 sm:w-5" />
               </button>
             </div>
           </div>
@@ -89,9 +89,9 @@ export default function Services() {
                 </li>
               ))}
             </ul>
-              <button className="w-full bg-gradient-to-r from-[hsl(var(--light-gold))] to-[hsl(var(--deep-gold))] hover:from-[hsl(var(--light-gold))]/90 hover:to-[hsl(var(--deep-gold))]/90 text-white px-6 py-4 rounded-xl transition-all duration-300 font-semibold text-lg flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105">
+              <button className="w-full bg-[#8B4513] hover:bg-[#7A3E12] text-white px-4 sm:px-6 py-3 sm:py-4 rounded-xl transition-all duration-300 font-semibold text-base sm:text-lg flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105">
                 Saiba mais
-                <ArrowRight className="ml-2 h-5 w-5" />
+                <ArrowRight className="ml-2 h-4 w-4 sm:h-5 sm:w-5" />
               </button>
             </div>
           </div>
