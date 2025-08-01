@@ -25,7 +25,9 @@ export default function Services() {
             <div className="relative z-10">
               <div className="flex items-center mb-6">
                 <div className="w-20 h-20 bg-gradient-to-br from-[hsl(var(--soft-green))]/20 via-[hsl(var(--sage-green))]/10 to-[hsl(var(--cream))] rounded-2xl flex items-center justify-center mr-4 shadow-lg group-hover:shadow-xl transition-all duration-300 border border-[hsl(var(--warm-brown))]/20">
-                  <img src="https://diffusionart.co/wp-content/uploads/2024/10/Minimalist-watercolor-of-a-family-holding-hands-in-a-circle-soft-pastel-tones-warm-beige-and-green-.png" alt="Família" className="w-16 h-16 object-cover rounded-xl" />
+                  <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--soft-green))] to-[hsl(var(--sage-green))] rounded-xl flex items-center justify-center">
+                    <Home className="text-white h-8 w-8" />
+                  </div>
                 </div>
               <h3 className="text-2xl font-bold text-[hsl(var(--dark-brown))]" style={{ fontFamily: 'Playfair Display, serif' }}>
                 Direito de Família
@@ -63,7 +65,9 @@ export default function Services() {
             <div className="relative z-10">
               <div className="flex items-center mb-6">
                 <div className="w-20 h-20 bg-gradient-to-br from-[hsl(var(--light-gold))]/20 via-[hsl(var(--deep-gold))]/10 to-[hsl(var(--cream))] rounded-2xl flex items-center justify-center mr-4 shadow-lg group-hover:shadow-xl transition-all duration-300 border border-[hsl(var(--warm-brown))]/20">
-                  <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Inventário" className="w-16 h-16 object-cover rounded-xl" />
+                  <div className="w-16 h-16 bg-gradient-to-br from-[hsl(var(--light-gold))] to-[hsl(var(--deep-gold))] rounded-xl flex items-center justify-center">
+                    <ScrollText className="text-white h-8 w-8" />
+                  </div>
                 </div>
               <h3 className="text-2xl font-bold text-[hsl(var(--dark-brown))]" style={{ fontFamily: 'Playfair Display, serif' }}>
                 Inventário
