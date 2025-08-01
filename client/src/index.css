@@ -234,6 +234,13 @@
   display: inline-block;
   font-weight: 700;
   letter-spacing: -0.5px;
+  line-height: 1.1;
+}
+
+@media (max-width: 640px) {
+  .title-gradient {
+    letter-spacing: -0.3px;
+  }
 }
 
 .title-shadow {
@@ -256,6 +263,13 @@
   background: linear-gradient(90deg, transparent, #DAA520, #8B4513, #DAA520, transparent);
   border-radius: 2px;
   animation: titleUnderlineGlow 3s ease-in-out infinite;
+}
+
+@media (max-width: 640px) {
+  .title-underline::after {
+    width: 80px;
+    height: 3px;
+  }
 }
 
 @keyframes titleUnderlineGlow {

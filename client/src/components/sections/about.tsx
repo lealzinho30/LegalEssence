@@ -23,7 +23,7 @@ export default function About() {
 
           {/* Content */}
           <div className="order-1 lg:order-2 text-center lg:text-left">
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-8 title-animate title-shadow title-decor" style={{ fontFamily: 'Playfair Display, serif' }}>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-8 title-animate title-shadow title-decor" style={{ fontFamily: 'Playfair Display, serif' }}>
               <span className="title-gradient">Sobre Bianca Weber</span>
             </h2>
             <div className="space-y-6 text-lg text-[hsl(var(--dark-brown))]/80">

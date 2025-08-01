@@ -22,9 +22,9 @@ export default function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Main Content */}
         <div className="pt-16 pb-16 text-center">
-          <h1 className="text-5xl md:text-6xl lg:text-8xl font-bold leading-tight mb-8 title-animate title-shadow" style={{ fontFamily: 'Playfair Display, serif' }}>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold leading-tight mb-8 title-animate title-shadow" style={{ fontFamily: 'Playfair Display, serif' }}>
             <span className="title-gradient">Advogada especialista em</span><br />
-            <span className="title-gradient text-6xl md:text-7xl lg:text-9xl">Direito de Família</span>
+            <span className="title-gradient text-4xl sm:text-5xl md:text-6xl lg:text-8xl">Direito de Família</span>
           </h1>
           <p className="text-xl md:text-2xl text-[hsl(var(--dark-brown))]/80 mb-12 max-w-4xl mx-auto leading-relaxed subtitle-enhance">
             Soluções jurídicas humanizadas com atendimento próximo e cuidadoso para cada cliente
@@ -48,14 +48,14 @@ export default function Hero() {
         </div>
 
         {/* Feature Cards */}
-        <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto px-4">
           {/* Card 1 */}
           <div className="text-center group">
             <div className="bg-[hsl(var(--warm-brown))]/20 backdrop-blur-sm rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 group-hover:bg-[hsl(var(--warm-brown))]/30 transition-all duration-300">
               <Handshake className="w-10 h-10 text-[hsl(var(--warm-brown))]" />
             </div>
-            <h3 className="text-xl font-semibold text-[hsl(var(--dark-brown))] mb-3">Atendimento personalizado</h3>
-            <p className="text-[hsl(var(--dark-brown))]/70 leading-relaxed">Cada caso é único e merece atenção especial e cuidadosa</p>
+            <h3 className="text-lg md:text-xl font-semibold text-[hsl(var(--dark-brown))] mb-3">Atendimento personalizado</h3>
+            <p className="text-sm md:text-base text-[hsl(var(--dark-brown))]/70 leading-relaxed">Cada caso é único e merece atenção especial e cuidadosa</p>
           </div>
 
           {/* Card 2 */}
@@ -63,8 +63,8 @@ export default function Hero() {
             <div className="bg-[hsl(var(--warm-brown))]/20 backdrop-blur-sm rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 group-hover:bg-[hsl(var(--warm-brown))]/30 transition-all duration-300">
               <Shield className="w-10 h-10 text-[hsl(var(--warm-brown))]" />
             </div>
-            <h3 className="text-xl font-semibold text-[hsl(var(--dark-brown))] mb-3">Experiência comprovada</h3>
-            <p className="text-[hsl(var(--dark-brown))]/70 leading-relaxed">Anos de experiência em Direito de Família e Inventário</p>
+            <h3 className="text-lg md:text-xl font-semibold text-[hsl(var(--dark-brown))] mb-3">Experiência comprovada</h3>
+            <p className="text-sm md:text-base text-[hsl(var(--dark-brown))]/70 leading-relaxed">Anos de experiência em Direito de Família e Inventário</p>
           </div>
 
           {/* Card 3 */}
@@ -72,8 +72,8 @@ export default function Hero() {
             <div className="bg-[hsl(var(--warm-brown))]/20 backdrop-blur-sm rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 group-hover:bg-[hsl(var(--warm-brown))]/30 transition-all duration-300">
               <Heart className="w-10 h-10 text-[hsl(var(--warm-brown))]" />
             </div>
-            <h3 className="text-xl font-semibold text-[hsl(var(--dark-brown))] mb-3">Abordagem humanizada</h3>
-            <p className="text-[hsl(var(--dark-brown))]/70 leading-relaxed">Cuidado e atenção em cada etapa do processo jurídico</p>
+            <h3 className="text-lg md:text-xl font-semibold text-[hsl(var(--dark-brown))] mb-3">Abordagem humanizada</h3>
+            <p className="text-sm md:text-base text-[hsl(var(--dark-brown))]/70 leading-relaxed">Cuidado e atenção em cada etapa do processo jurídico</p>
           </div>
         </div>
       </div>
