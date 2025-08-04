@@ -3,10 +3,10 @@ import biancaPhoto from "@assets/image_1753328615765.png";
 
 export default function About() {
   return (
-    <section id="sobre" className="py-24 bg-gradient-to-br from-[hsl(var(--soft-beige))]/60 via-[hsl(var(--cream))]/80 to-[hsl(var(--light-gold))]/20 relative overflow-hidden">
+    <section id="sobre" className="py-24 bg-gradient-to-br from-[hsl(var(--soft-beige))]/60 via-[hsl(var(--cream))]/80 to-[hsl(var(--warm-brown))]/20 relative overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-20 right-10 w-32 h-32 bg-[hsl(var(--light-gold))]/10 rounded-full blur-3xl"></div>
+        <div className="absolute top-20 right-10 w-32 h-32 bg-[hsl(var(--warm-brown))]/10 rounded-full blur-3xl"></div>
         <div className="absolute bottom-20 left-10 w-40 h-40 bg-[hsl(var(--warm-brown))]/8 rounded-full blur-3xl"></div>
       </div>
       
@@ -42,8 +42,8 @@ export default function About() {
             <div className="mt-12 grid sm:grid-cols-3 gap-8">
               <div className="text-center group cursor-pointer">
                 <div className="relative">
-                  <div className="w-24 h-24 bg-gradient-to-br from-[hsl(var(--light-gold))]/20 via-[hsl(var(--warm-brown))]/10 to-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl transition-all duration-500 group-hover:scale-110 border border-[hsl(var(--warm-brown))]/20">
-                    <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--light-gold))]/30 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  <div className="w-24 h-24 bg-gradient-to-br from-[hsl(var(--warm-brown))]/20 via-[hsl(var(--rose-gold))]/10 to-[hsl(var(--soft-beige))] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl transition-all duration-500 group-hover:scale-110 border border-[hsl(var(--warm-brown))]/20">
+                    <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--warm-brown))]/30 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                     <Heart className="text-[hsl(var(--warm-brown))] h-8 w-8 relative z-10 group-hover:scale-110 transition-transform duration-300" />
                   </div>
                 </div>

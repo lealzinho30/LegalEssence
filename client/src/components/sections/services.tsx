@@ -63,10 +63,10 @@ export default function Services() {
 
           {/* Probate */}
           <div className="bg-gradient-to-br from-white via-[hsl(var(--cream))]/50 to-[hsl(var(--soft-beige))]/30 rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-500 border border-[hsl(var(--warm-brown))]/10 relative overflow-hidden group">
-            <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--light-gold))]/5 via-transparent to-[hsl(var(--deep-gold))]/3 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <div className="absolute inset-0 bg-gradient-to-br from-[hsl(var(--warm-brown))]/5 via-transparent to-[hsl(var(--rose-gold))]/3 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
             <div className="relative z-10">
               <div className="flex items-center mb-6">
-                <div className="w-20 h-20 bg-gradient-to-br from-[hsl(var(--light-gold))]/20 via-[hsl(var(--deep-gold))]/10 to-[hsl(var(--cream))] rounded-2xl flex items-center justify-center mr-4 shadow-lg group-hover:shadow-xl transition-all duration-300 border border-[hsl(var(--warm-brown))]/20 overflow-hidden">
+                <div className="w-20 h-20 bg-gradient-to-br from-[hsl(var(--warm-brown))]/20 via-[hsl(var(--rose-gold))]/10 to-[hsl(var(--cream))] rounded-2xl flex items-center justify-center mr-4 shadow-lg group-hover:shadow-xl transition-all duration-300 border border-[hsl(var(--warm-brown))]/20 overflow-hidden">
                   <img src={inventoryPlaceholder} alt="Inventário" className="w-full h-full object-cover" />
                 </div>
               <h3 className="text-2xl font-bold text-[hsl(var(--dark-brown))]" style={{ fontFamily: 'Playfair Display, serif' }}>
@@ -86,7 +86,7 @@ export default function Services() {
                 "Acompanhamento completo do processo"
               ].map((item) => (
                 <li key={item} className="flex items-start">
-                  <Check className="text-[hsl(var(--light-gold))] mr-3 mt-1 h-5 w-5 flex-shrink-0" />
+                  <Check className="text-[hsl(var(--warm-brown))] mr-3 mt-1 h-5 w-5 flex-shrink-0" />
                   <span className="text-[hsl(var(--dark-brown))]/80 text-base">{item}</span>
                 </li>
               ))}
@@ -116,10 +116,10 @@ export default function Services() {
             <div className="bg-gradient-to-br from-white via-[hsl(var(--cream))]/90 to-[hsl(var(--soft-beige))]/50 rounded-2xl sm:rounded-3xl p-4 sm:p-6 md:p-8 lg:p-12 shadow-2xl border-2 border-[hsl(var(--warm-brown))]/20 relative overflow-hidden">
               {/* Enhanced Background Pattern */}
               <div className="absolute inset-0">
-                <div className="absolute top-10 left-10 w-32 h-32 border-4 border-[#DAA520] rounded-full opacity-10 animate-pulse"></div>
-                <div className="absolute bottom-20 right-16 w-20 h-20 bg-gradient-to-br from-[#B8860B] to-[#8B4513] rounded-full opacity-10 blur-xl"></div>
-                <div className="absolute top-32 right-10 w-24 h-24 border-2 border-[#DAA520] rounded-lg rotate-45 opacity-10"></div>
-                <div className="absolute bottom-10 left-1/2 w-16 h-16 bg-gradient-to-br from-[#DAA520] to-[#B8860B] rounded-full opacity-10 blur-lg"></div>
+                <div className="absolute top-10 left-10 w-32 h-32 border-4 border-[#A0522D] rounded-full opacity-10 animate-pulse"></div>
+                <div className="absolute bottom-20 right-16 w-20 h-20 bg-gradient-to-br from-[#8B4513] to-[#6B4423] rounded-full opacity-10 blur-xl"></div>
+                <div className="absolute top-32 right-10 w-24 h-24 border-2 border-[#A0522D] rounded-lg rotate-45 opacity-10"></div>
+                <div className="absolute bottom-10 left-1/2 w-16 h-16 bg-gradient-to-br from-[#D2691E] to-[#8B4513] rounded-full opacity-10 blur-lg"></div>
               </div>
               
               <div className="relative z-10 space-y-3 sm:space-y-4 md:space-y-6">
@@ -130,27 +130,27 @@ export default function Services() {
                     description: "Cada caso é único e merece atenção especial e cuidadosa",
                     icon: Users,
                     color: "warm-brown",
-                    gradient: "from-[#B8860B] to-[#8B4513]",
-                    bgGradient: "from-[#B8860B]/20 to-[#8B4513]/10",
-                    accentColor: "#DAA520"
+                    gradient: "from-[#A0522D] to-[#8B4513]",
+                    bgGradient: "from-[#A0522D]/20 to-[#8B4513]/10",
+                    accentColor: "#D2691E"
                   },
                   {
                     title: "Experiência comprovada",  
                     description: "Anos de experiência em Direito de Família e Inventário",
                     icon: Shield,
                     color: "warm-brown", 
-                    gradient: "from-[#B8860B] to-[#8B4513]",
-                    bgGradient: "from-[#B8860B]/20 to-[#8B4513]/10",
-                    accentColor: "#DAA520"
+                    gradient: "from-[#A0522D] to-[#8B4513]",
+                    bgGradient: "from-[#A0522D]/20 to-[#8B4513]/10",
+                    accentColor: "#D2691E"
                   },
                   {
                     title: "Abordagem humanizada",
                     description: "Cuidado e atenção em cada etapa do processo jurídico", 
                     icon: Heart,
                     color: "warm-brown",
-                    gradient: "from-[#B8860B] to-[#8B4513]",
-                    bgGradient: "from-[#B8860B]/20 to-[#8B4513]/10",
-                    accentColor: "#DAA520"
+                    gradient: "from-[#A0522D] to-[#8B4513]",
+                    bgGradient: "from-[#A0522D]/20 to-[#8B4513]/10",
+                    accentColor: "#D2691E"
                   }
                 ].map((item, index) => {
                   const Icon = item.icon;
@@ -219,12 +219,12 @@ export default function Services() {
               
               {/* Bottom Accent with Gradient */}
               <div className="mt-6 sm:mt-8 md:mt-10 text-center">
-                <div className="inline-flex items-center space-x-2 sm:space-x-3 px-4 sm:px-6 py-2 sm:py-3 bg-gradient-to-r from-[#DAA520]/10 to-[#8B4513]/10 rounded-full">
-                  <div className="w-2 h-2 sm:w-3 sm:h-3 bg-gradient-to-br from-[#B8860B] to-[#8B4513] rounded-full animate-pulse"></div>
-                  <span className="text-sm sm:text-base md:text-lg font-bold bg-gradient-to-r from-[#B8860B] via-[#DAA520] to-[#8B4513] bg-clip-text text-transparent">
+                <div className="inline-flex items-center space-x-2 sm:space-x-3 px-4 sm:px-6 py-2 sm:py-3 bg-gradient-to-r from-[#D2691E]/10 to-[#8B4513]/10 rounded-full">
+                  <div className="w-2 h-2 sm:w-3 sm:h-3 bg-gradient-to-br from-[#A0522D] to-[#8B4513] rounded-full animate-pulse"></div>
+                  <span className="text-sm sm:text-base md:text-lg font-bold bg-gradient-to-r from-[#6B4423] via-[#A0522D] to-[#D2691E] bg-clip-text text-transparent">
                     Atendimento que faz a diferença
                   </span>
-                  <div className="w-2 h-2 sm:w-3 sm:h-3 bg-gradient-to-br from-[#DAA520] to-[#B8860B] rounded-full animate-pulse"></div>
+                  <div className="w-2 h-2 sm:w-3 sm:h-3 bg-gradient-to-br from-[#D2691E] to-[#A0522D] rounded-full animate-pulse"></div>
                 </div>
               </div>
             </div>
